@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>更新日志 · 迹点点 TraceDot V6.1.4</title>
-<meta name="description" content="迹点点 TraceDot 完整版本演进史：从前身「12306 火车票票根编辑器」一路走到 V6.1.4（安卓端一键导出全部票根、返回定位修复、恢复码跨端统一），六个阶段共 51 组版本记录。">
+<title>更新日志 · 迹点点 TraceDot V6.1.6</title>
+<meta name="description" content="迹点点 TraceDot 完整版本演进史：从前身「12306 火车票票根编辑器」一路走到 V6.1.6（珍藏册二次编辑保存修复），六个阶段共 53 组版本记录。">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232E7FF2'/%3E%3Cstop offset='1' stop-color='%231E66D0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='22' fill='url(%23g)'/%3E%3Ccircle cx='31' cy='67' r='9.8' fill='none' stroke='%23fff' stroke-width='5.9'/%3E%3Ccircle cx='69.5' cy='32.5' r='9.8' fill='none' stroke='%23fff' stroke-width='5.9'/%3E%3Ccircle cx='42' cy='58' r='3.5' fill='%23fff'/%3E%3Ccircle cx='51' cy='50' r='3.4' fill='%23fff'/%3E%3Ccircle cx='59' cy='43' r='3.5' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/jdd.css">
@@ -16,7 +16,7 @@
     <a href="index.html" class="brandmark" aria-label="迹点点首页">
       <img src="ic_brand_logo.png" alt="" width="34" height="34" decoding="async">
       <span class="bm-txt"><b>迹点点</b><i>TRACEDOT</i></span>
-      <span class="ver-tag">V6.1.1</span>
+      <span class="ver-tag">V6.1.2</span>
     </a>
     <nav class="nav-links" aria-label="主导航">
       <a href="index.html#news">新版本</a>
@@ -59,12 +59,12 @@
         <span class="light">遵循 Keep a Changelog</span>
       </span>
       <h1>每一次出发与沉淀，<br>都留在这条<em>时间轴</em>上。</h1>
-      <p class="cl-hero-lead">从前身「12306 火车票票根编辑器」，一路走到四个工坊、十种票面、账号与加密备份的 V6.1.4，共六个阶段、51 组版本记录。这里写下每次技术取舍、视觉重塑，也写下那些被修掉的坑；最新一版给安卓端补上一键导出全部票根图片与返回定位修复，并把恢复码派生域与网页端统一，换端找回不再失败。</p>
+      <p class="cl-hero-lead">从前身「12306 火车票票根编辑器」，一路走到四个工坊、十种票面、账号与加密备份的 V6.1.6，共六个阶段、53 组版本记录。这里写下每次技术取舍、视觉重塑，也写下那些被修掉的坑；最新一版修掉珍藏册二次编辑保存不生效的问题——检票口、到达时间、里程与铺位改完保存，图片与文字都会真正换新。</p>
     </div>
     <div class="cl-stats" aria-label="版本统计">
-      <div class="cl-stat"><b>51</b><i>收录迭代版本</i></div>
+      <div class="cl-stat"><b>53</b><i>收录迭代版本</i></div>
       <div class="cl-stat"><b>6</b><i>大演进阶段</i></div>
-      <div class="cl-stat"><b>V6.1.4</b><i>当前稳定版本</i></div>
+      <div class="cl-stat"><b>V6.1.6</b><i>当前稳定版本</i></div>
       <div class="cl-stat"><b>MIT</b><i>全部源码公开</i></div>
     </div>
   </div>
@@ -73,8 +73,8 @@
 <div class="cl-wrap">
   <div class="cl-bar">
     <div class="cl-chips" id="clChips" role="group" aria-label="按阶段筛选">
-      <button class="cl-chip on" data-stage="all">全部<b>51</b></button>
-      <button class="cl-chip" data-stage="stage-6">第六阶段<b>10</b></button>
+      <button class="cl-chip on" data-stage="all">全部<b>53</b></button>
+      <button class="cl-chip" data-stage="stage-6">第六阶段<b>12</b></button>
       <button class="cl-chip" data-stage="stage-5">第五阶段<b>28</b></button>
       <button class="cl-chip" data-stage="stage-4">第四阶段<b>10</b></button>
       <button class="cl-chip" data-stage="stage-3">第三阶段<b>1</b></button>
@@ -90,14 +90,81 @@
   <div class="cl-stream" id="clStream">
     <div class="cl-stage" data-stage="stage-6">
       <span class="cl-stage-no">六</span>
-      <div><h2>第六阶段 · V5.5 → V6 原生重构与账号体系</h2><i>2026-11-10 ~ 11-23 · 10 条</i></div>
+      <div><h2>第六阶段 · V5.5 → V6 原生重构与账号体系</h2><i>2026-11-10 ~ 12-05 · 12 条</i></div>
     </div>
+    <article class="glass-card cl-entry" id="v6-1-6" data-stage="stage-6">
+      <span class="cl-node" aria-hidden="true"></span>
+      <div class="cl-top">
+        <div class="cl-verline">
+          <h3 class="cl-ver">V6.1.6</h3>
+          <span class="cl-badge live">最新稳定版</span><span class="cl-badge">安卓端</span>
+        </div>
+        <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-12-05</time>
+      </div>
+      <div class="cl-hls">
+        <div class="cl-hl ">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span>珍藏册二次编辑真正保存</div>
+          <p>点进详细行程「重新编辑」，保存后重新加载仍是原始图片与旧信息。本版以原记录为底，先移除本票种的可编辑键，再写入表单值，检票口、到达时间、里程、铺位等字段真正落库。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 3.6V8h-4.4"/></svg></span>允许把字段清空</div>
+          <p>编辑保存不再沿用「只覆盖非空值」的批量导入规则：检票口、到达时间或里程删掉也能保存，不会被旧值悄悄补回来；只有明确编辑才整条覆盖，普通导入仍保持原行为。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="4.6" width="16.8" height="14.8" rx="2.4"/><circle cx="9" cy="10" r="1.6"/><path d="M3.6 16.4 9.4 12l4 3.2 3.2-2.4 3.8 3.6"/></svg></span>票面图片同步换新</div>
+          <p>保存后同步旧票面快照并丢弃上一次的出图缓存，详情页与列表重新生成缩略图，不再出现「文字改对了、图片还是旧的」。保存成功直接带着新记录回详情，数据库推送晚到也不闪回旧值。</p>
+        </div>
+      </div>
+      <details class="cl-more" open>
+        <summary><span class="cl-caret"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 9V4.4H9"/><path d="M14 4.4h5.6V10"/><path d="M19.6 15v4.6H14"/><path d="M10 19.6H4.4V15"/></svg></span>详细条目 (Changes) <b>5</b></summary>
+        <ul class="cl-items">
+          <li class="is-primary"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>编辑合并语义</strong>：<code>RecordRepository.mergeForEdit</code> 改为以原记录为底，先删除本票种可编辑键、再写入表单值，因此清空检票口 / 到达时间 / 里程都能保存；<code>id / createdAt / __addedAt / thumb</code> 继续保留。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>旧票面快照同步</strong>：新增 <code>syncLegacyTicketSnapshot</code>，把新表单值写回旧 <code>tk.data</code>（<code>checkinRoom / fTkGate / fTkArr / fTkKm / fTkDepPf / fTkArrPf</code> 等）；座位号从「05车12A」规范化，清空座位时不保留旧 <code>seatNo</code>。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>保存后即时回显</strong>：新增 <code>savedOverrides</code> 覆盖 Room Flow 可能晚到的旧记录，详情页与工坊立即拿到刚保存的那一条；Flow 推送更新版本后自动移除覆盖。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>铺位独立写回</strong>：火车票铺位不再只拼进 <code>seat</code>，同时写入 <code>seatPosition</code>，二次编辑回填不再恢复旧铺位；只有铺位时也不会重复拼成「上铺 上铺」。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>发布</strong>：<code>app/latest.json</code> 与内测清单同步到 617 / 6.1.6，APK 为 <code>jidiandian-6.1.6.apk</code>（16,469,557 字节，SHA-256 <code>84afc18f…72fee3</code>），四 ABI、签名不变，可覆盖 6.0.x 与 6.1.x（含 6.1.4）内测包。</p></li>
+        </ul>
+      </details>
+    </article>
+    <article class="glass-card cl-entry" id="v6-1-2" data-stage="stage-6">
+      <span class="cl-node" aria-hidden="true"></span>
+      <div class="cl-top">
+        <div class="cl-verline">
+          <h3 class="cl-ver">V6.1.2</h3>
+          <span class="cl-badge">网页端 · 桌面端</span>
+        </div>
+        <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-12-05</time>
+      </div>
+      <div class="cl-hls">
+        <div class="cl-hl ">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span>珍藏册重新编辑走独立写回</div>
+          <p>从珍藏册详情点「重新编辑」时，工坊提交会带上一次性编辑上下文，按原记录 id 整条覆盖；普通新建与批量导入仍走非空合并，不会误覆盖旧记录。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="4.6" width="16.8" height="14.8" rx="2.4"/><circle cx="9" cy="10" r="1.6"/><path d="M3.6 16.4 9.4 12l4 3.2 3.2-2.4 3.8 3.6"/></svg></span>票面与字段一起刷新</div>
+          <p>编辑写回时同步旧 <code>tk.data</code>，并删除上一次的 <code>pv</code> 出图快照，列表缩略图与详情票面按新值重新生成；检票口、到达时间、里程等清空后也不会被旧值补回。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="4.6" width="16.8" height="11.2" rx="1.8"/><path d="M8.4 19.4h7.2"/></svg></span>桌面端热更新到本版</div>
+          <p><code>release/latest.json</code> 指向 <code>TraceDot-V6.1.2.html</code>，已安装的 6.1.0 桌面壳下次启动自动拉取新内容，无需重装；安装包本身仍是 6.1.0。</p>
+        </div>
+      </div>
+      <details class="cl-more" open>
+        <summary><span class="cl-caret"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 9V4.4H9"/><path d="M14 4.4h5.6V10"/><path d="M19.6 15v4.6H14"/><path d="M10 19.6H4.4V15"/></svg></span>详细条目 (Changes) <b>4</b></summary>
+        <ul class="cl-items">
+          <li class="is-primary"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>一次性编辑上下文</strong>：珍藏册「重新编辑」记录 <code>__jddEditContext</code>（记录 id + 来源 iframe），工坊提交时只允许来自该帧的单条记录沿用原 id；点清空 / 重置 / 重新选择文件即失效，防止普通导入误覆盖。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>允许清空字段</strong>：编辑写回不再跳过 <code>null</code> / 空字符串；<code>km</code> 与 <code>fare</code> 为空时保持未填写，不会把旧里程写回去。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>票面快照同步</strong>：编辑后把外层字段写回当前 <code>tk.data</code>，并删除 <code>pv</code>；旧记录没有独立 <code>seatNo</code> 时才从座位串兜底，避免旧座位号覆盖新值。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>发布</strong>：在线网页端与桌面端内容指向 <code>release/TraceDot-V6.1.2.html</code>（13,568,669 字节，SHA-256 <code>bf1e4eab…5c8819</code>），桌面安装包保持 6.1.0 不变。</p></li>
+        </ul>
+      </details>
+    </article>
     <article class="glass-card cl-entry" id="v6-1-4" data-stage="stage-6">
       <span class="cl-node" aria-hidden="true"></span>
       <div class="cl-top">
         <div class="cl-verline">
           <h3 class="cl-ver">V6.1.4</h3>
-          <span class="cl-badge live">最新稳定版</span><span class="cl-badge">安卓端</span>
+          <span class="cl-badge">安卓端</span>
         </div>
         <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-11-23</time>
       </div>
@@ -1647,7 +1714,7 @@
     <div class="foot-top">
       <div class="foot-brand">
         <img src="ic_brand_logo.png" alt="" width="40" height="40" decoding="async">
-        <div><b>迹点点 TraceDot</b><i>旅行纪念票根工作室 · V6.1.0</i></div>
+        <div><b>迹点点 TraceDot</b><i>旅行纪念票根工作室 · V6.1.2</i></div>
       </div>
       <div class="foot-cols">
         <div class="foot-col">
