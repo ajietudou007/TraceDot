@@ -1,16 +1,16 @@
 {
   "channel": "beta",
   "apk": {
-    "versionCode": 617,
-    "versionName": "6.1.6",
-    "url": "https://jidiandian.top/app/jidiandian-6.1.6.apk?v=617",
-    "publishedAt": 1796459447337
+    "versionCode": 618,
+    "versionName": "6.1.7",
+    "url": "https://jidiandian.top/app/jidiandian-6.1.7.apk?v=618",
+    "publishedAt": 1796475300000
   },
   "page": "https://jidiandian.top/website/#download",
   "changelog": [
-    "V6.1.6（versionCode 617）：正式与内测渠道同步到本版",
-    "修复珍藏册详情二次编辑保存不生效：检票口、到达时间、里程、铺位保存后即刷新",
-    "编辑保存按原记录整条覆盖并允许清空，旧票面快照与出图缓存同步丢弃",
-    "签名不变，可覆盖 6.0.x 与 6.1.x（含 6.1.4）正式与内测包"
+    "V6.1.7（versionCode 618）：正式与内测渠道同步到本版",
+    "语音广播对齐未发布版：移除「记点」，页签为看板 / 模板 / 设置，车次框限 5 条并可滑动",
+    "官网珍藏册修复保持不变；端侧离线语音等未发布源码改动一并带入",
+    "签名不变，可覆盖 6.0.x / 6.1.x 正式与内测包"
   ]
 }

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>迹点点 TraceDot · 把每一次出发，变成一张会讲故事的票根</title>
-<meta name="description" content="迹点点 TraceDot V6.1.2：四大工坊、十种票面，把车票、登机牌、城市交通与影演票收进一本珍藏册；本地优先存储，可选账号与零知识加密备份，跨设备恢复。">
+<meta name="description" content="迹点点 TraceDot V6.1.3：四大工坊、十种票面，把车票、登机牌、城市交通与影演票收进一本珍藏册；本地优先存储，可选账号与零知识加密备份，跨设备恢复。">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232E7FF2'/%3E%3Cstop offset='1' stop-color='%231E66D0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='22' fill='url(%23g)'/%3E%3Ccircle cx='31' cy='67' r='9.8' fill='none' stroke='%23fff' stroke-width='5.9'/%3E%3Ccircle cx='69.5' cy='32.5' r='9.8' fill='none' stroke='%23fff' stroke-width='5.9'/%3E%3Ccircle cx='42' cy='58' r='3.5' fill='%23fff'/%3E%3Ccircle cx='51' cy='50' r='3.4' fill='%23fff'/%3E%3Ccircle cx='59' cy='43' r='3.5' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/jdd.css?v=20261119b">
@@ -17,7 +17,7 @@
     <a href="#top" class="brandmark" aria-label="迹点点首页">
       <img src="ic_brand_logo.png" alt="" width="34" height="34" decoding="async">
       <span class="bm-txt"><b>迹点点</b><i>TRACEDOT</i></span>
-      <span class="ver-tag">V6.1.2</span>
+      <span class="ver-tag">V6.1.3</span>
     </a>
     <nav class="nav-links" aria-label="主导航">
       <a href="#news">新版本</a>
@@ -58,7 +58,7 @@
   <div class="shell hero-inner">
     <span class="eyebrow">
       <span class="pulse"></span>
-      <span>TRACEDOT V6.1.2</span>
+      <span>TRACEDOT V6.1.3</span>
       <span class="sep"></span>
       <span class="light">本地优先 · 云端备份可选 · 开源</span>
     </span>
@@ -155,41 +155,41 @@
       <div class="news-left">
         <div class="news-meta">
           <span class="kicker">Latest release</span>
-          <span class="ver-tag">V6.1.2</span>
+          <span class="ver-tag">V6.1.3</span>
           <span class="news-date">2026-12-05</span>
         </div>
-        <h2 class="h2">珍藏册二次编辑，<br>终于<em>真正保存</em>了。</h2>
+        <h2 class="h2">上次调好的票面，<br>下次打开<em>还在</em>。</h2>
         <p class="lead">
-          V6.1.2 修掉珍藏册里最影响信任的一处问题：点进详细行程重新编辑，保存后仍然显示原图与旧信息，
-          检票口、到达时间、里程、铺位改了也像没改。现在保存会按原记录整条覆盖、允许清空字段，
-          旧票面快照与出图缓存一并丢弃；安卓端同版本线发到 V6.1.6（versionCode 617）。
+          V6.1.3 让车票工坊真正记住你的自定义：各字段的文字、每个字段的位置、字号、字距、字重和字体方案，
+          全部随草稿保存；下次打开自动恢复，清理假票面也不会再删掉记录。
+          安卓端同版本线发到 V6.1.7（versionCode 618），语音广播对齐未发布版。
         </p>
         <div class="news-foot">
-          <span class="news-pill">网页 / 桌面 · V6.1.2 · 安卓 V6.1.6（617）</span>
-          <a class="sec-link" href="changelog.html#v6-1-2">查看完整条目 <span>↗</span></a>
+          <span class="news-pill">网页 / 桌面 · V6.1.3 · 安卓 V6.1.7（618）</span>
+          <a class="sec-link" href="changelog.html#v6-1-3">查看完整条目 <span>↗</span></a>
         </div>
       </div>
       <div class="news-right">
         <div class="news-list">
           <div class="news-item">
             <span class="ni-no">01</span>
-            <div><b>二次编辑保存修复</b><p>珍藏册详情点「重新编辑」，保存后重新加载仍然是原始图片与旧信息。本版把编辑保存改为按原记录整条覆盖，检票口、到达时间、里程、铺位等字段都会真正写回。</p></div>
+            <div><b>字段文字全部记住</b><p>上一次在工坊里填的车次、日期、座位、检票口等字段，重新打开原样回填，不再清空。</p></div>
           </div>
           <div class="news-item">
             <span class="ni-no">02</span>
-            <div><b>允许把字段清空</b><p>编辑保存不再沿用「只覆盖非空值」的批量导入规则：把检票口、到达时间或里程删掉也能保存，不会被旧值悄悄补回来。</p></div>
+            <div><b>位置与字号一起恢复</b><p>每个字段的拖动位置、字号、字距、字重与字体方案都写入本地草稿，下次打开还是你调好的那张票面。</p></div>
           </div>
           <div class="news-item">
             <span class="ni-no">03</span>
-            <div><b>票面图片一起换新</b><p>保存后同步旧票面快照并丢弃上一次的出图缓存，详情页与列表重新生成缩略图，不再出现「文字改对了、图片还是旧的」。</p></div>
+            <div><b>不再误删草稿</b><p>清理假票面时保留用户草稿，清完立刻按上次内容还原；只有主动「清除 / 删除数据」才会清空。</p></div>
           </div>
           <div class="news-item">
             <span class="ni-no">04</span>
-            <div><b>保存后立即回显</b><p>保存成功直接带着新记录回到详情页，不再等数据库推送后才刷新；网络与设备性能较差时也不会短暂闪回旧值。</p></div>
+            <div><b>网页 / 桌面 V6.1.3</b><p>网页端与桌面端内容升到 V6.1.3，桌面安装包仍为 6.1.0，启动后自动热更新到本版。</p></div>
           </div>
           <div class="news-item">
             <span class="ni-no">05</span>
-            <div><b>安卓端 V6.1.6 发布</b><p>安卓正式与内测渠道同步升到 V6.1.6（versionCode 617），同一处珍藏册编辑问题一并修复；签名不变，可直接覆盖 6.0.x 与 6.1.x（含 6.1.4）内测包。</p></div>
+            <div><b>安卓端 V6.1.7 发布</b><p>语音广播对齐未发布版：去掉「记点」，只保留看板 / 模板 / 设置；看板车次框最多显示 5 条，可在框内上下滑动。</p></div>
           </div>
         </div>
       </div>
@@ -473,10 +473,10 @@
         <div>
           <span class="kicker">Download</span>
           <h2 class="h2">选一个平台，<br>把票根收进来。</h2>
-          <p class="lead">网页端免安装，安卓与桌面端为本地应用。网页端与桌面端内容为 <b>V6.1.2</b>，安卓端为 <b>V6.1.6</b>（versionCode 617）。桌面安装包为 6.1.0，启动后内容热更新到 V6.1.2；安卓 APK 可直接覆盖 6.0.x / 6.1.x 内测包。</p>
+          <p class="lead">网页端免安装，安卓与桌面端为本地应用。网页端与桌面端内容为 <b>V6.1.3</b>，安卓端为 <b>V6.1.7</b>（versionCode 618）。桌面安装包为 6.1.0，启动后内容热更新到 V6.1.3；安卓 APK 可直接覆盖 6.0.x / 6.1.x 内测包。</p>
         </div>
         <div style="display:flex;flex-direction:column;align-items:flex-end;gap:8px">
-          <span class="dl-badge"><i></i>STABLE · V6.1.2</span>
+          <span class="dl-badge"><i></i>STABLE · V6.1.3</span>
           <span class="dl-line" id="dlLineHint"></span>
         </div>
       </div>
@@ -487,12 +487,12 @@
           <p>浏览器直接打开，免安装；数据存在本机浏览器。</p>
         </div>
         <div class="plat">
-          <div class="pl-top"><b>桌面端</b><span class="st">V6.1.2</span></div>
-          <p>Windows 安装版 / 便携版，macOS Apple 芯片与 Intel；安装包为 6.1.0，启动后自动热更新到 V6.1.2，内置标贝离线语音。</p>
+          <div class="pl-top"><b>桌面端</b><span class="st">V6.1.3</span></div>
+          <p>Windows 安装版 / 便携版，macOS Apple 芯片与 Intel；安装包为 6.1.0，启动后自动热更新到 V6.1.3，内置标贝离线语音。</p>
         </div>
         <div class="plat">
-          <div class="pl-top"><b>安卓端</b><span class="st">V6.1.6</span></div>
-          <p>正式版 APK（versionCode 617），可覆盖 6.0.x 与 6.1.x 内测包。</p>
+          <div class="pl-top"><b>安卓端</b><span class="st">V6.1.7</span></div>
+          <p>正式版 APK（versionCode 618），可覆盖 6.0.x 与 6.1.x 内测包。</p>
         </div>
         <div class="plat">
           <div class="pl-top"><b>安卓 V6</b><span class="st">正式</span></div>
@@ -510,21 +510,21 @@
           </a>
           <a class="dl-item" href="changelog.html">
             <span class="di-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.6h14v15H5z"/><path d="M8.4 9h7.2"/><path d="M8.4 12.6h7.2"/><path d="M8.4 16.2h4.2"/></svg></span>
-            <span class="di-txt"><b>本版更新说明</b><i>V6.1.2 · 珍藏册二次编辑保存修复 · 票面图片同步换新</i></span>
+            <span class="di-txt"><b>本版更新说明</b><i>V6.1.3 · 工坊记住字段文字与位置字号 · 草稿不删除</i></span>
             <span class="di-act">查看 →</span>
           </a>
         </div>
 
         <div class="dl-group">
           <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.8" width="10" height="18.4" rx="2.6"/><path d="M10.4 18.4h3.2"/></svg>安卓端 · Android</h3>
-          <a class="dl-item" href="https://jidiandian.top/app/jidiandian-6.1.6.apk?v=617" target="_blank" rel="noopener">
+          <a class="dl-item" href="https://jidiandian.top/app/jidiandian-6.1.7.apk?v=618" target="_blank" rel="noopener">
             <span class="di-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.6v11.6"/><path d="M7.4 10.8 12 15.4l4.6-4.6"/><path d="M4.6 19.4h14.8"/></svg></span>
-            <span class="di-txt"><b>安卓 APK · V6.1.6</b><i>正式版 · versionCode 617 · 直接安装</i></span>
+            <span class="di-txt"><b>安卓 APK · V6.1.7</b><i>正式版 · versionCode 618 · 直接安装</i></span>
             <span class="di-act">下载 ↓</span>
           </a>
-          <a class="dl-item" href="changelog.html#v6-1-6">
+          <a class="dl-item" href="changelog.html#v6-1-7">
             <span class="di-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.4 19 19H5z"/><path d="M12 9v4"/><path d="M12 16v.2"/></svg></span>
-            <span class="di-txt"><b>V6.1.6 更新说明</b><i>珍藏册二次编辑 · 检票口 / 时间 / 里程 / 铺位保存即生效</i></span>
+            <span class="di-txt"><b>V6.1.7 更新说明</b><i>语音广播对齐未发布版 · 去掉记点 · 车次限 5 条可滑动</i></span>
             <span class="di-act">看说明 →</span>
           </a>
         </div>
@@ -777,7 +777,7 @@
     </p>
     <div class="foot-base">
       <span>© 2026 迹点点 TraceDot · 阿杰同学</span>
-      <span>V6.1.6 · 2026-12-05 · 保持独立，保持可用</span>
+      <span>V6.1.7 · 2026-12-05 · 保持独立，保持可用</span>
     </div>
   </div>
 </footer>
