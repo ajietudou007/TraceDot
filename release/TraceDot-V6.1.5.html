@@ -401,7 +401,7 @@
 <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232E7E6B'/%3E%3Ccircle cx='31' cy='67' r='9.6' fill='none' stroke='%23FCF6E5' stroke-width='5.8'/%3E%3Ccircle cx='69' cy='32' r='9.6' fill='none' stroke='%23FCF6E5' stroke-width='5.8'/%3E%3Ccircle cx='42' cy='58' r='3.5' fill='%23FCF6E5'/%3E%3Ccircle cx='51' cy='50' r='3.4' fill='%23FCF6E5'/%3E%3Ccircle cx='59' cy='43' r='3.5' fill='%23FCF6E5'/%3E%3C/svg%3E">
 <link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22%E8%BF%B9%E7%82%B9%E7%82%B9%20%C2%B7%20%E7%A5%A8%E6%A0%B9%E4%B8%8E%E8%B6%B3%E8%BF%B9%22%2C%22short_name%22%3A%22%E8%BF%B9%E7%82%B9%E7%82%B9%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23F7F5EF%22%2C%22theme_color%22%3A%22%23F7F5EF%22%2C%22lang%22%3A%22zh-CN%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20100%20100'%253E%253Crect%20width%3D'100'%20height%3D'100'%20rx%3D'22'%20fill%3D'%25232E7E6B'%2F%253E%253Ccircle%20cx%3D'31'%20cy%3D'67'%20r%3D'9.6'%20fill%3D'none'%20stroke%3D'%2523FCF6E5'%20stroke-width%3D'5.8'%2F%253E%253Ccircle%20cx%3D'69'%20cy%3D'32'%20r%3D'9.6'%20fill%3D'none'%20stroke%3D'%2523FCF6E5'%20stroke-width%3D'5.8'%2F%253E%253Ccircle%20cx%3D'42'%20cy%3D'58'%20r%3D'3.5'%20fill%3D'%2523FCF6E5'%2F%253E%253Ccircle%20cx%3D'51'%20cy%3D'50'%20r%3D'3.4'%20fill%3D'%2523FCF6E5'%2F%253E%253Ccircle%20cx%3D'59'%20cy%3D'43'%20r%3D'3.5'%20fill%3D'%2523FCF6E5'%2F%253E%253C%2Fsvg%253E%22%2C%22sizes%22%3A%22any%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%22%7D%5D%7D">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>行程地图 · 迹点点 V6.1.3</title>
+<title>行程地图 · 迹点点 V6.1.5</title>
 <!-- 迹点点 V5.5.0：影演票工坊·电影票新增 5 套真实票面（幸福蓝海 / 猫眼·CGV / 中影 / 万达 / 淘票票），入册信息新增影厅服务费、售票时间、工号 -->
 <style>
 /* MiSans（小米兰亭）子集内嵌：GB2312 常用全集 + ASCII，Regular 400 / Demibold 600 */
@@ -2653,7 +2653,7 @@ html,body{max-width:100vw}
     /* 本地直放分支已移除：任何码都必须过云端 */
     btn.disabled = true; btn.textContent = '验证中…';
     postJson('/api/activate', {
-      code: n, deviceId: deviceId(), platform: platformName(), appVersion: '6.1.3'
+      code: n, deviceId: deviceId(), platform: platformName(), appVersion: '6.1.5'
     }, function(out){
       if (out && out.status === 200 && out.data && out.data.ok){
         writeStored(JSON.stringify({ code:n, token:out.data.token, expiresAt:out.data.expiresAt || null }));
@@ -2726,7 +2726,7 @@ html,body{max-width:100vw}
     </svg>
   </span>
   <div class="brandtxt">
-  <div class="wm">迹点点<i>V6.1.3</i></div>
+  <div class="wm">迹点点<i>V6.1.5</i></div>
   <h1 class="title" id="title">行程地图<small>TRAVEL MAP</small></h1>
 </div>
   <!-- V5.1.2：官网有新版本时才显示，检测逻辑在文件末尾 -->
@@ -4984,9 +4984,9 @@ function jddAbout(){
   box.id = 'jddAboutModal';
   box.innerHTML = '<div class="card">' +
     '<h3>关于迹点点</h3>' +
-    '<p class="lead">迹点点 · V6.1.3 —— 把每一段行程记成一本可以翻的账。</p>' +
+    '<p class="lead">迹点点 · V6.1.5 —— 把每一段行程记成一本可以翻的账。</p>' +
     '<ul>' +
-      '<li>版本：<code>V6.1.3</code></li>' +
+      '<li>版本：<code>V6.1.5</code></li>' +
       '<li>更新：网页端 / 桌面端统一按网页清单版本判断更新；流光与市级轮廓改为按需渲染，静止不重绘</li>' +
       '<li>数据存在本机浏览器里，可导出 CSV / ICS / JSON 备份</li>' +
       '<li>云端备份为零知识加密：密码不出本机，云端只存密文</li>' +
@@ -5006,7 +5006,7 @@ function jddCheckUpdate(){
   var chip = document.getElementById('updChip');
   /* V5.5.0 修复：原先写死 '5.4.0'，导致官网 5.4.2 被误判为「有新版本」，
      桌面皮肤又把 .upd.on 芯片渲染成黄色（--ag-yellow-ink）。改为跟随 APP_VER。 */
-  var cur = (window.APP_VER || '6.1.3');
+  var cur = (window.APP_VER || '6.1.5');
   var src = 'https://jidiandian.top/release/latest.json';
   toast('正在检查新版本…');
   function parts(v){ return String(v||'').split('.').map(function(n){ return parseInt(n,10)||0 }) }
@@ -9529,7 +9529,7 @@ window.JDD_PROV_COLOR={"黑龙江":"#2458B0","北京":"#C2410C","天津":"#4D7C0
      · 比本机 APP_VER 高才点亮左上角的「有新版本」胶囊，否则保持隐藏；
      · 离线 / 超时 / 解析失败一律静默隐藏，不打扰使用。 */
 (function(){
-  var APP_VER  = '6.1.3';
+  var APP_VER  = '6.1.5';
   window.APP_VER = APP_VER;   /* V5.5.0：供 jddCheckUpdate 读取，避免版本常量再次写死漂移 */
   var MANIFEST = 'https://jidiandian.top/release/latest.json';
   var chip     = document.getElementById('updChip');
@@ -9578,7 +9578,7 @@ window.JDD_PROV_COLOR={"黑龙江":"#2458B0","北京":"#C2410C","天津":"#4D7C0
     window.__jddForceUpdateGate = true;
   } catch (e) { return; }
 
-  var CUR = String(window.APP_VER || '6.1.3');
+  var CUR = String(window.APP_VER || '6.1.5');
   var KEY = 'jdd.web.forced_update.v1';
   var SRC = 'https://jidiandian.top/release/latest.json';
   var gate = null;
@@ -9822,7 +9822,7 @@ const KDF_ITERATIONS = 210000;
 const AUTH_SALT_PREFIX = 'jdd:auth:v1:';
 const RECOVERY_SALT_PREFIX = 'jdd:recovery:v1:';
 const RECOVERY_KEK_SALT_PREFIX = 'jdd:recovery-kek:v2:';
-/* 安卓 6.1.3 内测短暂用过的另一种 v2 盐值，包裹值还带 "v2." 前缀；仅为跨端找回兼容 */
+/* 安卓 6.1.5 内测短暂用过的另一种 v2 盐值，包裹值还带 "v2." 前缀；仅为跨端找回兼容 */
 const RECOVERY_KEK_SALT_ANDROID_V2 = 'jdd:recovery-wrap:v2:';
 // 去掉易混淆的 I / O / 0 / 1，共 32 个字符，正好整除 256，无取模偏差
 const RECOVERY_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
@@ -9929,7 +9929,7 @@ async function deriveRecoveryKekLegacy(email, recoveryCode, iterations) {
   return crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['encrypt', 'decrypt']);
 }
 
-/** 安卓 6.1.3 用过的 v2 派生域，只用于解开带 "v2." 前缀的历史包裹。 */
+/** 安卓 6.1.5 用过的 v2 派生域，只用于解开带 "v2." 前缀的历史包裹。 */
 async function deriveRecoveryKekAndroidV2(email, recoveryCode, iterations) {
   const raw = await pbkdf2(
     normalizeRecoveryCode(recoveryCode),
@@ -10017,7 +10017,7 @@ async function unlockWithRecovery(email, recoveryCode, vault) {
   if (!vault?.wrappedDekRecovery) throw new Error('该账号没有设置恢复码');
   const iterations = Number(vault?.kdfIter) || KDF_ITERATIONS;
   const stored = String(vault.wrappedDekRecovery);
-  /* 安卓 6.1.3 曾给包裹值加过 "v2." 前缀：剥掉后按派生域逐级尝试 */
+  /* 安卓 6.1.5 曾给包裹值加过 "v2." 前缀：剥掉后按派生域逐级尝试 */
   const tagged = stored.startsWith('v2.');
   const wrapped = tagged ? stored.slice(3) : stored;
   try {
