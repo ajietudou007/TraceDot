@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>更新日志 · 迹点点 TraceDot V6.1.7</title>
-<meta name="description" content="迹点点 TraceDot 完整版本演进史：从前身「12306 火车票票根编辑器」一路走到 V6.1.7（语音广播对齐未发布版），六个阶段共 55 组版本记录。">
+<title>更新日志 · 迹点点 TraceDot V6.1.8</title>
+<meta name="description" content="迹点点 TraceDot 完整版本演进史：从前身「12306 火车票票根编辑器」一路走到 V6.1.8（车票工坊模块化与 LV 称号），六个阶段共 56 组版本记录。">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232E7FF2'/%3E%3Cstop offset='1' stop-color='%231E66D0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='22' fill='url(%23g)'/%3E%3Ccircle cx='31' cy='67' r='9.8' fill='none' stroke='%23fff' stroke-width='5.9'/%3E%3Ccircle cx='69.5' cy='32.5' r='9.8' fill='none' stroke='%23fff' stroke-width='5.9'/%3E%3Ccircle cx='42' cy='58' r='3.5' fill='%23fff'/%3E%3Ccircle cx='51' cy='50' r='3.4' fill='%23fff'/%3E%3Ccircle cx='59' cy='43' r='3.5' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/jdd.css">
@@ -16,7 +16,7 @@
     <a href="index.html" class="brandmark" aria-label="迹点点首页">
       <img src="ic_brand_logo.png" alt="" width="34" height="34" decoding="async">
       <span class="bm-txt"><b>迹点点</b><i>TRACEDOT</i></span>
-      <span class="ver-tag">V6.1.3</span>
+      <span class="ver-tag">V6.1.8</span>
     </a>
     <nav class="nav-links" aria-label="主导航">
       <a href="index.html#news">新版本</a>
@@ -59,12 +59,12 @@
         <span class="light">遵循 Keep a Changelog</span>
       </span>
       <h1>每一次出发与沉淀，<br>都留在这条<em>时间轴</em>上。</h1>
-      <p class="cl-hero-lead">从前身「12306 火车票票根编辑器」，一路走到四个工坊、十种票面、账号与加密备份的 V6.1.7，共六个阶段、55 组版本记录。这里写下每次技术取舍、视觉重塑，也写下那些被修掉的坑；最新一版让车票工坊完整记住上次的字段文字与位置 / 字号 / 字体方案，安卓端则把语音广播对齐未发布版。</p>
+      <p class="cl-hero-lead">从前身「12306 火车票票根编辑器」，一路走到四个工坊、十种票面、账号与加密备份的 V6.1.8，共六个阶段、56 组版本记录。这里写下每次技术取舍、视觉重塑，也写下那些被修掉的坑；最新一版把车票工坊拆成 23 个独立模块，每个模块都能单独调字号大小与字体粗细，同时修复了三端自动同步异常。</p>
     </div>
     <div class="cl-stats" aria-label="版本统计">
-      <div class="cl-stat"><b>55</b><i>收录迭代版本</i></div>
+      <div class="cl-stat"><b>56</b><i>收录迭代版本</i></div>
       <div class="cl-stat"><b>6</b><i>大演进阶段</i></div>
-      <div class="cl-stat"><b>V6.1.7</b><i>当前稳定版本</i></div>
+      <div class="cl-stat"><b>V6.1.8</b><i>当前稳定版本</i></div>
       <div class="cl-stat"><b>MIT</b><i>全部源码公开</i></div>
     </div>
   </div>
@@ -73,8 +73,8 @@
 <div class="cl-wrap">
   <div class="cl-bar">
     <div class="cl-chips" id="clChips" role="group" aria-label="按阶段筛选">
-      <button class="cl-chip on" data-stage="all">全部<b>55</b></button>
-      <button class="cl-chip" data-stage="stage-6">第六阶段<b>14</b></button>
+      <button class="cl-chip on" data-stage="all">全部<b>56</b></button>
+      <button class="cl-chip" data-stage="stage-6">第六阶段<b>15</b></button>
       <button class="cl-chip" data-stage="stage-5">第五阶段<b>28</b></button>
       <button class="cl-chip" data-stage="stage-4">第四阶段<b>10</b></button>
       <button class="cl-chip" data-stage="stage-3">第三阶段<b>1</b></button>
@@ -90,14 +90,50 @@
   <div class="cl-stream" id="clStream">
     <div class="cl-stage" data-stage="stage-6">
       <span class="cl-stage-no">六</span>
-      <div><h2>第六阶段 · V5.5 → V6 原生重构与账号体系</h2><i>2026-11-10 ~ 12-05 · 14 条</i></div>
+      <div><h2>第六阶段 · V5.5 → V6.1.8 原生重构与账号体系</h2><i>2026-11-10 ~ 12-07 · 15 条</i></div>
     </div>
+    <article class="glass-card cl-entry" id="v6-1-8" data-stage="stage-6">
+      <span class="cl-node" aria-hidden="true"></span>
+      <div class="cl-top">
+        <div class="cl-verline">
+          <h3 class="cl-ver">V6.1.8</h3>
+          <span class="cl-badge live">最新稳定版</span><span class="cl-badge">网页端 · 桌面端</span><span class="cl-badge">安卓端</span>
+        </div>
+        <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-12-07</time>
+      </div>
+      <div class="cl-hls">
+        <div class="cl-hl ">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span>细节模块拆成 23 个</div>
+          <p>出发站中文 / 英文、到达站中文 / 英文、年月日、时间、车号、座位号、铺位等全部独立，调整其中一个不会带动其他模块。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 3.6V8h-4.4"/></svg></span>每模块字号大小与粗细</div>
+          <p>每个文字模块都能单独设置字号大小与字体粗细；附加信息二解除锁定，旧版已保存的调整数据自动映射到新模块。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="4.6" width="16.8" height="11.2" rx="1.8"/><path d="M8.4 19.4h7.2"/></svg></span>字体重叠与拼音字距修复</div>
+          <p>修复 Times New Roman 等字体切换时的字符重叠，以及拼音继承中文站名字间距导致的字距异常。</p>
+        </div>
+      </div>
+      <details class="cl-more" open>
+        <summary><span class="cl-caret"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 9V4.4H9"/><path d="M14 4.4h5.6V10"/><path d="M19.6 15v4.6H14"/><path d="M10 19.6H4.4V15"/></svg></span>详细条目 (Changes) <b>7</b></summary>
+        <ul class="cl-items">
+          <li class="is-primary"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>模块拆分</strong>：车票工坊细节调整从 18 个粗粒度模块拆成 23 个独立模块，新增出发站英文、到达站英文、年月日、时间、车号（车厢）、座位号、铺位等。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>字号与粗细</strong>：每个文字模块新增「字号大小」与「字体粗细」控制；模块列表改为可滚动，控制区不再被挤出面板。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>字体重叠</strong>：撑满宽度时改用逐字符宽度之和计算间距，避免字体回退导致负间距；拼音独立成模块，不再继承中文站名的字间距。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>LV 与称号</strong>：手机端、网页端、桌面端昵称旁显示 LV 等级，以及「创始用户」「测试达人」图标；称号仅展示，不限制任何功能。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>资料弹窗</strong>：修复网页端「编辑我的资料」昵称输入框不可见、间距过大与按钮排版错位。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>自动同步</strong>：生产 D1 补齐 <code>backup_chunks</code> / <code>backup_snapshot_chunks</code>，<code>/api/backup/meta</code> 由 500 恢复为 200，三端自动同步恢复正常。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>发布</strong>：网页 / 桌面升到 6.1.8，指向 <code>release/TraceDot-V6.1.8.html</code>（13,651,551 字节，SHA-256 <code>7f32f3c8…a9271fa</code>）；安卓升到 619 / 6.1.8，APK 为 <code>app/jidiandian-6.1.8.apk</code>（22,216,313 字节，SHA-256 <code>c0074ebd…f64396</code>）。</p></li>
+        </ul>
+      </details>
+    </article>
     <article class="glass-card cl-entry" id="v6-1-7" data-stage="stage-6">
       <span class="cl-node" aria-hidden="true"></span>
       <div class="cl-top">
         <div class="cl-verline">
           <h3 class="cl-ver">V6.1.7</h3>
-          <span class="cl-badge live">最新稳定版</span><span class="cl-badge">安卓端</span>
+          <span class="cl-badge">安卓端</span>
         </div>
         <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-12-05</time>
       </div>
@@ -1780,7 +1816,7 @@
     <div class="foot-top">
       <div class="foot-brand">
         <img src="ic_brand_logo.png" alt="" width="40" height="40" decoding="async">
-        <div><b>迹点点 TraceDot</b><i>旅行纪念票根工作室 · V6.1.7</i></div>
+        <div><b>迹点点 TraceDot</b><i>旅行纪念票根工作室 · V6.1.8</i></div>
       </div>
       <div class="foot-cols">
         <div class="foot-col">

@@ -1,14 +1,15 @@
 {
   "apk": {
-    "versionCode": 618,
-    "versionName": "6.1.7",
-    "url": "https://jidiandian.top/app/jidiandian-6.1.7.apk?v=618"
+    "versionCode": 619,
+    "versionName": "6.1.8",
+    "url": "https://jidiandian.top/app/jidiandian-6.1.8.apk?v=619"
   },
   "page": "https://jidiandian.top/website/#download",
   "changelog": [
-    "V6.1.7 正式版（versionCode 618）：语音广播按未发布版样式重做，移除「记点」",
-    "看板页签只保留看板 / 模板 / 设置；车次框最多显示 5 条，可在框内上下滑动查看全部车次",
-    "官网已调整过的珍藏册逻辑保持不变；离线语音等未发布源码改动一并带入",
-    "包体 22.2 MB，仅 arm64-v8a；签名不变，可覆盖安装 6.0.x / 6.1.x，本地票根、计划与激活状态不受影响"
+    "V6.1.8 正式版（versionCode 619）：昵称旁显示 LV 等级与「创始用户 / 测试达人」称号图标",
+    "车票工坊细节调整拆成 23 个独立模块，每模块可单独调字号大小与字体粗细",
+    "修复 Times New Roman 等字体切换时的字符重叠与拼音字距异常",
+    "修复三端自动同步：服务端补齐备份分片表，/api/backup/meta 恢复正常",
+    "包体 22.2 MB，仅 arm64-v8a；签名不变，可覆盖安装 6.0.x / 6.1.x，本地数据不受影响"
   ]
 }

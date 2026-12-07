@@ -1,16 +1,17 @@
 {
-  "channel": "beta",
   "apk": {
-    "versionCode": 618,
-    "versionName": "6.1.7",
-    "url": "https://jidiandian.top/app/jidiandian-6.1.7.apk?v=618",
-    "publishedAt": 1796475300000
+    "versionCode": 619,
+    "versionName": "6.1.8",
+    "url": "https://jidiandian.top/app/jidiandian-6.1.8.apk?v=619",
+    "publishedAt": 1796659030220
   },
   "page": "https://jidiandian.top/website/#download",
   "changelog": [
-    "V6.1.7（versionCode 618）：正式与内测渠道同步到本版",
-    "语音广播对齐未发布版：移除「记点」，页签为看板 / 模板 / 设置，车次框限 5 条并可滑动",
-    "官网珍藏册修复保持不变；端侧离线语音等未发布源码改动一并带入",
+    "V6.1.8（versionCode 619）：正式与内测渠道同步",
+    "昵称旁 LV 等级与「创始用户 / 测试达人」称号图标",
+    "车票工坊 23 个独立模块，可分别调字号大小、字体粗细与位置",
+    "自动同步修复：补齐生产库备份分片表",
     "签名不变，可覆盖 6.0.x / 6.1.x 正式与内测包"
-  ]
+  ],
+  "channel": "beta"
 }
