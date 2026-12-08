@@ -1,16 +1,15 @@
 {
   "apk": {
-    "versionCode": 619,
-    "versionName": "6.1.8",
-    "url": "https://jidiandian.top/app/jidiandian-6.1.8.apk?v=619",
-    "publishedAt": 1796659030220
+    "versionCode": 620,
+    "versionName": "6.1.9",
+    "url": "https://jidiandian.top/app/jidiandian-6.1.9.apk?v=620",
+    "publishedAt": 1796741270199
   },
   "page": "https://jidiandian.top/website/#download",
   "changelog": [
-    "V6.1.8（versionCode 619）：正式与内测渠道同步",
-    "昵称旁 LV 等级与「创始用户 / 测试达人」称号图标",
-    "车票工坊 23 个独立模块，可分别调字号大小、字体粗细与位置",
-    "自动同步修复：补齐生产库备份分片表",
+    "V6.1.9（versionCode 620）：正式与内测渠道同步",
+    "香港西九龙固定为官方英文 HKWestKowloon",
+    "站库精确拼音与中文/拼音居中修复",
     "签名不变，可覆盖 6.0.x / 6.1.x 正式与内测包"
   ],
   "channel": "beta"

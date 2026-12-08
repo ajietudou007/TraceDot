@@ -1,15 +1,15 @@
 {
   "apk": {
-    "versionCode": 619,
-    "versionName": "6.1.8",
-    "url": "https://jidiandian.top/app/jidiandian-6.1.8.apk?v=619"
+    "versionCode": 620,
+    "versionName": "6.1.9",
+    "url": "https://jidiandian.top/app/jidiandian-6.1.9.apk?v=620"
   },
   "page": "https://jidiandian.top/website/#download",
   "changelog": [
-    "V6.1.8 正式版（versionCode 619）：昵称旁显示 LV 等级与「创始用户 / 测试达人」称号图标",
-    "车票工坊细节调整拆成 23 个独立模块，每模块可单独调字号大小与字体粗细",
-    "修复 Times New Roman 等字体切换时的字符重叠与拼音字距异常",
-    "修复三端自动同步：服务端补齐备份分片表，/api/backup/meta 恢复正常",
-    "包体 22.2 MB，仅 arm64-v8a；签名不变，可覆盖安装 6.0.x / 6.1.x，本地数据不受影响"
+    "V6.1.9 正式版（versionCode 620）：固定香港西九龙官方英文 HKWestKowloon",
+    "站名拼音改用 APK 内置 3347 条站库精确匹配，不再只依赖拼音库",
+    "修复出发站/到达站中文与拼音居中；字体变化后间距稳定",
+    "旧记录重新打开时自动按站库生成正确拼音",
+    "签名不变，可覆盖 6.0.x / 6.1.x，本地数据不受影响"
   ]
 }

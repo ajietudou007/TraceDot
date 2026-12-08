@@ -752,7 +752,8 @@ function createWindow() {
     minWidth: 960,
     minHeight: 640,
     /* 标题跟随网页内容版本，而不是壳版本 */
-    title: '迹点点 TraceDot V' + (readPageVersion() || APP_VERSION),
+    title: '迹点点TraceDot V' + (readPageVersion() || APP_VERSION),
+    icon: path.join(__dirname, 'app', 'icon.png'),
     backgroundColor: '#fbfbfd',
     autoHideMenuBar: true,
     /* 先隐藏、首帧就绪再显示：避免白底闪一下再重绘整窗（老机器上这一步很明显） */
@@ -772,7 +773,16 @@ function createWindow() {
     if (win && !win.isDestroyed()) win.show();
   });
 
+  /* 网页会用自己的 <title> 覆盖窗口标题；桌面端固定显示品牌名 */
+  win.on('page-title-updated', (e) => { e.preventDefault(); });
   loadApp();
+  win.webContents.on('did-finish-load', () => {
+    if (win && !win.isDestroyed()) {
+      const pageTitle = String(win.webContents.getTitle() || '');
+      const vm = pageTitle.match(/V\d+(?:\.\d+){1,3}/);
+      win.setTitle(vm ? ('迹点点TraceDot ' + vm[0]) : ('迹点点TraceDot V' + (readPageVersion() || APP_VERSION)));
+    }
+  });
 
   /* 把屏幕刷新率交给渲染进程：应用内的帧率/动画时长判定以它为基准，
      否则 30Hz 外接屏会被自己的 33ms 帧长误判。 */

@@ -33,6 +33,7 @@
       }
     ],
     "asar": true,
+    "icon": "build/icon.png",
     "artifactName": "TraceDot-${version}-${arch}.${ext}",
     "mac": {
       "target": ["dmg", "zip"],

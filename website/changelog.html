@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>更新日志 · 迹点点 TraceDot V6.1.8</title>
-<meta name="description" content="迹点点 TraceDot 完整版本演进史：从前身「12306 火车票票根编辑器」一路走到 V6.1.8（车票工坊模块化与 LV 称号），六个阶段共 56 组版本记录。">
+<title>更新日志 · 迹点点 TraceDot V6.1.9</title>
+<meta name="description" content="迹点点 TraceDot 完整版本演进史：从前身「12306 火车票票根编辑器」一路走到 V6.1.9（更新弹层、Logo 与站名拼音修复），六个阶段共 57 组版本记录。">
 <meta name="theme-color" content="#FFFFFF">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232E7FF2'/%3E%3Cstop offset='1' stop-color='%231E66D0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='22' fill='url(%23g)'/%3E%3Ccircle cx='31' cy='67' r='9.8' fill='none' stroke='%23fff' stroke-width='5.9'/%3E%3Ccircle cx='69.5' cy='32.5' r='9.8' fill='none' stroke='%23fff' stroke-width='5.9'/%3E%3Ccircle cx='42' cy='58' r='3.5' fill='%23fff'/%3E%3Ccircle cx='51' cy='50' r='3.4' fill='%23fff'/%3E%3Ccircle cx='59' cy='43' r='3.5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="icon" href="favicon.png" type="image/png">
 <link rel="stylesheet" href="assets/jdd.css">
 </head>
 <body>
@@ -16,7 +16,7 @@
     <a href="index.html" class="brandmark" aria-label="迹点点首页">
       <img src="ic_brand_logo.png" alt="" width="34" height="34" decoding="async">
       <span class="bm-txt"><b>迹点点</b><i>TRACEDOT</i></span>
-      <span class="ver-tag">V6.1.8</span>
+      <span class="ver-tag">V6.1.9</span>
     </a>
     <nav class="nav-links" aria-label="主导航">
       <a href="index.html#news">新版本</a>
@@ -59,12 +59,12 @@
         <span class="light">遵循 Keep a Changelog</span>
       </span>
       <h1>每一次出发与沉淀，<br>都留在这条<em>时间轴</em>上。</h1>
-      <p class="cl-hero-lead">从前身「12306 火车票票根编辑器」，一路走到四个工坊、十种票面、账号与加密备份的 V6.1.8，共六个阶段、56 组版本记录。这里写下每次技术取舍、视觉重塑，也写下那些被修掉的坑；最新一版把车票工坊拆成 23 个独立模块，每个模块都能单独调字号大小与字体粗细，同时修复了三端自动同步异常。</p>
+      <p class="cl-hero-lead">从前身「12306 火车票票根编辑器」，一路走到四个工坊、十种票面、账号与加密备份的 V6.1.9，共六个阶段、57 组版本记录。这里写下每次技术取舍、视觉重塑，也写下那些被修掉的坑；最新一版修复桌面更新弹层闪动，统一「迹点点TraceDot」品牌与新 Logo，并把车票工坊的站名拼音改为内置站库精确匹配，香港西九龙固定为 HKWestKowloon。</p>
     </div>
     <div class="cl-stats" aria-label="版本统计">
-      <div class="cl-stat"><b>56</b><i>收录迭代版本</i></div>
+      <div class="cl-stat"><b>57</b><i>收录迭代版本</i></div>
       <div class="cl-stat"><b>6</b><i>大演进阶段</i></div>
-      <div class="cl-stat"><b>V6.1.8</b><i>当前稳定版本</i></div>
+      <div class="cl-stat"><b>V6.1.9</b><i>当前稳定版本</i></div>
       <div class="cl-stat"><b>MIT</b><i>全部源码公开</i></div>
     </div>
   </div>
@@ -73,7 +73,7 @@
 <div class="cl-wrap">
   <div class="cl-bar">
     <div class="cl-chips" id="clChips" role="group" aria-label="按阶段筛选">
-      <button class="cl-chip on" data-stage="all">全部<b>56</b></button>
+      <button class="cl-chip on" data-stage="all">全部<b>57</b></button>
       <button class="cl-chip" data-stage="stage-6">第六阶段<b>15</b></button>
       <button class="cl-chip" data-stage="stage-5">第五阶段<b>28</b></button>
       <button class="cl-chip" data-stage="stage-4">第四阶段<b>10</b></button>
@@ -90,14 +90,53 @@
   <div class="cl-stream" id="clStream">
     <div class="cl-stage" data-stage="stage-6">
       <span class="cl-stage-no">六</span>
-      <div><h2>第六阶段 · V5.5 → V6.1.8 原生重构与账号体系</h2><i>2026-11-10 ~ 12-07 · 15 条</i></div>
+      <div><h2>第六阶段 · V5.5 → V6.1.9 原生重构与账号体系</h2><i>2026-11-10 ~ 12-08 · 16 条</i></div>
     </div>
+    <article class="glass-card cl-entry" id="v6-1-9" data-stage="stage-6">
+      <span class="cl-node" aria-hidden="true"></span>
+      <div class="cl-top">
+        <div class="cl-verline">
+          <h3 class="cl-ver">V6.1.9</h3>
+          <span class="cl-badge live">最新稳定版</span><span class="cl-badge">网页端 · 桌面端</span><span class="cl-badge">安卓端</span>
+        </div>
+        <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-12-08</time>
+      </div>
+      <div class="cl-hls">
+        <div class="cl-hl ">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span>更新弹层不再闪</div>
+          <p>去掉看门狗每 1.5 秒重置入场动画的逻辑；弹窗只播放一次入场动画，检测到新版本后稳定停留。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 3.6V8h-4.4"/></svg></span>新 Logo 与统一命名</div>
+          <p>桌面窗口标题、应用内顶部与官网左上角统一为「迹点点TraceDot」，并换上新版蓝票笑脸 Logo 与 favicon。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="4.6" width="16.8" height="11.2" rx="1.8"/><path d="M8.4 19.4h7.2"/></svg></span>站库拼音与香港西九龙</div>
+          <p>拼音改为内置站库精确匹配，删除前缀/后缀猜测；香港西九龙固定显示官方英文 HKWestKowloon。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 9V4.4H9"/><path d="M14 4.4h5.6V10"/><path d="M19.6 15v4.6H14"/><path d="M10 19.6H4.4V15"/></svg></span>中文 / 拼音居中</div>
+          <p>按中文站名实际绘制宽度计算拼音中心；切换 Times New Roman 等字体后，字距与对齐保持稳定。</p>
+        </div>
+      </div>
+      <details class="cl-more" open>
+        <summary><span class="cl-caret"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 9V4.4H9"/><path d="M14 4.4h5.6V10"/><path d="M19.6 15v4.6H14"/><path d="M10 19.6H4.4V15"/></svg></span>详细条目 (Changes) <b>6</b></summary>
+        <ul class="cl-items">
+          <li class="is-primary"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>更新弹层</strong>：桌面端检测到新版本时，看门狗不再每 1.5 秒重置入场动画；弹窗稳定显示，不再频繁闪动。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>品牌与 Logo</strong>：软件名统一为「迹点点TraceDot」；桌面窗口、应用内顶部、官网左上角与 favicon 换新 Logo。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>站名拼音</strong>：删除前缀/后缀/方位字模糊猜测，改用官方英文表 → 内置站库精确匹配 → 逐字拼音兜底。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>香港西九龙</strong>：输入“香港西九龙”或“香港西九龙站”均固定显示官方英文 <code>HKWestKowloon</code>；站库核对无其它特殊英文站名。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>居中与字距</strong>：拼音中心按中文实际绘制宽度计算；拼音模块不再继承旧中文模块的 <code>letterSpacing</code>、<code>font</code> 与逐字 <code>runs</code>。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>发布</strong>：网页 / 桌面升到 6.1.9，指向 <code>release/TraceDot-V6.1.9.html</code>（13,660,704 字节，SHA-256 <code>329dc81b…aa85cf</code>）；安卓升到 620 / 6.1.9，APK 为 <code>app/jidiandian-6.1.9.apk</code>（22,216,885 字节，SHA-256 <code>bbaee179…2916f9</code>）。</p></li>
+        </ul>
+      </details>
+    </article>
     <article class="glass-card cl-entry" id="v6-1-8" data-stage="stage-6">
       <span class="cl-node" aria-hidden="true"></span>
       <div class="cl-top">
         <div class="cl-verline">
           <h3 class="cl-ver">V6.1.8</h3>
-          <span class="cl-badge live">最新稳定版</span><span class="cl-badge">网页端 · 桌面端</span><span class="cl-badge">安卓端</span>
+          <span class="cl-badge">历史版本</span><span class="cl-badge">网页端 · 桌面端</span><span class="cl-badge">安卓端</span>
         </div>
         <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-12-07</time>
       </div>
@@ -1816,7 +1855,7 @@
     <div class="foot-top">
       <div class="foot-brand">
         <img src="ic_brand_logo.png" alt="" width="40" height="40" decoding="async">
-        <div><b>迹点点 TraceDot</b><i>旅行纪念票根工作室 · V6.1.8</i></div>
+        <div><b>迹点点 TraceDot</b><i>旅行纪念票根工作室 · V6.1.9</i></div>
       </div>
       <div class="foot-cols">
         <div class="foot-col">
