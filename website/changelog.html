@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>更新日志 · 迹点点 TraceDot V6.1.9</title>
-<meta name="description" content="迹点点 TraceDot 完整版本演进史：从前身「12306 火车票票根编辑器」一路走到 V6.1.9（更新弹层、Logo 与站名拼音修复），六个阶段共 57 组版本记录。">
+<title>更新日志 · 迹点点 TraceDot V6.2.0</title>
+<meta name="description" content="迹点点 TraceDot 完整版本演进史：从前身「12306 火车票票根编辑器」一路走到 V6.2.0（液态玻璃底栏、主题色与系统启动页），六个阶段共 58 组版本记录。">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="stylesheet" href="assets/jdd.css">
@@ -16,7 +16,7 @@
     <a href="index.html" class="brandmark" aria-label="迹点点首页">
       <img src="ic_brand_logo.png" alt="" width="34" height="34" decoding="async">
       <span class="bm-txt"><b>迹点点</b><i>TRACEDOT</i></span>
-      <span class="ver-tag">V6.1.9</span>
+      <span class="ver-tag">V6.2.0</span>
     </a>
     <nav class="nav-links" aria-label="主导航">
       <a href="index.html#news">新版本</a>
@@ -59,12 +59,12 @@
         <span class="light">遵循 Keep a Changelog</span>
       </span>
       <h1>每一次出发与沉淀，<br>都留在这条<em>时间轴</em>上。</h1>
-      <p class="cl-hero-lead">从前身「12306 火车票票根编辑器」，一路走到四个工坊、十种票面、账号与加密备份的 V6.1.9，共六个阶段、57 组版本记录。这里写下每次技术取舍、视觉重塑，也写下那些被修掉的坑；最新一版修复桌面更新弹层闪动，统一「迹点点TraceDot」品牌与新 Logo，并把车票工坊的站名拼音改为内置站库精确匹配，香港西九龙固定为 HKWestKowloon。</p>
+      <p class="cl-hero-lead">从前身「12306 火车票票根编辑器」，一路走到四个工坊、十种票面、账号与加密备份的 V6.2.0，共六个阶段、58 组版本记录。这里写下每次技术取舍、视觉重塑，也写下那些被修掉的坑；最新一版把安卓端按 Material 3 与液态玻璃重做，新增动态取色与六套主题色，启动页改用系统 SplashScreen，并在滚动时冻结玻璃以保证流畅。</p>
     </div>
     <div class="cl-stats" aria-label="版本统计">
       <div class="cl-stat"><b>57</b><i>收录迭代版本</i></div>
       <div class="cl-stat"><b>6</b><i>大演进阶段</i></div>
-      <div class="cl-stat"><b>V6.1.9</b><i>当前稳定版本</i></div>
+      <div class="cl-stat"><b>V6.2.0</b><i>当前稳定版本</i></div>
       <div class="cl-stat"><b>MIT</b><i>全部源码公开</i></div>
     </div>
   </div>
@@ -90,14 +90,54 @@
   <div class="cl-stream" id="clStream">
     <div class="cl-stage" data-stage="stage-6">
       <span class="cl-stage-no">六</span>
-      <div><h2>第六阶段 · V5.5 → V6.1.9 原生重构与账号体系</h2><i>2026-11-10 ~ 12-08 · 16 条</i></div>
+      <div><h2>第六阶段 · V5.5 → V6.2.0 原生重构与账号体系</h2><i>2026-11-10 ~ 12-09 · 17 条</i></div>
     </div>
+    <article class="glass-card cl-entry" id="v6-2-0" data-stage="stage-6">
+      <span class="cl-node" aria-hidden="true"></span>
+      <div class="cl-top">
+        <div class="cl-verline">
+          <h3 class="cl-ver">V6.2.0</h3>
+          <span class="cl-badge live">最新稳定版</span><span class="cl-badge">安卓端</span>
+        </div>
+        <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-12-09</time>
+      </div>
+      <div class="cl-hls">
+        <div class="cl-hl ">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="7" width="16.8" height="10" rx="3"/><path d="M8.4 12h.2M12 12h.2M15.6 12h.2"/></svg></span>液态玻璃底栏</div>
+          <p>左侧毛玻璃胶囊放地图/计划/珍藏/我的四项，最右独立玻璃圆钮进入工坊；选中项图标与文字跟随主题色。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor" stroke="none"/></svg></span>动态取色与主题色</div>
+          <p>设置 → 界面与显示新增主题色：跟随系统动态取色，或选择蓝 / 青 / 绿 / 紫 / 粉 / 橙六套色板，全站即时生效并持久化。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16" opacity=".35"/><path d="M4 6h16M4 12h10"/></svg></span>渐晕毛玻璃与滚动优化</div>
+          <p>顶部状态栏与底部导航栏模糊改为渐晕，不再出现矩形硬边；触摸滚动时自动冻结玻璃录制与模糊，规避地图页掉帧。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.8" width="10" height="18.4" rx="2.6"/><path d="M10.4 18.4h3.2"/></svg></span>系统启动页与设置</div>
+          <p>改用系统 SplashScreen，白底品牌 Logo，就绪后自动淡出；新增更新日志、GitHub 项目、开发者平台（B 站 / 抖音 / 小红书）与官网入口。</p>
+        </div>
+      </div>
+      <details class="cl-more" open>
+        <summary><span class="cl-caret"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 9V4.4H9"/><path d="M14 4.4h5.6V10"/><path d="M19.6 15v4.6H14"/><path d="M10 19.6H4.4V15"/></svg></span>详细条目 (Changes) <b>7</b></summary>
+        <ul class="cl-items">
+          <li class="is-primary"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>界面体系</strong>：安卓端按 Material 3 重做主题、字体与组件；旧页面色板自动跟随动态取色，无需逐页改色。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>底栏</strong>：改为参考图样式的悬浮胶囊 + 最右圆形加号；选中项使用主色容器，图标与文字变为主色。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>主题色</strong>：动态取色 + 六个预设种子色，写入 DataStore 并即时重建整个 M3 色板。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>玻璃动效</strong>：顶/底毛玻璃用 <code>DstIn</code> 垂直渐变蒙版渐晕；拖动时冻结 backdrop 录制、关闭模糊，抬手 600ms 后恢复。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>启动页</strong>：改用 <code>androidx.core:core-splashscreen</code>，城市索引就绪前保持窗口级 splash，就绪后系统淡出。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>导航状态</strong>：页面离场时用 <code>SaveableStateHolder</code> 保存滚动位置，返回后回到原位置，不再回顶。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>发布</strong>：安卓升到 621 / 6.2.0，APK 为 <code>app/jidiandian-6.2.0.apk</code>；签名与 6.1.9 一致，可直接覆盖 6.0.x / 6.1.x。</p></li>
+        </ul>
+      </details>
+    </article>
     <article class="glass-card cl-entry" id="v6-1-9" data-stage="stage-6">
       <span class="cl-node" aria-hidden="true"></span>
       <div class="cl-top">
         <div class="cl-verline">
           <h3 class="cl-ver">V6.1.9</h3>
-          <span class="cl-badge live">最新稳定版</span><span class="cl-badge">网页端 · 桌面端</span><span class="cl-badge">安卓端</span>
+          <span class="cl-badge">网页端 · 桌面端</span><span class="cl-badge">安卓端</span>
         </div>
         <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-12-08</time>
       </div>
@@ -1855,7 +1895,7 @@
     <div class="foot-top">
       <div class="foot-brand">
         <img src="ic_brand_logo.png" alt="" width="40" height="40" decoding="async">
-        <div><b>迹点点 TraceDot</b><i>旅行纪念票根工作室 · V6.1.9</i></div>
+        <div><b>迹点点 TraceDot</b><i>旅行纪念票根工作室 · V6.2.0</i></div>
       </div>
       <div class="foot-cols">
         <div class="foot-col">

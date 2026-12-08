@@ -1,15 +1,17 @@
 {
   "apk": {
-    "versionCode": 620,
-    "versionName": "6.1.9",
-    "url": "https://jidiandian.top/app/jidiandian-6.1.9.apk?v=620"
+    "versionCode": 621,
+    "versionName": "6.2.0",
+    "url": "https://jidiandian.top/app/jidiandian-6.2.0.apk?v=621"
   },
   "page": "https://jidiandian.top/website/#download",
   "changelog": [
-    "V6.1.9 正式版（versionCode 620）：固定香港西九龙官方英文 HKWestKowloon",
-    "站名拼音改用 APK 内置 3347 条站库精确匹配，不再只依赖拼音库",
-    "修复出发站/到达站中文与拼音居中；字体变化后间距稳定",
-    "旧记录重新打开时自动按站库生成正确拼音",
-    "签名不变，可覆盖 6.0.x / 6.1.x，本地数据不受影响"
+    "V6.2.0 正式版（versionCode 621）：界面按 Material 3 与液态玻璃重做",
+    "底栏改为毛玻璃胶囊 + 最右加号工坊，选中图标随主题色变色",
+    "新增动态取色与蓝/青/绿/紫/粉/橙主题色，可在「界面与显示」切换",
+    "顶部/底部毛玻璃渐变晕开，滚动时自动冻结玻璃保证流畅",
+    "启动页改为系统 SplashScreen，白底品牌 Logo，加载不再掉帧",
+    "设置新增更新日志、GitHub 项目、开发者平台与官网入口",
+    "返回页面保持原滚动位置；签名不变，可覆盖 6.0.x / 6.1.x"
   ]
 }
