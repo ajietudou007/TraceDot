@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>更新日志 · 迹点点 TraceDot V6.2.0</title>
-<meta name="description" content="迹点点 TraceDot 完整版本演进史：从前身「12306 火车票票根编辑器」一路走到 V6.2.0（液态玻璃底栏、主题色与系统启动页），六个阶段共 58 组版本记录。">
+<title>更新日志 · 迹点点 TraceDot V6.2.1</title>
+<meta name="description" content="迹点点 TraceDot 完整版本演进史：从前身「12306 火车票票根编辑器」一路走到 V6.2.1（成就系统、二等座无座与更新日志原文），六个阶段共 58 组版本记录。">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="stylesheet" href="assets/jdd.css">
@@ -90,14 +90,53 @@
   <div class="cl-stream" id="clStream">
     <div class="cl-stage" data-stage="stage-6">
       <span class="cl-stage-no">六</span>
-      <div><h2>第六阶段 · V5.5 → V6.2.0 原生重构与账号体系</h2><i>2026-11-10 ~ 12-09 · 17 条</i></div>
+      <div><h2>第六阶段 · V5.5 → V6.2.1 原生重构与账号体系</h2><i>2026-11-10 ~ 12-10 · 18 条</i></div>
     </div>
-    <article class="glass-card cl-entry" id="v6-2-0" data-stage="stage-6">
+    <article class="glass-card cl-entry" id="v6-2-1" data-stage="stage-6">
+      <span class="cl-node" aria-hidden="true"></span>
+      <div class="cl-top">
+        <div class="cl-verline">
+          <h3 class="cl-ver">V6.2.1</h3>
+          <span class="cl-badge live">最新稳定版</span><span class="cl-badge">安卓端</span><span class="cl-badge">网页 / 桌面</span>
+        </div>
+        <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-12-10</time>
+      </div>
+      <div class="cl-hls">
+        <div class="cl-hl ">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M12 12v5M8 20h8"/></svg></span>成就系统上线</div>
+          <p>共 100 个成就，覆盖收藏、里程、铁路、航班、城市、场馆与交通；每个成就拥有独立图标，隐藏款达成前显示 ???。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6.4" width="16" height="11.2" rx="2"/><path d="M4 10.4h16"/><path d="M8.6 14.4h4"/></svg></span>二等座（无座）</div>
+          <p>火车票新增该席别：票面车厢区显示「08车　　无座」，字号与车厢号一致；下方席别只显示「二等座」，三端一致。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v14H5z"/><path d="M8.5 9h7M8.5 12.5h7M8.5 16h4"/></svg></span>更新日志读取原文</div>
+          <p>应用内直接读取官网清单中的原始文字并排版，不再加载网页；网络异常时给出明确提示。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10M4 12h16M4 17h7"/></svg></span>分组、字体与网页修正</div>
+          <p>设置分组改为「智能与规划」「查询与播报」；工坊输入统一系统字体；网页端附加信息二可自定义，成就弹层不再被顶部栏遮挡。</p>
+        </div>
+      </div>
+      <details class="cl-more" open>
+        <summary><span class="cl-caret"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 9V4.4H9"/><path d="M14 4.4h5.6V10"/><path d="M19.6 15v4.6H14"/><path d="M10 19.6H4.4V15"/></svg></span>详细条目 (Changes) <b>7</b></summary>
+        <ul class="cl-items">
+          <li class="is-primary"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>成就体系</strong>：规则从 54 条扩到 100 条，一次遍历产出全部指标；新增车型、铁路局、高原/漠河/抚远、特殊机场、红眼航班、四季、节假日、长短途等维度。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>成就入口与布局</strong>：入口图标改为奖杯；卡片改为图标在左、名称与进度在右；100 个图标两两不同。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>无座票面</strong>：席别为「二等座（无座）」时数据归一化，席别绘制「二等座」，车厢区绘制「车厢号 + 无座」，字号与车厢号一致（40）。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>网页端</strong>：附加信息二从固定文案改为可编辑并写入票面；成就弹层 z-index 提升至 130 并预留顶部安全区。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>字体</strong>：工坊输入组件由等宽字体改为系统默认字体，修复站名与日期字体不一致。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>更新日志</strong>：改为请求 <code>release/latest.json</code> 与 <code>app/latest.json</code>，读取其中的 <code>changelog</code> 文本并渲染。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>发布</strong>：安卓升到 622 / 6.2.1，APK 为 <code>app/jidiandian-6.2.1.apk</code>；网页与桌面内容为 <code>release/TraceDot-V6.2.1.html</code>。</p></li>
+        </ul>
+      </details>
+    </article><article class="glass-card cl-entry" id="v6-2-0" data-stage="stage-6">
       <span class="cl-node" aria-hidden="true"></span>
       <div class="cl-top">
         <div class="cl-verline">
           <h3 class="cl-ver">V6.2.0</h3>
-          <span class="cl-badge live">最新稳定版</span><span class="cl-badge">安卓端</span>
+          <span class="cl-badge">稳定版</span><span class="cl-badge">安卓端</span>
         </div>
         <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-12-09</time>
       </div>

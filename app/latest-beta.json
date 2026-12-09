@@ -1,16 +1,15 @@
 {
   "apk": {
-    "versionCode": 620,
-    "versionName": "6.1.9",
-    "url": "https://jidiandian.top/app/jidiandian-6.1.9.apk?v=620",
-    "publishedAt": 1796741270199
+    "versionCode": 622,
+    "versionName": "6.2.1",
+    "url": "https://jidiandian.top/app/jidiandian-6.2.1.apk?v=622",
+    "publishedAt": 1796952000000
   },
   "page": "https://jidiandian.top/website/#download",
   "changelog": [
-    "V6.1.9（versionCode 620）：正式与内测渠道同步",
-    "香港西九龙固定为官方英文 HKWestKowloon",
-    "站库精确拼音与中文/拼音居中修复",
-    "签名不变，可覆盖 6.0.x / 6.1.x 正式与内测包"
-  ],
-  "channel": "beta"
+    "V6.2.1（versionCode 622）：正式与内测渠道同步",
+    "成就系统上线，共 100 个成就，每个成就独立图标",
+    "火车票新增「二等座（无座）」；修复工坊表单字体；更新日志读取官网原文",
+    "设置分组与成就卡片布局调整；网页端成就弹层遮挡已修复"
+  ]
 }
