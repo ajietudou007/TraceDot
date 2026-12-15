@@ -2672,7 +2672,7 @@ html,body{max-width:100vw}
     /* 本地直放分支已移除：任何码都必须过云端 */
     btn.disabled = true; btn.textContent = '验证中…';
     postJson('/api/activate', {
-      code: n, deviceId: deviceId(), platform: platformName(), appVersion: '6.2.2'
+      code: n, deviceId: deviceId(), platform: platformName(), appVersion: '6.2.2', channel: 'release'
     }, function(out){
       if (out && out.status === 200 && out.data && out.data.ok){
         writeStored(JSON.stringify({ code:n, token:out.data.token, expiresAt:out.data.expiresAt || null }));
