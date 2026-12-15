@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>更新日志 · 迹点点 TraceDot V6.2.1</title>
-<meta name="description" content="迹点点 TraceDot 完整版本演进史：从前身「12306 火车票票根编辑器」一路走到 V6.2.1（成就系统、二等座无座与更新日志原文），六个阶段共 58 组版本记录。">
+<title>更新日志 · 迹点点 TraceDot V6.2.2</title>
+<meta name="description" content="迹点点 TraceDot 完整版本演进史：从前身「12306 火车票票根编辑器」一路走到 V6.2.2（导入计数、负值清洗与假月份修复），六个阶段共 59 组版本记录。">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="stylesheet" href="assets/jdd.css">
@@ -59,7 +59,7 @@
         <span class="light">遵循 Keep a Changelog</span>
       </span>
       <h1>每一次出发与沉淀，<br>都留在这条<em>时间轴</em>上。</h1>
-      <p class="cl-hero-lead">从前身「12306 火车票票根编辑器」，一路走到四个工坊、十种票面、账号与加密备份的 V6.2.0，共六个阶段、58 组版本记录。这里写下每次技术取舍、视觉重塑，也写下那些被修掉的坑；最新一版把安卓端按 Material 3 与液态玻璃重做，新增动态取色与六套主题色，启动页改用系统 SplashScreen，并在滚动时冻结玻璃以保证流畅。</p>
+      <p class="cl-hero-lead">从前身「12306 火车票票根编辑器」，一路走到四个工坊、十种票面、账号与加密备份的 V6.2.2，共六个阶段、59 组版本记录。这里写下每次技术取舍、视觉重塑，也写下那些被修掉的坑；最新一版把导入计数、负值与残缺日期的统计口径收口，三端使用同一套规则，增量构建从 14.4 秒降到 1.6 秒。</p>
     </div>
     <div class="cl-stats" aria-label="版本统计">
       <div class="cl-stat"><b>57</b><i>收录迭代版本</i></div>
@@ -90,14 +90,53 @@
   <div class="cl-stream" id="clStream">
     <div class="cl-stage" data-stage="stage-6">
       <span class="cl-stage-no">六</span>
-      <div><h2>第六阶段 · V5.5 → V6.2.1 原生重构与账号体系</h2><i>2026-11-10 ~ 12-10 · 18 条</i></div>
+      <div><h2>第六阶段 · V5.5 → V6.2.2 原生重构与账号体系</h2><i>2026-11-10 ~ 12-15 · 19 条</i></div>
     </div>
-    <article class="glass-card cl-entry" id="v6-2-1" data-stage="stage-6">
+    <article class="glass-card cl-entry" id="v6-2-2" data-stage="stage-6">
+      <span class="cl-node" aria-hidden="true"></span>
+      <div class="cl-top">
+        <div class="cl-verline">
+          <h3 class="cl-ver">V6.2.2</h3>
+          <span class="cl-badge live">最新稳定版</span><span class="cl-badge">安卓端</span><span class="cl-badge">网页 / 桌面</span>
+        </div>
+        <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-12-15</time>
+      </div>
+      <div class="cl-hls">
+        <div class="cl-hl ">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.6 7.4h14.8v11.2H4.6z"/><path d="M8.4 11.4h7.2"/><path d="M8.4 15h4.4"/></svg></span>导入条数终于对得上</div>
+          <p>同一份备份里「车次、日期、发到站、发车时刻全相同」的多条记录不再互相覆盖：提示导入几条、新增几条，落库就是几条。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.4v17.2"/><path d="M6 8.4h12"/><path d="M6 15.6h12"/></svg></span>负值不再入库</div>
+          <p>导入的负票价、负里程、负服务费按「未填」处理，不再悄悄抵消总花费、总里程与单程最大值；0 与正数照常保留。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg></span>假月份修复</div>
+          <p>2024-13-01、2023-02-30、2024-05 这类残缺日期不再参与月份统计，「月月出行」不再凭空多一格；原文仍保留用于票面显示。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 3.4 4.6 13.4h6l-1 7.2 8.8-10h-6z"/></svg></span>增量构建 14.4 秒 → 1.6 秒</div>
+          <p>开启 Gradle 配置缓存与构建缓存、并行编译，改一行代码后重新打包几乎瞬时完成；同时移除废弃的 Compose 启动页。</p>
+        </div>
+      </div>
+      <details class="cl-more" open>
+        <summary><span class="cl-caret"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 9V4.4H9"/><path d="M14 4.4h5.6V10"/><path d="M19.6 15v4.6H14"/><path d="M10 19.6H4.4V15"/></svg></span>详细条目 (Changes) <b>7</b></summary>
+        <ul class="cl-items">
+          <li class="is-primary"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>导入去重</strong>：无 id 记录按「同键出现次序」编号，同键重复不再塌成一行；<code>previewCount</code>、<code>count</code>、<code>added</code> 与实际落库行数恒等。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>写入侧校验</strong>：<code>sanitize</code> 同时应用到新建保存、批量恢复与 JSON 导入，工坊表单无法绕过负值规则；晚点分钟仍允许为负。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>日期统计</strong>：日/月/连击/季节/周末/节假日只在通过日历校验后计入；网页端月份键统一归一为 <code>yyyy-MM</code>，「2024-5-6」与「2024-05-06」不再算两个月。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>构建</strong>：<code>configuration-cache</code>、<code>build-cache</code>、<code>parallel</code> 全开；修复中文路径下测试 worker 的 <code>ClassNotFoundException</code>（<code>file.encoding=COMPAT</code>）。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>测试</strong>：新增 35 例 JVM 单元测试，覆盖成就规则属性、备份往返、编辑合并与不变量回归；修过的 bug 全部写成断言。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>桌面端</strong>：内容清单与安装包同步到 6.2.2，Windows 与 macOS（Apple 芯片 / Intel）在云端流水线原生构建。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>发布</strong>：安卓升到 623 / 6.2.2，APK 为 <code>app/jidiandian-6.2.2.apk</code>；网页与桌面内容为 <code>release/TraceDot-V6.2.2.html</code>。</p></li>
+        </ul>
+      </details>
+    </article><article class="glass-card cl-entry" id="v6-2-1" data-stage="stage-6">
       <span class="cl-node" aria-hidden="true"></span>
       <div class="cl-top">
         <div class="cl-verline">
           <h3 class="cl-ver">V6.2.1</h3>
-          <span class="cl-badge live">最新稳定版</span><span class="cl-badge">安卓端</span><span class="cl-badge">网页 / 桌面</span>
+          <span class="cl-badge">稳定版</span><span class="cl-badge">安卓端</span><span class="cl-badge">网页 / 桌面</span>
         </div>
         <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-12-10</time>
       </div>
@@ -1941,7 +1980,7 @@
           <b>产品</b>
           <a href="index.html">官网首页</a>
           <a href="index.html#download">下载客户端</a>
-          <a href="https://jidiandian.top/release/TraceDot-V6.2.1.html" target="_blank" rel="noopener">在线应用</a>
+          <a href="https://jidiandian.top/release/TraceDot-V6.2.2.html" target="_blank" rel="noopener">在线应用</a>
           <a href="changelog.html">更新日志</a>
         </div>
         <div class="foot-col">

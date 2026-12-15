@@ -1,12 +1,12 @@
 {
-  "version": "6.2.1",
-  "file": "TraceDot-V6.2.1.html",
-  "url": "https://jidiandian.top/release/TraceDot-V6.2.1.html",
-  "updated": "2026-12-10",
-  "note": "桌面端内测内容清单。本轮内测通道与正式通道指向同一份 V6.2.1 内容。",
+  "version": "6.2.2",
+  "file": "TraceDot-V6.2.2.html",
+  "url": "https://jidiandian.top/release/TraceDot-V6.2.2.html",
+  "updated": "2026-12-15",
+  "note": "桌面端内测内容清单。本轮内测通道与正式通道指向同一份 V6.2.2 内容。",
   "changelog": [
-    "V6.2.1：内测与正式通道同步",
-    "100 个成就上线，每个成就独立图标",
-    "二等座（无座）、附加信息二自定义、成就弹层遮挡修复"
+    "V6.2.2：内测与正式通道同步",
+    "负值与残缺日期的统计口径修复，成就统计与安卓端一致",
+    "导入报告条数、新增条数与实际落库条数一致"
   ]
 }

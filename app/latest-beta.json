@@ -1,15 +1,14 @@
 {
   "apk": {
-    "versionCode": 622,
-    "versionName": "6.2.1",
-    "url": "https://jidiandian.top/app/jidiandian-6.2.1.apk?v=622",
-    "publishedAt": 1796952000000
+    "versionCode": 623,
+    "versionName": "6.2.2",
+    "url": "https://jidiandian.top/app/jidiandian-6.2.2.apk?v=623",
+    "publishedAt": 1797264000000
   },
   "page": "https://jidiandian.top/website/#download",
   "changelog": [
-    "V6.2.1（versionCode 622）：正式与内测渠道同步",
-    "成就系统上线，共 100 个成就，每个成就独立图标",
-    "火车票新增「二等座（无座）」；修复工坊表单字体；更新日志读取官网原文",
-    "设置分组与成就卡片布局调整；网页端成就弹层遮挡已修复"
+    "V6.2.2（versionCode 623）：正式与内测渠道同步",
+    "修复导入重复记录互相覆盖、负值入库、残缺日期算出假月份三类数据问题",
+    "增量构建 14.4 秒 → 1.6 秒；新增 35 例单元测试"
   ]
 }
