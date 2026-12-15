@@ -1,15 +1,15 @@
 {
   "apk": {
-    "versionCode": 624,
-    "versionName": "6.2.3",
-    "url": "https://jidiandian.top/app/jidiandian-6.2.3.apk?v=624",
-    "publishedAt": 1797350400000
+    "versionCode": 625,
+    "versionName": "6.2.4",
+    "url": "https://jidiandian.top/app/jidiandian-6.2.4.apk?v=625",
+    "publishedAt": 1797436800000
   },
   "page": "https://jidiandian.top/website/#download",
   "changelog": [
-    "V6.2.3（versionCode 624）：正式与内测渠道同步",
-    "行程地图整版重做：去卡片、去连线、热力改柱状、最近行程改时间轴",
-    "状态栏透明与顶部弥散光；底栏工坊按钮改主题色",
-    "桌面端补齐云端激活码门禁"
+    "V6.2.4（versionCode 625）：正式与内测渠道同步",
+    "深色模式下珍藏册与行程地图的高亮块全部压暗，正文对比度恢复",
+    "行程地图：数字卡与最近行程卡改深卡面，主场胶囊改暗底蓝字，热力柱降亮度",
+    "全屏地图页跟随深色主题；浅色模式无变化"
   ]
 }
