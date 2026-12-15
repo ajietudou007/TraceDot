@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>迹点点 TraceDot · 把每一次出发，变成一张会讲故事的票根</title>
-<meta name="description" content="迹点点 TraceDot V6.2.2：四大工坊、十种票面，把车票、登机牌、城市交通与影演票收进一本珍藏册；本地优先存储，可选账号与零知识加密备份，跨设备恢复。">
+<meta name="description" content="迹点点 TraceDot V6.2.3：四大工坊、十种票面，把车票、登机牌、城市交通与影演票收进一本珍藏册；本地优先存储，可选账号与零知识加密备份，跨设备恢复。V6.2.3 重做安卓行程地图，桌面端首次加入云端激活码门禁。">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="stylesheet" href="assets/jdd.css?v=20261119b">
@@ -17,7 +17,7 @@
     <a href="#top" class="brandmark" aria-label="迹点点首页">
       <img src="ic_brand_logo.png" alt="" width="34" height="34" decoding="async">
       <span class="bm-txt"><b>迹点点</b><i>TRACEDOT</i></span>
-      <span class="ver-tag">V6.2.2</span>
+      <span class="ver-tag">V6.2.3</span>
     </a>
     <nav class="nav-links" aria-label="主导航">
       <a href="#news">新版本</a>
@@ -58,7 +58,7 @@
   <div class="shell hero-inner">
     <span class="eyebrow">
       <span class="pulse"></span>
-      <span>TRACEDOT V6.2.2</span>
+      <span>TRACEDOT V6.2.3</span>
       <span class="sep"></span>
       <span class="light">本地优先 · 云端备份可选 · 开源</span>
     </span>
@@ -155,41 +155,41 @@
       <div class="news-left">
         <div class="news-meta">
           <span class="kicker">Latest release</span>
-          <span class="ver-tag">V6.2.2</span>
+          <span class="ver-tag">V6.2.3</span>
           <span class="news-date">2026-12-15</span>
         </div>
-        <h2 class="h2">更稳的一版，<br>让<em>数字不再撒谎</em>。</h2>
+        <h2 class="h2">地图回到绝对主角，<br>桌面端<em>先验明正身</em>。</h2>
         <p class="lead">
-          V6.2.2 不新增功能，只收口数据正确性与构建速度：导入备份的条数终于和实际落库一致，
-          负票价与负里程不再悄悄抵消总账，残缺日期不再造出「2024-13」这种假月份；
-          三端成就统计使用同一套口径，增量构建从 14.4 秒降到 1.6 秒。
+          安卓端把行程地图整版重做：去掉白底卡片与城市连线，热力改成柱状，最近行程改成时间轴；
+          桌面端首次引入云端激活码门禁，启动先校验授权，三端使用同一套口径。
+          本次网页端内容没有改动，仍是 V6.2.2。
         </p>
         <div class="news-foot">
-          <span class="news-pill">网页 / 桌面 · V6.2.2 · 安卓 V6.2.2（623）</span>
-          <a class="sec-link" href="changelog.html#v6-2-2">查看完整条目 <span>↗</span></a>
+          <span class="news-pill">网页内容 V6.2.2 · 安卓 V6.2.3（624） · 桌面安装包 V6.2.3</span>
+          <a class="sec-link" href="changelog.html#v6-2-3">查看完整条目 <span>↗</span></a>
         </div>
       </div>
       <div class="news-right">
         <div class="news-list">
           <div class="news-item">
             <span class="ni-no">01</span>
-            <div><b>导入条数终于对得上</b><p>同一趟车的重复记录不再互相覆盖：提示导入几条、新增几条，落库就是几条。</p></div>
+            <div><b>地图回到绝对主角</b><p>不再套白底卡片、越过左右页边距，去掉全部城市连线；钉点改实心圆，只给选中城市显示名字。</p></div>
           </div>
           <div class="news-item">
             <span class="ni-no">02</span>
-            <div><b>负票价、负里程不入库</b><p>导入的负金额与负里程按「未填」处理，不再抵消总花费、总里程与单程最大值。</p></div>
+            <div><b>热力改柱状，行程改时间轴</b><p>柱高对应票根数，当前月份橙色；最近行程从列表换成一条时间轴。</p></div>
           </div>
           <div class="news-item">
             <span class="ni-no">03</span>
-            <div><b>假月份已修复</b><p>2024-13-01、2023-02-30、2024-05 这类残缺日期不再计入月份，「月月出行」不再虚增。</p></div>
+            <div><b>桌面端先验激活码</b><p>无凭证只显示激活窗口：不下载内容、不拉语音服务、不建主窗口，关窗即退出。</p></div>
           </div>
           <div class="news-item">
             <span class="ni-no">04</span>
-            <div><b>增量构建 14.4 秒 → 1.6 秒</b><p>开启 Gradle 配置缓存与构建缓存，改一行代码后重新打包几乎瞬时完成。</p></div>
+            <div><b>有凭证不打扰</b><p>正常进入后后台静默复检；只有云端明确吊销 / 停用 / 过期才踢回激活页，断网与 5xx 不拦。</p></div>
           </div>
           <div class="news-item">
             <span class="ni-no">05</span>
-            <div><b>35 例回归测试</b><p>成就规则、备份导入导出、编辑合并不变量全部有断言，修过的 bug 不会再回来。</p></div>
+            <div><b>左栏改行程概览 · 字号自适应</b><p>城市数、票根数、累计里程、跨城段数加可滚动城市榜；胶囊与按钮改最小高度，放大字号不再被压扁。</p></div>
           </div>
         </div>
       </div>
@@ -473,10 +473,10 @@
         <div>
           <span class="kicker">Download</span>
           <h2 class="h2">选一个平台，<br>把票根收进来。</h2>
-          <p class="lead">网页端免安装，安卓与桌面端为本地应用。网页端与桌面端内容为 <b>V6.2.2</b>，安卓端为 <b>V6.2.2</b>（versionCode 623）。桌面安装包为 6.2.2，与本版内容一致，启动后仍会自动检查内容更新；安卓 APK 可直接覆盖 6.0.x / 6.1.x 内测包。</p>
+          <p class="lead">网页端免安装，安卓与桌面端为本地应用。网页端内容仍是 <b>V6.2.2</b>（本次未改）；安卓端为 <b>V6.2.3</b>（versionCode 624），桌面安装包为 <b>6.2.3</b>，首次启动会先校验云端激活码。桌面安装包版本高于内容版本属正常，启动后仍会自动检查内容更新；安卓 APK 可直接覆盖 6.0.x / 6.1.x 内测包。</p>
         </div>
         <div style="display:flex;flex-direction:column;align-items:flex-end;gap:8px">
-          <span class="dl-badge"><i></i>STABLE · V6.2.2</span>
+          <span class="dl-badge"><i></i>STABLE · V6.2.3</span>
           <span class="dl-line" id="dlLineHint"></span>
         </div>
       </div>
@@ -487,12 +487,12 @@
           <p>浏览器直接打开，免安装；数据存在本机浏览器。</p>
         </div>
         <div class="plat">
-          <div class="pl-top"><b>桌面端</b><span class="st">V6.2.2</span></div>
-          <p>Windows 安装版 / 便携版，macOS Apple 芯片与 Intel；安装包为 6.2.2，与内容同版本，内置标贝离线语音。</p>
+          <div class="pl-top"><b>桌面端</b><span class="st">V6.2.3</span></div>
+          <p>Windows 安装版 / 便携版，macOS Apple 芯片与 Intel；安装包为 6.2.3，启动先校验云端激活码，内置标贝离线语音。</p>
         </div>
         <div class="plat">
-          <div class="pl-top"><b>安卓端</b><span class="st">V6.2.2</span></div>
-          <p>正式版 APK（versionCode 623），可覆盖 6.0.x 与 6.1.x 内测包。</p>
+          <div class="pl-top"><b>安卓端</b><span class="st">V6.2.3</span></div>
+          <p>正式版 APK（versionCode 624），可覆盖 6.0.x 与 6.1.x 内测包。</p>
         </div>
         <div class="plat">
           <div class="pl-top"><b>安卓 V6</b><span class="st">正式</span></div>
@@ -510,33 +510,33 @@
           </a>
           <a class="dl-item" href="changelog.html">
             <span class="di-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.6h14v15H5z"/><path d="M8.4 9h7.2"/><path d="M8.4 12.6h7.2"/><path d="M8.4 16.2h4.2"/></svg></span>
-            <span class="di-txt"><b>本版更新说明</b><i>V6.2.2 · 导入计数 · 负值清洗 · 假月份修复</i></span>
+            <span class="di-txt"><b>本版更新说明</b><i>V6.2.3 · 地图重做 · 柱状热力 · 时间轴 · 桌面激活门禁</i></span>
             <span class="di-act">查看 →</span>
           </a>
         </div>
 
         <div class="dl-group">
           <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.8" width="10" height="18.4" rx="2.6"/><path d="M10.4 18.4h3.2"/></svg>安卓端 · Android</h3>
-          <a class="dl-item" href="https://jidiandian.top/app/jidiandian-6.2.2.apk?v=623" target="_blank" rel="noopener">
+          <a class="dl-item" href="https://jidiandian.top/app/jidiandian-6.2.3.apk?v=624" target="_blank" rel="noopener">
             <span class="di-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.6v11.6"/><path d="M7.4 10.8 12 15.4l4.6-4.6"/><path d="M4.6 19.4h14.8"/></svg></span>
-            <span class="di-txt"><b>安卓 APK · V6.2.2</b><i>正式版 · versionCode 623 · 直接安装</i></span>
+            <span class="di-txt"><b>安卓 APK · V6.2.3</b><i>正式版 · versionCode 624 · 直接安装</i></span>
             <span class="di-act">下载 ↓</span>
           </a>
-          <a class="dl-item" href="changelog.html#v6-2-2">
+          <a class="dl-item" href="changelog.html#v6-2-3">
             <span class="di-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.4 19 19H5z"/><path d="M12 9v4"/><path d="M12 16v.2"/></svg></span>
-            <span class="di-txt"><b>V6.2.2 更新说明</b><i>数据修复 · 负值清洗 · 假月份 · 构建提速</i></span>
+            <span class="di-txt"><b>V6.2.3 更新说明</b><i>地图重做 · 柱状热力 · 时间轴 · 桌面激活门禁</i></span>
             <span class="di-act">看说明 →</span>
           </a>
         </div>
 
         <div class="dl-group">
           <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="4.6" width="16.8" height="11.2" rx="1.8"/><path d="M8.4 19.4h7.2"/></svg>Windows · 桌面端</h3>
-          <a class="dl-item js-gh-dl" href="https://github.com/ajietudou007/TraceDot/releases/download/v6.2.2/TraceDot-Setup-6.2.2-x64.exe" target="_blank" rel="noopener">
+          <a class="dl-item js-gh-dl" href="https://github.com/ajietudou007/TraceDot/releases/download/v6.2.3/TraceDot-Setup-6.2.3-x64.exe" target="_blank" rel="noopener">
             <span class="di-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.6v11.6"/><path d="M7.4 10.8 12 15.4l4.6-4.6"/><path d="M4.6 19.4h14.8"/></svg></span>
             <span class="di-txt"><b>安装版 · x64</b><i>开始菜单与卸载入口 · 内置离线语音</i></span>
             <span class="di-act">下载 ↓</span>
           </a>
-          <a class="dl-item js-gh-dl" href="https://github.com/ajietudou007/TraceDot/releases/download/v6.2.2/TraceDot-6.2.2-portable-x64.zip" target="_blank" rel="noopener">
+          <a class="dl-item js-gh-dl" href="https://github.com/ajietudou007/TraceDot/releases/download/v6.2.3/TraceDot-6.2.3-portable-x64.zip" target="_blank" rel="noopener">
             <span class="di-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.6 7.4h6v6h-6z"/><path d="M13.4 7.4h6v6h-6z"/><path d="M4.6 15.6h6v4h-6z"/><path d="M13.4 15.6h6v4h-6z"/></svg></span>
             <span class="di-txt"><b>便携版 · x64</b><i>解压即用 · 内置离线语音</i></span>
             <span class="di-act">下载 ↓</span>
@@ -545,12 +545,12 @@
 
         <div class="dl-group">
           <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.4" y="4.4" width="17.2" height="12" rx="1.8"/><path d="M8.4 20h7.2"/><path d="M12 16.4V20"/></svg>macOS · 桌面端</h3>
-          <a class="dl-item js-gh-dl" href="https://github.com/ajietudou007/TraceDot/releases/download/v6.2.2/TraceDot-6.2.2-arm64.dmg" target="_blank" rel="noopener">
+          <a class="dl-item js-gh-dl" href="https://github.com/ajietudou007/TraceDot/releases/download/v6.2.3/TraceDot-6.2.3-arm64.dmg" target="_blank" rel="noopener">
             <span class="di-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.6v11.6"/><path d="M7.4 10.8 12 15.4l4.6-4.6"/><path d="M4.6 19.4h14.8"/></svg></span>
             <span class="di-txt"><b>Apple 芯片 · arm64</b><i>M 系列芯片 · 内置离线语音</i></span>
             <span class="di-act">下载 ↓</span>
           </a>
-          <a class="dl-item js-gh-dl" href="https://github.com/ajietudou007/TraceDot/releases/download/v6.2.2/TraceDot-6.2.2-x64.dmg" target="_blank" rel="noopener">
+          <a class="dl-item js-gh-dl" href="https://github.com/ajietudou007/TraceDot/releases/download/v6.2.3/TraceDot-6.2.3-x64.dmg" target="_blank" rel="noopener">
             <span class="di-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.4 5.4h13.2v13.2H5.4z"/><path d="M9 9h6v6H9z"/></svg></span>
             <span class="di-txt"><b>Intel 芯片 · x64</b><i>2020 年前的 Mac · 内置离线语音</i></span>
             <span class="di-act">下载 ↓</span>
@@ -777,7 +777,7 @@
     </p>
     <div class="foot-base">
       <span>© 2026 迹点点 TraceDot · 阿杰同学</span>
-      <span>V6.2.2 · 2026-12-15 · 保持独立，保持可用</span>
+      <span>V6.2.3 · 2026-12-15 · 保持独立，保持可用</span>
     </div>
   </div>
 </footer>

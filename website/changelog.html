@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>更新日志 · 迹点点 TraceDot V6.2.2</title>
-<meta name="description" content="迹点点 TraceDot 完整版本演进史：从前身「12306 火车票票根编辑器」一路走到 V6.2.2（导入计数、负值清洗与假月份修复），六个阶段共 59 组版本记录。">
+<title>更新日志 · 迹点点 TraceDot V6.2.3</title>
+<meta name="description" content="迹点点 TraceDot 完整版本演进史：从前身「12306 火车票票根编辑器」一路走到 V6.2.3（安卓行程地图整版重做与桌面端激活码门禁），六个阶段共 60 组版本记录。">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="stylesheet" href="assets/jdd.css">
@@ -16,7 +16,7 @@
     <a href="index.html" class="brandmark" aria-label="迹点点首页">
       <img src="ic_brand_logo.png" alt="" width="34" height="34" decoding="async">
       <span class="bm-txt"><b>迹点点</b><i>TRACEDOT</i></span>
-      <span class="ver-tag">V6.2.0</span>
+      <span class="ver-tag">V6.2.3</span>
     </a>
     <nav class="nav-links" aria-label="主导航">
       <a href="index.html#news">新版本</a>
@@ -59,12 +59,12 @@
         <span class="light">遵循 Keep a Changelog</span>
       </span>
       <h1>每一次出发与沉淀，<br>都留在这条<em>时间轴</em>上。</h1>
-      <p class="cl-hero-lead">从前身「12306 火车票票根编辑器」，一路走到四个工坊、十种票面、账号与加密备份的 V6.2.2，共六个阶段、59 组版本记录。这里写下每次技术取舍、视觉重塑，也写下那些被修掉的坑；最新一版把导入计数、负值与残缺日期的统计口径收口，三端使用同一套规则，增量构建从 14.4 秒降到 1.6 秒。</p>
+      <p class="cl-hero-lead">从前身「12306 火车票票根编辑器」，一路走到四个工坊、十种票面、账号与加密备份的 V6.2.3，共六个阶段、60 组版本记录。这里写下每次技术取舍、视觉重塑，也写下那些被修掉的坑；最新一版把安卓行程地图整版重做——地图回到绝对主角，热力改柱状、最近行程改时间轴，桌面端首次引入云端激活码门禁，三端启动校验口径统一。</p>
     </div>
     <div class="cl-stats" aria-label="版本统计">
       <div class="cl-stat"><b>57</b><i>收录迭代版本</i></div>
       <div class="cl-stat"><b>6</b><i>大演进阶段</i></div>
-      <div class="cl-stat"><b>V6.2.0</b><i>当前稳定版本</i></div>
+      <div class="cl-stat"><b>V6.2.3</b><i>当前稳定版本</i></div>
       <div class="cl-stat"><b>MIT</b><i>全部源码公开</i></div>
     </div>
   </div>
@@ -90,14 +90,58 @@
   <div class="cl-stream" id="clStream">
     <div class="cl-stage" data-stage="stage-6">
       <span class="cl-stage-no">六</span>
-      <div><h2>第六阶段 · V5.5 → V6.2.2 原生重构与账号体系</h2><i>2026-11-10 ~ 12-15 · 19 条</i></div>
+      <div><h2>第六阶段 · V5.5 → V6.2.3 原生重构与账号体系</h2><i>2026-11-10 ~ 12-15 · 20 条</i></div>
     </div>
-    <article class="glass-card cl-entry" id="v6-2-2" data-stage="stage-6">
+    <article class="glass-card cl-entry" id="v6-2-3" data-stage="stage-6">
+      <span class="cl-node" aria-hidden="true"></span>
+      <div class="cl-top">
+        <div class="cl-verline">
+          <h3 class="cl-ver">V6.2.3</h3>
+          <span class="cl-badge live">最新稳定版</span><span class="cl-badge">安卓端</span><span class="cl-badge">桌面端</span>
+        </div>
+        <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-12-15</time>
+      </div>
+      <div class="cl-hls">
+        <div class="cl-hl ">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s6.4-5.6 6.4-11A6.4 6.4 0 0 0 5.6 10c0 5.4 6.4 11 6.4 11z"/><circle cx="12" cy="10" r="2.2"/></svg></span>地图回到绝对主角</div>
+          <p>安卓端行程地图整版重做：不再套白底卡片并越过左右页边距，去掉全部城市连线；钉点改实心圆，只给选中城市显示名字。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 19.4V13"/><path d="M9.6 19.4V8.6"/><path d="M14.8 19.4v-4.8"/><path d="M20 19.4V5.4"/></svg></span>热力改柱状，行程改时间轴</div>
+          <p>出行热力从色块换成柱状图，柱高对应票根数、当前月份橙色；最近行程从列表换成一条时间轴。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.4" cy="12" r="3.6"/><path d="M12 12h8.4"/><path d="M17.4 12v2.6"/><path d="M20.4 12v1.8"/></svg></span>桌面端首次加入激活码门禁</div>
+          <p>启动先校验云端激活码：无凭证只显示激活窗口，不下载内容、不拉语音服务、不建主窗口，关窗即退出；有凭证正常进入。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="13.6" rx="2"/><path d="M10 5.2v13.6"/></svg></span>左栏改行程概览，字号自适应</div>
+          <p>全屏地图左栏改为「行程概览」；胶囊与按钮改最小高度，调整系统字号不再被压扁。</p>
+        </div>
+      </div>
+      <details class="cl-more" open>
+        <summary><span class="cl-caret"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 9V4.4H9"/><path d="M14 4.4h5.6V10"/><path d="M19.6 15v4.6H14"/><path d="M10 19.6H4.4V15"/></svg></span>详细条目 (Changes &amp; Fixes) <b>12</b></summary>
+        <ul class="cl-items">
+          <li class="is-primary"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>桌面端激活码门禁</strong>：无凭证只显示激活窗口，不下载内容、不拉语音服务、不建主窗口，关窗即退出；有凭证正常进入并后台静默复检，只有云端明确吊销 / 停用 / 过期 / 未生效 / 凭证无效才踢回激活页，断网与 5xx 不拦。三端启动校验口径统一。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>全屏地图左栏改「行程概览」</strong>：城市数、票根数、累计里程、跨城段数，加可滚动城市榜；栏宽随屏幕伸缩。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>首屏票种条与最近票根</strong>：首屏新增高低错开的票种条与最近票根。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>地图不再套白底卡片</strong>：地图越过左右页边距，去掉全部城市连线；钉点改实心圆，只给选中城市显示名字。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>出行热力改柱状图</strong>：柱高对应票根数，当前月份橙色。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>最近行程改时间轴</strong>：从列表改为时间轴。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>状态栏透明</strong>：顶部只保留实时模糊，弥散光铺到屏幕顶端，模糊不再随触摸冻结。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>底栏工坊按钮改主题色</strong>：主题色实心圆 + 反白加号。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>字号自适应</strong>：胶囊与按钮改最小高度，调整系统字号不再被压扁。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>时间轴竖线</strong>：不再断成一节一节。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>「更多数据」展开停在半截</strong>：现在把「首程 / 最近 / 平均间隔」顶到屏幕顶部。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>地图页「全部票根」</strong>：跳转到珍藏册，且点击区域扩大。</p></li>
+        </ul>
+      </details>
+    </article><article class="glass-card cl-entry" id="v6-2-2" data-stage="stage-6">
       <span class="cl-node" aria-hidden="true"></span>
       <div class="cl-top">
         <div class="cl-verline">
           <h3 class="cl-ver">V6.2.2</h3>
-          <span class="cl-badge live">最新稳定版</span><span class="cl-badge">安卓端</span><span class="cl-badge">网页 / 桌面</span>
+          <span class="cl-badge">稳定版</span><span class="cl-badge">安卓端</span><span class="cl-badge">网页 / 桌面</span>
         </div>
         <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-12-15</time>
       </div>

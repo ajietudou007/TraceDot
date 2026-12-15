@@ -1,4 +1,4 @@
-const { app, BrowserWindow, shell, Menu, dialog, screen, session, ipcMain } = require('electron');
+const { app, BrowserWindow, shell, Menu, dialog, screen, session, ipcMain, nativeTheme } = require('electron');
 const path = require('path');
 const fs = require('fs');
 const https = require('https');
@@ -996,6 +996,268 @@ function appMenuExtra() {
   ];
 }
 
+/* ---------- 激活门禁 ----------
+   与安卓端共用同一套云端激活接口（03_云端服务/src/activation.js）：
+   - 本机没有凭证：只开激活窗口，不下载网页内容、不拉语音服务、不建主窗口；关窗即退出，无法跳过。
+   - 有凭证：静默复检，只有云端明确返回吊销 / 停用 / 过期这一类 code 才踢回激活；
+     网络不可达、超时、5xx 一律视为暂时无法判定，保持可用。 */
+const ACTIVATION_API = 'https://api.jidiandian.top';
+const ACTIVATION_LOCK_CODES = new Set([
+  'INVALID_TOKEN', 'INVALID_CODE', 'CODE_NOT_FOUND', 'CODE_EXPIRED',
+  'CODE_DISABLED', 'CODE_REVOKED', 'CODE_EXHAUSTED', 'CODE_NOT_STARTED', 'DEVICE_REVOKED'
+]);
+const ACTIVATION_ACTIVATE_TIMEOUT_MS = 15000;
+const ACTIVATION_VERIFY_TIMEOUT_MS = 8000;
+
+let activationWin = null;
+let activationClosingForSuccess = false;
+let gatePassed = false;
+let gateTransition = false;
+let gateGeneration = 0;
+
+function activationFilePath() { return path.join(app.getPath('userData'), 'activation.json'); }
+
+function readActivation() {
+  try {
+    const obj = JSON.parse(fs.readFileSync(activationFilePath(), 'utf8'));
+    return {
+      deviceId: typeof obj.deviceId === 'string' ? obj.deviceId : '',
+      token: typeof obj.token === 'string' ? obj.token : '',
+      activatedAt: Number(obj.activatedAt) || 0,
+      lastCheckAt: Number(obj.lastCheckAt) || 0
+    };
+  } catch (e) {
+    return { deviceId: '', token: '', activatedAt: 0, lastCheckAt: 0 };
+  }
+}
+
+/* 合并写入：换 token 时保留 deviceId，清 token 时也不丢设备标识 */
+function writeActivation(patch) {
+  const next = Object.assign(readActivation(), patch);
+  if (!next.deviceId) next.deviceId = require('crypto').randomUUID();
+  try {
+    fs.mkdirSync(path.dirname(activationFilePath()), { recursive: true });
+    fs.writeFileSync(activationFilePath(), JSON.stringify(next), 'utf8');
+  } catch (e) {
+    console.warn('activation write failed:', e && e.message);
+  }
+  return next;
+}
+
+/* 返回 null 表示网络层失败（不可判定），否则返回 { status, data } */
+async function postActivation(pathname, payload, timeoutMs) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+  try {
+    const res = await fetch(ACTIVATION_API + pathname, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify(payload),
+      signal: ctrl.signal
+    });
+    const data = await res.json().catch(() => null);
+    return { status: res.status, data };
+  } catch (e) {
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+function activationPageHtml() {
+  return `<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>激活迹点点</title>
+<style>
+:root{--bg:#fbfbfd;--card:#ffffff;--line:rgba(19,47,88,.10);--text:#132f58;--sub:#64748b;--brand:#2e7ff2;--err:#d93f36}
+@media (prefers-color-scheme:dark){:root{--bg:#101418;--card:#171c22;--line:rgba(255,255,255,.10);--text:#eef2f7;--sub:#93a1b3;--brand:#5b9bff}}
+*{box-sizing:border-box}
+body{margin:0;height:100vh;display:flex;align-items:center;justify-content:center;background:var(--bg);
+font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;color:var(--text);-webkit-user-select:none}
+.card{width:100%;max-width:360px;padding:28px 24px;background:var(--card);border:1px solid var(--line);border-radius:20px;text-align:center}
+.logo{width:48px;height:48px;margin:0 auto 14px;border-radius:14px;background:var(--brand);color:#fff;
+font-size:22px;font-weight:700;display:flex;align-items:center;justify-content:center}
+h1{margin:0 0 6px;font-size:19px;font-weight:600}
+.sub{margin:0 0 18px;font-size:12.5px;color:var(--sub);line-height:1.6}
+input{width:100%;height:46px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:transparent;
+color:var(--text);font-size:14.5px;letter-spacing:.06em;text-align:center;outline:none;font-family:inherit}
+input:focus{border-color:var(--brand)}
+button{width:100%;height:46px;margin-top:12px;border:0;border-radius:12px;background:var(--brand);color:#fff;
+font-size:14.5px;font-weight:600;cursor:pointer;font-family:inherit}
+button:disabled{opacity:.55;cursor:default}
+.err{min-height:18px;margin:10px 0 0;font-size:12px;color:var(--err);line-height:1.5}
+.hint{margin:14px 0 0;font-size:11.5px;color:var(--sub)}
+</style></head>
+<body><div class="card">
+<div class="logo">迹</div>
+<h1>激活迹点点</h1>
+<p class="sub">请输入激活码以使用桌面端</p>
+<input id="code" maxlength="64" autocomplete="off" spellcheck="false" placeholder="JDD-XXXX-XXXX-XXXX">
+<button id="btn">激活</button>
+<p class="err" id="err"></p>
+<p class="hint">激活码在官网或购买凭证中查看，一个码可在多端使用</p>
+</div>
+<script>
+var input=document.getElementById('code'),btn=document.getElementById('btn'),errEl=document.getElementById('err');
+function setErr(t){errEl.textContent=t||''}
+function setBusy(b){btn.disabled=b;btn.textContent=b?'激活中…':'激活'}
+input.addEventListener('input',function(){
+  var pos=input.selectionStart;input.value=input.value.toUpperCase();input.setSelectionRange(pos,pos);
+});
+input.addEventListener('keydown',function(e){if(e.key==='Enter')go()});
+btn.addEventListener('click',go);
+function go(){
+  var code=input.value.trim().toUpperCase();
+  if(!code){setErr('请先输入激活码。');return}
+  if(!window.jddActivation||typeof window.jddActivation.activate!=='function'){setErr('激活通道未就绪，请重新启动应用。');return}
+  setErr('');setBusy(true);
+  window.jddActivation.activate(code).then(function(out){
+    if(out&&out.ok)return;
+    setBusy(false);setErr((out&&out.message)||'激活码不正确，请核对后重试。');
+  }).catch(function(){setBusy(false);setErr('激活失败，请重试。')});
+}
+input.focus();
+</script></body></html>`;
+}
+
+function openActivationWindow() {
+  if (activationWin && !activationWin.isDestroyed()) { activationWin.focus(); return activationWin; }
+  activationWin = new BrowserWindow({
+    width: 460,
+    height: 560,
+    resizable: false,
+    maximizable: false,
+    fullscreenable: false,
+    title: '激活迹点点',
+    backgroundColor: nativeTheme.shouldUseDarkColors ? '#101418' : '#fbfbfd',
+    autoHideMenuBar: true,
+    show: false,
+    webPreferences: {
+      preload: path.join(__dirname, 'preload.js'),
+      contextIsolation: true,
+      nodeIntegration: false,
+      sandbox: true
+    }
+  });
+  activationWin.once('ready-to-show', () => {
+    if (activationWin && !activationWin.isDestroyed()) activationWin.show();
+  });
+  activationWin.on('closed', () => {
+    activationWin = null;
+    /* 没激活就关窗 = 主动退出，不让应用留在无门禁状态 */
+    if (!activationClosingForSuccess && !gatePassed) app.quit();
+  });
+  /* 写到 userData 再用 loadFile：data: URL 的源不透明，preload 不保证生效 */
+  const file = path.join(app.getPath('userData'), 'activation.html');
+  try {
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    fs.writeFileSync(file, activationPageHtml(), 'utf8');
+    activationWin.loadFile(file);
+  } catch (e) {
+    console.warn('activation page failed:', e && e.message);
+  }
+  return activationWin;
+}
+
+function closeActivationWindow() {
+  if (!activationWin || activationWin.isDestroyed()) return;
+  activationClosingForSuccess = true;
+  activationWin.close();
+  activationClosingForSuccess = false;
+  activationWin = null;
+}
+
+/* 云端判定失效：清凭证、先开激活窗再关主窗（顺序反了会触发零窗口退出） */
+function enforceReactivation(reason) {
+  gateGeneration += 1;
+  gatePassed = false;
+  console.warn('activation revoked:', reason || 'unknown');
+  writeActivation({ token: '' });
+  openActivationWindow();
+  if (win && !win.isDestroyed()) {
+    const old = win;
+    win = null;
+    old.destroy();
+  }
+}
+
+async function verifyActivation(token) {
+  const before = gateGeneration;
+  const out = await postActivation('/api/activate/verify', { token }, ACTIVATION_VERIFY_TIMEOUT_MS);
+  if (!out) { console.log('activation verify unreachable, keep unlocked'); return; }
+  if (before !== gateGeneration) return;
+  if (out.status >= 200 && out.status < 300) {
+    writeActivation({ lastCheckAt: Date.now() });
+    return;
+  }
+  if (out.status >= 500) { console.log('activation verify server error ' + out.status + ', keep unlocked'); return; }
+  const code = out.data && out.data.code ? String(out.data.code) : '';
+  if (out.status !== 403 || !ACTIVATION_LOCK_CODES.has(code)) {
+    console.log('activation verify ' + out.status + ' code=' + (code || '-') + ', keep unlocked');
+    return;
+  }
+  enforceReactivation(code);
+}
+
+async function handleActivateRequest(_event, rawCode) {
+  const code = String(rawCode || '').trim().toUpperCase();
+  if (!code) return { ok: false, message: '请先输入激活码。' };
+  const activation = readActivation();
+  const out = await postActivation('/api/activate', {
+    code: code,
+    deviceId: activation.deviceId || writeActivation({}).deviceId,
+    platform: 'desktop',
+    appVersion: app.getVersion(),
+    channel: isBetaChannel() ? 'beta' : 'release'
+  }, ACTIVATION_ACTIVATE_TIMEOUT_MS);
+  if (!out) return { ok: false, message: '网络不可用，请联网后重试。' };
+  const data = out.data;
+  const token = data && typeof data.token === 'string' ? data.token.trim() : '';
+  if (out.status >= 200 && out.status < 300 && data && data.ok === true && token) {
+    writeActivation({ token: token, activatedAt: Date.now(), lastCheckAt: Date.now() });
+    console.log('activation ok, tier=' + (data.tier || '-'));
+    closeActivationWindow();
+    startApp().catch(() => {});
+    return { ok: true };
+  }
+  const message = data && typeof data.message === 'string' ? data.message.trim() : '';
+  console.log('activation failed status=' + out.status + ' code=' + ((data && data.code) || '-'));
+  return { ok: false, message: message || '激活码不正确，请核对后重试。' };
+}
+
+/* 门禁放行后的正常启动流程（原 whenReady 主体） */
+async function startApp() {
+  const gen = gateGeneration;
+  gateTransition = true;
+  try {
+    try {
+      setupCloudCors();
+    } catch (e) {
+      console.warn('cloud cors failed:', e && e.message);
+    }
+    try {
+      ensurePage();
+    } catch (e) {
+      console.warn('ensure page failed:', e && e.message);
+    }
+    buildMenu();
+    await startTtsService();
+    /* 启动期间后台复检已判定失效：不再建主窗口，留在激活界面 */
+    if (gen !== gateGeneration) return;
+    gatePassed = true;
+    createWindow();
+    setupUpdater();
+    if (app.isPackaged) {
+      /* 启动只做内容更新（用户感知的「版本」就是本体版本）。
+         壳更新不再自动弹窗：它只随大版本统一发布，用户可在「帮助」菜单手动检查。 */
+      setTimeout(() => checkContent(false), 9000);
+    }
+  } finally {
+    gateTransition = false;
+  }
+}
+
 app.whenReady().then(async () => {
   /* 网页侧设置通道：落标记文件；刚切到内测时立刻拉一次内测内容清单，
      用户申请获批后不用再手动点「检查内容更新」。 */
@@ -1004,31 +1266,27 @@ app.whenReady().then(async () => {
     writeBetaChannel(ch);
     if (!wasBeta && isBetaChannel()) setTimeout(() => checkContent(false), 500);
   });
-  try {
-    setupCloudCors();
-  } catch (e) {
-    console.warn('cloud cors failed:', e && e.message);
-  }
-  try {
-    ensurePage();
-  } catch (e) {
-    console.warn('ensure page failed:', e && e.message);
-  }
-  buildMenu();
-  await startTtsService();
-  createWindow();
-  setupUpdater();
-  if (app.isPackaged) {
-    /* 启动只做内容更新（用户感知的「版本」就是本体版本）。
-       壳更新不再自动弹窗：它只随大版本统一发布，用户可在「帮助」菜单手动检查。 */
-    setTimeout(() => checkContent(false), 9000);
-  }
+  /* 激活窗口唯一的通信入口 */
+  ipcMain.handle('jdd:activate', handleActivateRequest);
   app.on('activate', () => {
-    if (BrowserWindow.getAllWindows().length === 0) createWindow();
+    if (activationWin && !activationWin.isDestroyed()) { activationWin.focus(); return; }
+    if (gatePassed && BrowserWindow.getAllWindows().length === 0) createWindow();
   });
+
+  const activation = readActivation();
+  if (!activation.token) {
+    console.log('no activation token, show gate');
+    openActivationWindow();
+    return;
+  }
+  /* 复检与启动并行，静默进行，不额外拖延主窗口显示 */
+  verifyActivation(activation.token).catch(() => {});
+  await startApp();
 });
 
 app.on('window-all-closed', () => {
+  /* 激活成功到主窗口出现之间会短暂没有窗口，此时不能退出 */
+  if (gateTransition) return;
   if (process.platform !== 'darwin') app.quit();
 });
 
