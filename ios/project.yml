@@ -1,0 +1,65 @@
+name: Jidiandian
+options:
+  bundleIdPrefix: top.jidiandian
+  deploymentTarget:
+    iOS: "16.0"
+  developmentLanguage: zh-Hans
+  createIntermediateGroups: true
+  xcodeVersion: "15.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    # 只适配 iPhone 直板机，不包含 iPad / Mac Catalyst
+    TARGETED_DEVICE_FAMILY: "1"
+    SUPPORTS_MACCATALYST: "NO"
+    MARKETING_VERSION: "6.2.4"
+    CURRENT_PROJECT_VERSION: "625"
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: "NO"
+    SWIFT_STRICT_CONCURRENCY: minimal
+
+targets:
+  Jidiandian:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: Jidiandian
+        excludes:
+          - "Resources"
+    resources:
+      - path: Jidiandian/Resources
+    settings:
+      base:
+        PRODUCT_NAME: Jidiandian
+        PRODUCT_BUNDLE_IDENTIFIER: top.jidiandian.app
+    info:
+      path: Jidiandian/Info.plist
+      properties:
+        CFBundleDisplayName: 迹点点
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        UILaunchScreen:
+          UIColorName: ""
+        # 仅竖屏：iPhone 直板机
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UIRequiresFullScreen: true
+        UIStatusBarStyle: UIStatusBarStyleDefault
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        ITSAppUsesNonExemptEncryption: false
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+
+schemes:
+  Jidiandian:
+    build:
+      targets:
+        Jidiandian: all
+    run:
+      config: Debug
+    archive:
+      config: Release

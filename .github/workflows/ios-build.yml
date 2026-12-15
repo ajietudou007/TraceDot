@@ -1,0 +1,114 @@
+name: build-ios
+
+# Windows 上无法编译 iOS（需要 Xcode + iOS SDK），
+# 这里用 macOS runner 做真实编译：Debug 模拟器包 + Release 无签名设备包。
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "ios/**"
+      - ".github/workflows/ios-build.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Xcode 编译（iPhone only）
+    runs-on: macos-14
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: 打印工具链版本
+        run: |
+          xcodebuild -version
+          xcode-select -p
+
+      - name: 安装 XcodeGen
+        run: |
+          if command -v xcodegen >/dev/null 2>&1; then
+            echo "xcodegen 已预装"
+          else
+            brew install xcodegen
+          fi
+          xcodegen --version
+
+      - name: 生成工程
+        working-directory: ios
+        run: |
+          xcodegen generate
+          ls -la
+          # 生成结果必须只含 iPhone
+          grep -q 'TARGETED_DEVICE_FAMILY = 1' Jidiandian.xcodeproj/project.pbxproj \
+            && echo "TARGETED_DEVICE_FAMILY = 1 OK" \
+            || (echo "工程不是 iPhone only，拒绝构建" && exit 1)
+
+      - name: 编译 Debug（iPhone 模拟器，免签名）
+        working-directory: ios
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project Jidiandian.xcodeproj \
+            -scheme Jidiandian \
+            -configuration Debug \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build \
+            -resultBundlePath logs/Debug.xcresult \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            build
+
+      - name: 编译 Release（真机架构，无签名）
+        working-directory: ios
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project Jidiandian.xcodeproj \
+            -scheme Jidiandian \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build-release \
+            -resultBundlePath logs/Release.xcresult \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            build
+
+      - name: 打包产物
+        working-directory: ios
+        run: |
+          mkdir -p artifacts
+          APP_SIM="build/Build/Products/Debug-iphonesimulator/Jidiandian.app"
+          APP_DEV="build-release/Build/Products/Release-iphoneos/Jidiandian.app"
+          if [ -d "$APP_SIM" ]; then
+            ditto -c -k --sequesterRsrc --keepParent "$APP_SIM" artifacts/Jidiandian-simulator-debug.zip
+          fi
+          if [ -d "$APP_DEV" ]; then
+            ditto -c -k --sequesterRsrc --keepParent "$APP_DEV" artifacts/Jidiandian-device-release-unsigned.zip
+          fi
+          ls -lh artifacts
+
+      - name: 上传编译产物
+        uses: actions/upload-artifact@v4
+        with:
+          name: jidiandian-ios-${{ github.sha }}
+          path: ios/artifacts/*
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: 上传编译日志（失败时）
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ios-build-logs-${{ github.sha }}
+          path: ios/logs/**/*.xcresult
+          if-no-files-found: ignore
+          retention-days: 7

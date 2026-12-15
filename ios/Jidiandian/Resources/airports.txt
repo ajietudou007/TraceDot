@@ -1,0 +1,8591 @@
+AAA||Anaa|
+AAB||Tanbar|
+AAC||El Arish|
+AAD||Adado|
+AAE||Annaba|
+AAF||Apalachicola|
+AAH||Aachen|
+AAI||Arraias|
+AAJ||Awaradam|
+AAK||Buariki|
+AAL||Aalborg|
+AAM||Malamala|
+AAN||Al Ain|
+AAO||Anaco|
+AAP||Samarinda|休斯顿
+AAQ||Krasnyi Kurgan|
+AAR||Aarhus|
+AAS||Apalapsili|
+AAT||Altay|阿勒泰雪都
+AAU||Asau|
+AAV||Surallah|
+AAX||Araxá|
+AAY||Al Ghaydah|
+AAZ||Quezaltenango|
+ABA||Abakan|
+ABB||Asaba|
+ABC||Albacete|
+ABD||Abadan|
+ABE||Allentown/Bethlehem|
+ABF||Abaiang|
+ABG||Abingdon Downs|
+ABH||Alpha|
+ABI||Abilene|
+ABJ||Abidjan|
+ABK||Kebri Dahar|
+ABL||Ambler|
+ABM||Bamaga|
+ABN||Albina|
+ABO||Aboisso|
+ABP||Atkamba Mission|
+ABQ||Albuquerque|
+ABR||Aberdeen|
+ABS||Abu Simbel|
+ABT||Al-Baha|
+ABU||Atambua|
+ABV||Abuja|
+ABX||East Albury|
+ABY||Albany|
+ABZ||Aberdeen|
+ACA||Acapulco|
+ACB||Bellaire|
+ACC||Accra|
+ACD||Acandí|
+ACE||San Bartolomé|
+ACF||Aral|布里斯班
+ACH||St. Gallen|
+ACI||Saint Anne|
+ACJ||Anuradhapura|
+ACK||Nantucket|
+ACM||Arica|
+ACN||Ciudad Acuña|
+ACO||Cóbano|
+ACP||Maragheh|
+ACR||Araracuara|
+ACS||Achinsk|
+ACT||Waco|
+ACU||Mamitupu|
+ACV||Arcata/Eureka|
+ACX||Xingyi|兴义万峰林
+ACY||Atlantic City|
+ACZ||Zabol|
+ADA||Seyhan|
+ADB||Gaziemir|
+ADC||Andekombe|
+ADD|亚的斯亚贝巴|Addis Ababa|亚的斯亚贝巴
+ADE||Aden|
+ADF||Adıyaman|
+ADG||Adrian|
+ADH||Aldan|
+ADI||Arandis|
+ADJ||Amman|
+ADK||Adak|
+ADL||Adelaide|
+ADM||Ardmore|
+ADO||Andamooka|
+ADP||Ampara|
+ADQ||Kodiak|
+ADR||Andrews|
+ADS||Dallas|
+ADT||Ada|
+ADU||Ardabil|
+ADV||El Daein|
+ADW||Camp Springs|
+ADX||Leuchars, Fife|
+ADY||Alldays|
+ADZ||San Andrés|
+AEA||Abemama|
+AEB||Baise|百色巴马
+AEE||Adar|
+AEG||Padang Sidempuan|
+AEH||Abeche|
+AEK||Aseki|
+AEL||Albert Lea|
+AEM||Amgu|
+AEO||Aioun El Atrouss|
+AEP||Buenos Aires|
+AEQ||Chifeng|
+AER||Sochi|
+AES||Ålesund|
+AET||Allakaket|
+AEU||Abu Musa|
+AEX||Alexandria|
+AEY||Akureyri|
+AFA||San Rafael|
+AFD||Port Alfred|
+AFF||Colorado Springs|
+AFI||Amalfi|
+AFK||Ampara|
+AFL||Alta Floresta|
+AFN||Jaffrey|
+AFO||Afton|
+AFR||Afore|
+AFS||Zarafshan|
+AFT||Bila|
+AFW||Fort Worth|
+AFY||Afyonkarahisar|
+AFZ||Sabzevar|
+AGA||Agadir|
+AGB||Augsburg|
+AGC||Pittsburgh|
+AGD||Anggi-Papua Island|
+AGE||Wangerooge|
+AGF||Agen|
+AGG||Angoram|
+AGH||Ängelholm|
+AGI||Wageningen|
+AGJ||Aguni|
+AGK||Kagua|
+AGL||Wanigela|
+AGN||Angoon|
+AGO||Magnolia|
+AGP||Málaga|
+AGR||Agra|
+AGS||Augusta|
+AGT||Ciudad del Este|
+AGU||Aguascalientes|
+AGV||Acarigua|
+AGW||Agnew|
+AGX||Agatti|
+AGZ||Aggeneys|
+AHA||Ambikapur|
+AHB||Abha|
+AHC||Herlong|
+AHD||Ardmore|
+AHE||Ahe Atoll|
+AHF||Arapahoe|
+AHG||Vingt Cinq|
+AHH||Amery|
+AHI||Amahai|
+AHJ||Ngawa|阿坝红原
+AHL||Aishalton|
+AHM||Ashland|
+AHN||Athens|雅典
+AHO||Alghero|
+AHS||Ahuas|
+AHU||Al Hoceima|
+AHY||Ambatolahy|
+AHZ||Huez, Isère|
+AIA||Alliance|
+AIC||Bigatyelang Island|
+AID||Anderson|
+AIE||Aiome|
+AIF||Assis|
+AIG||Yalinga|
+AIH||Aiambak|
+AII||Ali-Sabieh|
+AIK||Aiken|
+AIL||Isla Lorenzo Bello|
+AIM||Ailuk Island|
+AIN||Wainwright|
+AIO||Atlantic|
+AIP||Adampur|
+AIR||Aripuanã|
+AIS||Arorae Island|
+AIT||Aitutaki|
+AIU||Atiu Island|
+AIV||Aliceville|
+AIW||Ai-Ais|
+AIY||Araçuaí|
+AIZ||Kaiser Lake Ozark|
+AJA||Ajaccio|
+AJF||Al-Jawf|
+AJI||Ağrı|
+AJJ||Akjoujt|
+AJK||Araak|
+AJL||Aizawl|
+AJN||Ouani|
+AJR||Arvidsjaur|
+AJS||Mulegé|
+AJU||Aracaju|
+AJY||Agadez|
+AKA||Ankang|安康富强
+AKB||Atka|
+AKC||Akron|
+AKD||Akola|
+AKE||Akieni|
+AKF||Kufra|
+AKG||Anguganak|
+AKH||Al Kharj|
+AKI||Akiak|
+AKJ||Higashikagura|
+AKK||Akhiok|
+AKL|奥克兰|Auckland|奥克兰
+AKM||ZaKouma|
+AKN||King Salmon|
+AKO||Akron|
+AKP||Anaktuvuk Pass|
+AKQ||Menggala|
+AKR||Akure|
+AKS||Auki|
+AKT||Akrotiri|
+AKU|阿克苏|Aksu|阿克苏温宿
+AKV||Akulivik|
+AKW||Omidiyeh|
+AKX||Aktobe|
+AKY||Sittwe|
+ALA|阿拉木图|Almaty|
+ALB||Albany|
+ALC||Alicante|
+ALD||Fortaleza|
+ALE||Alpine|
+ALF||Alta|
+ALG||Algiers|
+ALH||Albany|
+ALI||Alice|
+ALJ||Alexander Bay|
+ALM||Alamogordo|
+ALN||Alton/St Louis|
+ALO||Waterloo|
+ALP||Aleppo|
+ALQ||Alegrete|
+ALR||Alexandra|
+ALS||Alamosa|
+ALT||Alenquer|
+ALU||Alula|
+ALW||Walla Walla|
+ALX||Alexander City|
+ALZ||Lazy Bay|
+AMA||Amarillo|
+AMC||Am Timan|
+AMD||Ahmedabad|
+AME||Alto Molocue|
+AMH||Arba Minch|
+AMJ||Almenara|
+AMK||Durango|
+AML||Puerto Armuelles|
+AMM||Amman|
+AMN||Alma|
+AMO||Mao|
+AMP||Ampanihy|
+AMQ||Ambon|
+AMS|阿姆斯特丹|Amsterdam|阿姆斯特丹
+AMU||Amanab|
+AMV||Amderma|
+AMW||Ames|
+AMZ||Manurewa|
+ANA||Lolgorien|
+ANB||Anniston|
+ANC||Anchorage|安克雷奇
+AND||Anderson|
+ANE||Angers|
+ANF||Antofagasta|
+ANG||Angoulême|
+ANI||Aniak|
+ANJ||Zanaga|
+ANK||Ankara|
+ANL||Andulo|
+ANM||Antsirabe|
+ANN||Metlakatla|
+ANO||Angoche|
+ANP||Annapolis|
+ANQ||Angola|
+ANR||Antwerp|
+ANS||Andahuaylas|
+ANU||Osbourn|
+ANV||Anvik|
+ANW||Ainsworth|
+ANX||Andenes|
+ANY||Anthony|
+ANZ||Angus Downs Station|
+AOC||Nobitz|
+AOD||Abou-Deïa|
+AOE||Eskişehir|
+AOG||Anshan|鞍山腾鳌
+AOH||Lima|
+AOI||Falconara Marittima|
+AOJ||Aomori|
+AOK||Karpathos Island|
+AOL||Paso de los Libres|
+AOM||Adam|
+AOO||Altoona|
+AOP||Andoas|
+AOR||Alor Satar|
+AOS||Amook Bay|
+AOT||Saint-Christophe|
+AOU||Attopeu|
+APA||Denver|丹佛
+APB||Apolo|
+APC||Napa|
+APD||Bone|
+APF||Naples|
+APG||Aberdeen|
+APH||Bowling Green|
+API||Apiay|
+APJ||Burang Town|
+APK||Apataki|
+APL||Nampula|
+APN||Alpena|
+APO||Carepa|
+APQ||Arapiraca|
+APR||April River|
+APS||Anápolis|
+APT||Jasper|
+APU||Apucarana|
+APV||Apple Valley|
+APW||Apia|
+APX||Arapongas|
+APY||Alto Parnaíba|
+APZ||Zapala|
+AQA||Araraquara|
+AQB||Santa Cruz del Quiché|
+AQG||Anqing|安庆天柱山
+AQI||Qaisumah|
+AQJ||Aqaba|
+AQM||Ariquemes|
+AQP||Arequipa|
+AQY||Girdwood|
+ARA||New Iberia|
+ARB||Ann Arbor|
+ARC||Arctic Village|
+ARD||Kabola|
+ARE||Arecibo|
+ARF||Acaricuara|
+ARG||Walnut Ridge|
+ARH||Archangelsk|
+ARI||Arica|
+ARK||Arusha|
+ARL||Arly|
+ARM||Armidale|
+ARN|斯德哥尔摩|Stockholm|斯德哥尔摩
+ARO||Arboletes|
+ARQ||Arauquita|
+ARR||Alto Rio Senguerr|
+ARS||Aragarças|
+ART||Watertown|
+ARU||Araçatuba|
+ARV||Woodruff|
+ARW||Arad|
+ARX||Aracati|
+ARY||Ararat|
+ARZ||N'zeto|
+ASA||Assab|
+ASB||Ashgabat|
+ASC||Ascensión de Guarayos|
+ASD||Andros Town|
+ASE||Aspen|
+ASF||Astrakhan|
+ASG||Ashburton|
+ASH||Nashua|
+ASI||Cat Hill|
+ASJ||Amami|
+ASK||Yamoussoukro|
+ASL||Marshall|
+ASM||Asmara|
+ASN||Talladega|
+ASO||Asosa|
+ASP||Alice Springs|
+ASQ||Austin|
+ASR||Kayseri|
+ASS||Arathusa|
+AST||Astoria|
+ASU||Asunción|
+ASV||Ol Tukai|
+ASW||Aswan|
+ASX||Ashland|
+ASY||Ashley|
+ATA||Anta|
+ATB||Atbara|
+ATC||Arthur's Town|
+ATD||Atoifi|
+ATE||Antlers|
+ATF||Ambato|
+ATG||Kamra|
+ATH|雅典|Spata-Artemida|雅典
+ATI||Artigas|
+ATJ||Antsirabe|
+ATK||Atqasuk|
+ATL|亚特兰大|Atlanta|亚特兰大
+ATM||Altamira|
+ATN||Namatanai|
+ATO||Albany|雅典
+ATP||Aitape|
+ATQ||Amritsar|
+ATR||Atar|
+ATS||Artesia|
+ATT||Atmautluak|
+ATU||Attu|
+ATV||Ati|
+ATW||Appleton|
+ATX||Atbasar|
+ATY||Watertown|
+ATZ||Asyut|
+AUA||Oranjestad|
+AUC||Arauca|
+AUE||Ras Abu Rudeis|
+AUF||Auxerre|
+AUG||Augusta|
+AUH|阿布扎比|Abu Dhabi|阿布扎比
+AUI||Aua Island|
+AUJ||Ambunti|
+AUK||Alakanuk|
+AUL||Aur Atoll|
+AUM||Austin|
+AUN||Auburn|
+AUO||Auburn|
+AUP||Agaun|
+AUQ||Hiva Oa Island|
+AUR||Aurillac|
+AUS||Austin|
+AUT||Vila|
+AUU||Aurukun|
+AUV||Aumo|
+AUW||Wausau|
+AUX||Araguaína|
+AUY||Anatom Island|
+AUZ||Chicago/Aurora|
+AVA||Anshun|安顺黄果树
+AVB||Aviano|
+AVG||Auvergne Station|
+AVI||Ciro Redondo|
+AVK||Arvaikheer|
+AVL||Asheville|
+AVN||Avignon|
+AVO||Avon Park|
+AVP||Wilkes-Barre/Scranton|
+AVR||Amravati|
+AVU||Avu Avu|
+AVV||Geelong/Melbourne|
+AVW||Marana|
+AVX||Avalon|
+AWA||Hawassa|
+AWB||Awaba|
+AWD||Aniwa|
+AWE||Wonga Wongué Presidential Reserve|
+AWK||Wake Island|
+AWM||West Memphis|
+AWR||Awar|
+AWZ||Ahvaz|
+AXA||The Valley|
+AXB||Alexandria Bay|
+AXD||Alexandroupolis|
+AXE||Xanxerê|
+AXF||Bayanhot|阿拉善左旗巴彦浩特
+AXG||Algona|
+AXJ||Amakusa|
+AXK||Ataq|
+AXM||Armenia|
+AXN||Alexandria|
+AXO||Kabir|
+AXP||Spring Point|
+AXS||Altus|
+AXT||Akita|
+AXU||Axum|
+AXV||Wapakoneta|
+AXX||Angel Fire|
+AYA||Ayapel|
+AYC||Ayacucho|
+AYD||Alroy Downs|
+AYG||San Vicente Del Caguán|
+AYI||Yari|
+AYJ||Faizabad|
+AYK||Arkalyk|
+AYM||Abu Dhabi|
+AYN||Anyang|
+AYO||Ayolas|
+AYP||Ayacucho|
+AYQ||Yulara|
+AYR||Ayr|
+AYS||Waycross|
+AYT||Antalya|
+AYU||Aiyura Valley|
+AYW||Ayawasi|
+AYX||Atalaya|
+AYY||Pottuvil|
+AZA||Mesa|
+AZD||Yazd|
+AZG||Apatzingán|
+AZH||Azamgarh|
+AZI||Abu Dhabi|阿布扎比
+AZJ||Zhenjiang|
+AZL||Sapezal|
+AZN||Andijan|
+AZO||Kalamazoo|
+AZP||Atizapán de Zaragoza|
+AZR||Adrar|
+AZS||Samana|
+AZT||Zapatoca|
+AZZ||Ambriz|
+BAA||Bialla, Matalilu, Ewase|
+BAB||Beale Air Force Base|
+BAC||Barranca De Upia|
+BAD||Bossier City|
+BAE||Saint-Pons, Alpes-de-Haute-Provence|
+BAF||Westfield|
+BAG||Baguio|
+BAH|巴林|Manama|
+BAI||Punta Arenas|
+BAJ||Unea Island|
+BAL||Batman|
+BAM||Battle Mountain|
+BAN||Basongo|
+BAQ||Barranquilla|
+BAR||Qionghai|琼海博鳌
+BAS||Ballalae|
+BAT||Barretos|
+BAV|包头|Baotou|包头东河
+BAX||Barnaul|
+BAY||Tăuții-Măgherăuș|
+BAZ||Barcelos|
+BBA||Balmaceda|
+BBB||Benson|
+BBC||Bay City|
+BBD||Brady|
+BBG||Butaritari|
+BBH||Barth|
+BBI||Bhubaneswar|
+BBJ||Bitburg|
+BBK||Kasane|
+BBM||Battambang|
+BBN||Bario|
+BBO||Berbera|
+BBP||Bembridge, Isle of Wight|
+BBQ||Codrington|
+BBR||Basse-Terre|
+BBS||Camberley, Surrey|
+BBT||Berbérati|
+BBU||Bucharest|
+BBV||Grand-Béréby|
+BBW||Broken Bow|
+BBX||Philadelphia|
+BBY||Bambari|
+BBZ||Zambezi|
+BCA||Baracoa|
+BCB||Blacksburg|
+BCC||Bear Creek|
+BCD||Bacolod City|
+BCE||Bryce Canyon|
+BCF||Bouca|
+BCG||Kumaka|
+BCH||Baucau|
+BCI||Barcaldine|
+BCJ||Mianyang|
+BCL||Pococi|
+BCM||Bacău|
+BCN|巴塞罗那|Barcelona|巴塞罗那
+BCO||Jinka|
+BCP||Bambu|
+BCQ||Brak|
+BCR||Boca do Acre|
+BCS||Belle Chasse|
+BCT||Boca Raton|
+BCU||Bauchi|
+BCV||Belmopan|
+BCW||Benguera Island|
+BCX||Beloretsk|
+BCZ||Bickerton Island|
+BDA||Hamilton|
+BDB||Bundaberg|
+BDC||Barra do Corda|
+BDD||Badu Island|
+BDE||Baudette|
+BDF||Bradford|
+BDG||Blanding|
+BDH||Bandar Lengeh|
+BDI||Bird Island|
+BDJ||Banjarbaru|
+BDK||Bondoukou|
+BDL||Hartford|
+BDM||Bandırma|
+BDN||Badin|
+BDO||Bandung|
+BDP||Bhadrapur|
+BDQ||Vadodara|
+BDR||Bridgeport|
+BDS||Brindisi|
+BDT||Gbadolite|
+BDU||Målselv|
+BDV||Moba|
+BDX||Broadus|
+BDY||Bandon|
+BEB||Balivanich|
+BEC||Wichita|
+BED||Bedford|
+BEE||Dampier Peninsula|
+BEF||Bluefields|
+BEG||Belgrade|贝尔格莱德
+BEH||Benton Harbor|
+BEI||Beica|
+BEJ||Tanjung Redeb - Borneo Island|
+BEK||Bareilly|
+BEL||Belém|
+BEM||Oulad Yaich|
+BEN||Benina|
+BEO||City of Lake Macquarie|
+BEP||Bellary|
+BEQ||Bury Saint Edmunds, Suffolk|
+BER|柏林|Berlin|
+BES||Brest|
+BET||Bethel|
+BEU||Bedourie|
+BEV||Beersheba|
+BEW||Beira|
+BEX||Wallingford, Oxfordshire|
+BEY||Beirut|
+BEZ||Beru|
+BFA||Bahía Negra|
+BFD||Bradford|
+BFE||Bielefeld|
+BFF||Scottsbluff|
+BFG||Bullfrog|
+BFH||Curitiba|
+BFI||Seattle|西雅图
+BFJ||Bijie|
+BFK||Aurora|
+BFL||Bakersfield|
+BFM||Mobile|
+BFN||Bloemfontein|
+BFO||Chiredzi|
+BFP||Beaver Falls|
+BFQ||Puerto Piña|
+BFR||Bedford|
+BFS||Belfast|
+BFT||Beaufort|
+BFU||Bengbu|
+BFV||Buriram|
+BFW||Sidi Bel Abbès|
+BFX||Bafoussam|
+BFY||Bengbu|
+BGA||Bucaramanga|
+BGB||Booue|
+BGC||Bragança|
+BGD||Borger|
+BGE||Bainbridge|
+BGF||Bangui|
+BGG||Bingöl|
+BGH||Boghe|
+BGI||Bridgetown|
+BGJ||Borgarfjörður eystri|
+BGK||Big Creek|
+BGL||Baglung|
+BGM||Binghamton|
+BGN||Belaya Gora|
+BGO||Bergen|
+BGQ||Big Lake|
+BGR||Bangor|
+BGS||Boguchany|
+BGT||Bagdad|
+BGU||Bangassou|
+BGV||Bento Gonçalves|
+BGW||Baghdad|
+BGX||Bagé|
+BGY||Orio al Serio|
+BHA||Bahía de Caraquez|
+BHB||Bar Harbor|
+BHC||Bhurban|
+BHD||Belfast|
+BHE||Blenheim|
+BHF||Bahía Solano|
+BHG||Brus Laguna|
+BHH||Bisha|
+BHI||Bahía Blanca|
+BHJ||Bhuj|
+BHK||Bukhara|
+BHL||Ensenada|
+BHM||Birmingham|
+BHN||Beihan|
+BHO||Bhopal|
+BHP||Bhojpur|
+BHQ||Broken Hill|
+BHR||Bharatpur|
+BHS||Bathurst|
+BHT||Brighton Downs|
+BHU||Bhavnagar|
+BHV||Bahawalpur|
+BHW||Bhagatanwala|
+BHX||Birmingham, West Midlands|
+BHY|北海|Beihai|北海福成
+BIA||Bastia|
+BIB||Baidoa|
+BIC||Bangor|
+BID||Block Island|
+BIE||Beatrice|
+BIF||Fort Bliss/El Paso|
+BIG||Delta Junction Ft Greely|
+BIH||Bishop|
+BII||Bikini Atoll|
+BIK||Biak|
+BIL||Billings|
+BIM||South Bimini|
+BIN||Bamyan|
+BIO||Bilbao|
+BIQ||Biarritz|
+BIR||Biratnagar|
+BIS||Bismarck|
+BIT||Baitadi|
+BIU||Bildudalur|
+BIV||Bria|
+BIX||Biloxi|
+BIY||Bisho|
+BIZ||Bimin|
+BJA||Béjaïa|
+BJB||Bojnord|
+BJC||Denver|
+BJE||Baleela Base Camp|
+BJF||Båtsfjord|
+BJH||Bajhang|
+BJI||Bemidji|
+BJJ||Wooster|
+BJK||Maikoor Island|
+BJL||Banjul|
+BJM||Bujumbura|
+BJO||Bermejo|
+BJP||Bragança Paulista|
+BJQ||Bahja|
+BJR||Bahir Dar|
+BJT||Bentota|
+BJU||Bajura|
+BJV||Bodrum|
+BJW||Soa, Ngada|
+BJX||Silao|
+BJY||Zemun|
+BJZ||Badajoz|
+BKA||Baykit|莫斯科
+BKB||Bikaner|
+BKC||Buckland|
+BKD||Breckenridge|
+BKE||Baker City|
+BKF||Katmai National Park|
+BKG||Branson|
+BKH||Kekaha|
+BKI||Kota Kinabalu|亚庇
+BKJ||Boké|
+BKK|曼谷|Bangkok|曼谷
+BKL||Cleveland|
+BKM||Bakalalan|
+BKN||Balkanabat|
+BKO||Bamako|
+BKQ||Blackall|
+BKR||Bokoro|
+BKS||Bengkulu|
+BKT||Blackstone|
+BKU||Betioky|
+BKV||Bailingmiao|
+BKW||Beaver|
+BKX||Brookings|
+BKY||Kamakombe|
+BKZ||Bukoba|
+BLA||Barcelona|巴塞罗那
+BLB||Panamá City|
+BLC||Bali|
+BLD||Boulder City|
+BLE||Borlange|
+BLF||Bluefield|
+BLG||Belaga|
+BLH||Blythe|
+BLI||Bellingham|
+BLJ||Batna|
+BLK||Blackpool|
+BLL||Billund|
+BLM||Belmar/Farmingdale|
+BLN||Benalla|
+BLO||Blönduós|
+BLP||Bellavista|
+BLQ||Bologna|
+BLR||Bengaluru|班加罗尔
+BLU||Emigrant Gap|
+BLV||Belleville|
+BLW||Beledweyne|
+BLX||Belluno|
+BLY||Belmullet|
+BLZ||Blantyre|
+BMA||Stockholm|斯德哥尔摩
+BMB||Bumba|
+BMC||Brigham City|
+BMD||Belo sur Tsiribihina|
+BME||Broome|
+BMF||Bakouma|
+BMG||Bloomington|
+BMH||Bomai|
+BMI||Bloomington/Normal|
+BMJ||Baramita|
+BMK||Borkum|
+BML||Berlin|
+BMM||Bitam|
+BMN||Bamarni|
+BMO||Banmaw|
+BMQ||Bamburi|
+BMR||Baltrum|
+BMS||Brumado|
+BMT||Beaumont|
+BMU||Bima|
+BMV||Buon Ma Thuot|
+BMW||Bordj Badji Mokhtar|
+BMX||Big Mountain|
+BMY||Waala|
+BMZ||Bamu|
+BNA||Nashville|
+BNB||Boende|
+BNC||Beni|
+BND||Bandar Abbas|
+BNE|布里斯班|Brisbane|布里斯班
+BNF||Baranof|
+BNG||Banning|
+BNH||Boston|
+BNI||Benin|
+BNK||Ballina|
+BNL||Barnwell|
+BNM||Bodinumu|
+BNN||Brønnøy|
+BNO||Burns|
+BNR||Banfora|
+BNS||Barinas|
+BNT||Bundi|
+BNU||Blumenau|
+BNV||Boana|
+BNW||Boone|
+BNX||Mahovljani|
+BNY||Anua|
+BOA||Boma|
+BOB||Motu Mute|
+BOC||Isla Colón|
+BOD||Bordeaux|
+BOE||Boundji|
+BOG||Bogota|
+BOH||Bournemouth|
+BOI||Boise|
+BOJ||Burgas|
+BOK||Brookings|
+BOM||Mumbai|
+BON||Kralendijk|
+BOO||Bodø|
+BOP||Bouar|
+BOR||Ton Phueng|
+BOS|波士顿|Boston|波士顿
+BOT||Bosset|
+BOU||Bourges|
+BOV||Boang Island|
+BOW||Bartow|
+BOY||Bobo Dioulasso|
+BOZ||Bozoum|
+BPA||Borongan City|
+BPC||Bamenda|
+BPD||Bapi|
+BPE|秦皇岛|Qinhuangdao|
+BPF||Batuna Mission Station|
+BPG||Barra do Garças|
+BPH||Bislig|
+BPI||Big Piney|
+BPK||Biangabip|
+BPL||Bole|博乐阿拉山口
+BPM||Hyderabad|
+BPN||Balikpapan|
+BPS||Porto Seguro|
+BPT||Beaumont/Port Arthur|
+BPX||Bangda|昌都邦达
+BPY||Besalampy|
+BQA||Baler|
+BQB||Busselton|
+BQE||Bubaque|
+BQG||Bogorodskoye|
+BQH||London|
+BQI||Bagani|
+BQJ||Batagay|
+BQK||Brunswick|
+BQN||Aguadilla|
+BQO||Bouna|
+BQQ||Barra|
+BQR||Kendek|
+BQS||Blagoveschensk|
+BQT||Brest|
+BQU||Bequia|
+BQV||Gustavus|
+BQW||Balgo|
+BRA||Barreiras|
+BRB||Barreirinhas|
+BRC||San Carlos de Bariloche|
+BRD||Brainerd|
+BRE||Bremen|
+BRG||Balirangen|
+BRH||Brahman Mission|
+BRI||Bari|
+BRL||Burlington|
+BRM||Barquisimeto|
+BRN||Bern|
+BRO||Brownsville|
+BRP||Biaru|
+BRQ||Brno|
+BRR||Eoligarry|
+BRS||Bristol|
+BRT||Wurrumiyanga|
+BRU||Zaventem|布鲁塞尔
+BRW||Utqiaġvik|
+BRX||Barahona|
+BRY||Bardstown|
+BSA||Bosaso|
+BSB||Brasília|
+BSC||Bahía Solano|
+BSD||Baoshan|
+BSE||Sematan|
+BSF||Waimea|
+BSG||Bata|
+BSI||Balesin|
+BSJ||Bairnsdale|
+BSK||Biskra|
+BSL||Bâle / Mulhouse|
+BSM||Amol|
+BSN||Bossangoa|
+BSO||Basco|
+BSP||Bensbach|
+BSQ||Bisbee|
+BSR||Basra|
+BSS||Balsas|
+BST||Lashkar Gah|
+BSU||Basankusu|
+BSV||Besakoa|
+BSW||Boswell Bay|
+BSX||Pathein|
+BSY||Baardheere|
+BSZ||Bishkek|
+BTA||Bertoua|
+BTB||Betou|
+BTC||Batticaloa|
+BTF||Bountiful|
+BTG||Batangafo|
+BTH||Batam|
+BTI||Barter Island|
+BTJ||Banda Aceh|
+BTK||Bratsk|
+BTL||Battle Creek|
+BTM||Butte|
+BTN||Bennettsville|
+BTO||Botopasi|
+BTP||Butler|
+BTQ||Butare|
+BTR||Baton Rouge|
+BTS||Bratislava|
+BTT||Bettles|
+BTU||Bintulu|
+BTV||Burlington|
+BTW||Batu Licin|
+BTY||Beatty|
+BTZ||Betong|
+BUA||Buka Island|
+BUB||Burwell|
+BUD|布达佩斯|Budapest|布达佩斯
+BUF||Buffalo|
+BUG||Benguela|
+BUI||Bokondini|
+BUJ||Ouled Sidi Brahim|
+BUK||Al-Bough|
+BUL||Bulolo|
+BUM||Butler|
+BUN||Buenaventura|
+BUO||Burao|
+BUQ||Bulawayo|
+BUR||Burbank|
+BUS||Batumi|
+BUT||Jakar|
+BUU||Muara Bungo|
+BUV||Bella Union|
+BUW||Bau Bau|
+BUX||Bunia|
+BUZ||Bushehr|
+BVA||Beauvais|
+BVB||Boa Vista|
+BVC||Rabil|
+BVE||Brive|
+BVG||Berlevåg|
+BVH||Vilhena|
+BVJ||Bovanenkovo|
+BVK||Itenes|
+BVL||Baures|
+BVM||Belmonte|
+BVO||Bartlesville|
+BVS||Breves|
+BVU||Beluga|
+BVV||Kurilsk|
+BVX||Batesville|
+BVY||Beverly / Danvers|
+BVZ||Wunaamin Miliwundi Ranges|
+BWA||Siddharthanagar|
+BWC||Brawley|
+BWD||Brownwood|
+BWE||Braunschweig|
+BWF||Barrow-in-Furness|
+BWG||Bowling Green|
+BWH||Butterworth|
+BWI||Baltimore|
+BWK||Gornji Humac|
+BWL||Blackwell|
+BWM||Bowman|
+BWN||Bandar Seri Begawan|
+BWO||Balakovo|
+BWP||Bewani|
+BWT||Burnie|
+BWU||Sydney|悉尼
+BWW||Cayo Santa Maria|
+BWX||Rogojampi, Banyuwangi|
+BXA||Bogalusa|
+BXB||Babo|
+BXD||Bade|
+BXE||Bakel|
+BXF||Pumululu National Park|
+BXH||Balkhash|
+BXI||Boundiali|
+BXJ||Boralday|
+BXK||Buckeye|
+BXL||Nanuya Lailai Island|
+BXM||Batom|
+BXN||Bodrum|
+BXO||Buochs|
+BXR||Bam|
+BXS||Borrego Springs|
+BXT||Bontang-Borneo Island|
+BXU||Butuan|
+BXV||Breiðdalsvík|
+BXW||Bawean|
+BXX||Borama|
+BXY||Baikonur|
+BXZ||Bunsil - Umboi Island|
+BYA||Boundary|
+BYB||Dibba al Baya|
+BYC||Yacuíba|
+BYD||Al-Bayda|
+BYF||Albert|
+BYG||Buffalo|
+BYH||Blytheville|
+BYI||Burley|
+BYJ||Beja|
+BYK||Bouaké|
+BYL||Beliyela|
+BYM||Bayamo|
+BYN||Bayankhongor|
+BYO||Bonito|
+BYR||Læsø|
+BYS||Fort Irwin/Barstow|
+BYT||Bantry|
+BYU||Bindlach|
+BYV||Colombo|
+BYW||Blakely Island|
+BYX||Baniyala|
+BZA||Bonanza|
+BZB||Bazaruto Island|
+BZC||Cabo Frio|
+BZE||Belize City|
+BZF||Redding|
+BZG||Bydgoszcz|
+BZH||Bumi|
+BZI||Balıkesir|
+BZJ||Bozhou|
+BZK||Bryansk|
+BZL||Barisal|
+BZM||Bemolanga|
+BZN||Bozeman|
+BZO||Bolzano|
+BZP||Lakefield National Park|
+BZR||Béziers|
+BZT||Brazoria|
+BZU||Buta|
+BZV||Brazzaville|
+BZX||Bazhong|
+BZY||Bălți|
+BZZ||Carterton, Oxfordshire|
+CAA||El Aguacate|
+CAB||Cabinda|
+CAC||Cascavel|
+CAD||Cadillac|
+CAE||Columbia|
+CAF||Carauari|
+CAG||Cagliari|
+CAH||Ca Mau City|
+CAI|开罗|Cairo|开罗
+CAJ||Canaima|
+CAK||Akron|
+CAL||Campbeltown|
+CAM||Camiri|
+CAN|广州|Guangzhou|广州白云
+CAO||Clayton|
+CAP||Cap Haitien|
+CAQ||Caucasia|
+CAR||Caribou|
+CAT||Cascais|
+CAU||Caruaru|
+CAV||Cazombo|
+CAW||Campos dos Goytacazes|
+CAX||Carlisle, Cumbria|
+CAY||Matoury|
+CBB||Cochabamba|
+CBD||IAF Camp|
+CBE||Wiley Ford|
+CBF||Council Bluffs|
+CBG||Cambridge, Cambridgeshire|
+CBH||Béchar|
+CBI||Cape Barren Island|
+CBJ||Cabo Rojo|
+CBK||Colby|
+CBL||Ciudad Bolivar|
+CBM||Columbus|
+CBN||Cirebon-Java Island|
+CBO||Datu Odin Sinsuat|
+CBQ||Calabar|
+CBR||Canberra|
+CBS||Cabimas|
+CBT||Catumbela|
+CBV||Coban|
+CBW||Campo Mourão|
+CBY||Canobie|
+CBZ||Binzhou|
+CCA||Chimore|
+CCB||Upland|
+CCC||Cayo Coco|
+CCE||New Cairo|
+CCF||Carcassonne|
+CCG||Crane|
+CCH||Chile Chico|
+CCI||Concórdia|
+CCJ||Calicut|
+CCK||West Island|
+CCL||Chinchilla|
+CCM||Criciúma|
+CCN||Chaghcharan|
+CCO||Puerto López|
+CCP||Concepcion|
+CCR||Concord|
+CCS||Maiquetía|
+CCU||Kolkata|
+CCV||Craig Cove|
+CCX||Cáceres|
+CCY||Charles City|
+CCZ||Chub Cay|
+CDB||Cold Bay|
+CDC||Cedar City|
+CDD||Cauquira|
+CDE||Chengde|承德普宁
+CDG|巴黎|Paris|巴黎
+CDH||Camden|
+CDI||Cachoeiro do Itapemirim|
+CDJ||Conceição do Araguaia|
+CDK||Cedar Key|
+CDL||Candle|
+CDN||Camden|
+CDO||Cradock|
+CDP||Kadapa|
+CDR||Chadron|
+CDS||Childress|
+CDT||Castellón de la Plana|
+CDU||Cobbitty|
+CDV||Cordova|
+CDW||Caldwell|
+CDY||Mapun|
+CEA||Wichita|
+CEB|宿务|Cebu City/Lapu-Lapu City|宿务
+CEC||Crescent City|
+CEE||Cherepovets|
+CEF||Chicopee|
+CEG||Broughton|
+CEI||Chiang Rai|
+CEK||Chelyabinsk|
+CEL||Canela|
+CEM||Central|
+CEN||Ciudad Obregón|
+CEO||Waco Kungo|
+CEP||Concepción|
+CEQ||Cannes|
+CER||Cherbourg|
+CET||Cholet|
+CEU||Clemson|
+CEV||Connersville|
+CEW||Crestview|
+CEX||Chena Hot Springs|
+CEY||Murray|
+CEZ||Cortez|
+CFB||Cabo Frio|
+CFC||Caçador|
+CFD||Bryan|
+CFE||Clermont-Ferrand|
+CFF||Cafunfo|
+CFG||Cienfuegos|
+CFH||Clifton Hills|
+CFK||Chlef|
+CFM||Conklin|
+CFN||Donegal|
+CFO||Confresa|
+CFP||Carpentaria Downs|
+CFQ||Creston|
+CFR||Caen|
+CFS||Coffs Harbour|
+CFT||Clifton|
+CFU||Kerkyra|
+CFV||Coffeyville|
+CGA||Craig|
+CGB||Cuiabá|
+CGC||Cape Gloucester|
+CGD||Changde|常德桃花源
+CGE||Cambridge|
+CGF||Cleveland|
+CGG||Casiguran|
+CGH||São Paulo|
+CGI||Cape Girardeau|
+CGJ||Chingola|
+CGK|雅加达|Jakarta|雅加达
+CGM||Mambajao|
+CGN||Köln|
+CGO|郑州|Zhengzhou|郑州新郑
+CGP||Chattogram|
+CGQ|长春|Changchun|长春龙嘉
+CGR||Campo Grande|
+CGS||College Park|
+CGX||Chunga|芝加哥
+CGY||Laguindingan|
+CGZ||Casa Grande|
+CHA||Chattanooga|
+CHB||Chilas|
+CHC||Christchurch|
+CHD||Mucugê|
+CHF||Jinhae|
+CHG||Shuangta, Chaoyang|朝阳
+CHH||Chachapoyas|
+CHJ||Chipinge|
+CHK||Chickasha|
+CHL||Challis|
+CHM||Chimbote|
+CHN||Jeonju|
+CHO||Charlottesville|
+CHP||Circle Hot Springs|
+CHQ||Souda|
+CHR||Châteauroux|
+CHS||Charleston|
+CHT||Te One|
+CHU||Chuathbaluk|
+CHX||Changuinola|
+CHY||Choiseul Bay|
+CHZ||Chiloquin|
+CIA||Rome|罗马
+CIC||Chico|
+CID||Cedar Rapids|
+CIE||Collie|
+CIF||Chifeng|赤峰玉龙
+CIG||Craig|
+CIH||Changzhi|长治王村
+CII||Aydın|
+CIJ||Cobija|
+CIK||Chalkyitsik|
+CIL||Council|
+CIM||Cimitarra|
+CIN||Carroll|
+CIO||Concepción|
+CIP||Chipata|
+CIQ||Chiquimula|
+CIR||Cairo|
+CIS||Abariringa|
+CIT||Shymkent|
+CIU||Kincheloe|
+CIW||Canouan|
+CIX||Chiclayo|
+CIY||Comiso|
+CIZ||Coari|
+CJA||Cajamarca|
+CJB||Coimbatore|
+CJC||Calama|
+CJD||Candilejas|
+CJF||Coondewanna|
+CJH||Chilko Lake|
+CJJ||Cheongju|
+CJL||Chitral|
+CJM||Chumphon|
+CJN||Cijulang|
+CJS||Ciudad Juárez|
+CJT||Comitán|
+CJU|济州|Jeju City|
+CJZ||Cajazeiras|
+CKA||Cherokee|
+CKB||Bridgeport|
+CKC||Cherkasy|
+CKD||Crooked Creek|
+CKE||Lakeport|
+CKG|重庆|Chongqing|重庆江北
+CKH||Chokurdah|
+CKK||Ash Flat|
+CKL||Moscow|
+CKM||Clarksdale|
+CKN||Crookston|
+CKO||Cornélio Procópio|
+CKR||Crane Island|
+CKS||Parauapebas|
+CKT||Sarakhs|
+CKU||Cordova|
+CKV||Clarksville|
+CKW||Christmas Creek Mine|
+CKX||Chicken|
+CKY||Conakry|
+CKZ||Çanakkale|
+CLA||Comilla|
+CLD||Carlsbad|
+CLE||Cleveland|
+CLG||Coalinga|
+CLI||Clintonville|
+CLJ||Cluj-Napoca|
+CLK||Clinton|
+CLL||College Station|
+CLM||Port Angeles|
+CLN||Carolina|
+CLO||Cali|
+CLP||Clarks Point|
+CLQ||Colima|
+CLR||Calipatria|
+CLS||Chehalis|
+CLT||Charlotte|
+CLU||Columbus|
+CLV||Caldas Novas|
+CLW||Clearwater|
+CLX||Clorinda|
+CLY||Calvi|
+CLZ||Guarico|
+CMB|科伦坡|Colombo|科伦坡
+CMC||Camocim|
+CME||Ciudad del Carmen|
+CMF||Chambéry|
+CMG||Corumbá|
+CMH||Columbus|
+CMI||Savoy|
+CMJ||Qimei|
+CMK||Club Makokola|
+CMM||Carmelita|
+CMN||Casablanca|卡萨布兰卡
+CMO||Hobyo|
+CMP||Santana do Araguaia|
+CMR||Colmar|
+CMS||Iskushuban|
+CMT||Cametá|
+CMU||Kundiawa|
+CMV||Coromandel|
+CMW||Camaguey|
+CMX||Hancock|
+CMY||Sparta|
+CMZ||Caia|
+CNA||Cananea|
+CND||Constanța|
+CNE||Penrose|
+CNF||Belo Horizonte|
+CNG||Cognac/Châteaubernard|
+CNH||Claremont|
+CNI||Dalian|长海大长山岛
+CNJ||Cloncurry|
+CNK||Concordia|
+CNL||Sindal|
+CNM||Carlsbad|
+CNN||Kannur|
+CNO||Chino|
+CNP||Neerlerit Inaat|
+CNQ||Corrientes|
+CNR||Chañaral|
+CNS||Cairns|
+CNT||Charata|
+CNU||Chanute|
+CNV||Canavieiras|
+CNW||Waco|
+CNX||Chiang Mai|清迈
+CNY||Moab|
+CNZ||Cangamba|
+COA||Columbia|
+COB||Coolibah|
+COC||Concordia|
+COD||Cody|
+COE||Coeur d'Alene|
+COF||Cocoa Beach|
+COG||Condoto|
+COH||Cooch Behar|
+COI||Merritt Island|
+COK||Kochi|
+COL||Coll Island|
+COM||Coleman|
+CON||Concord|
+COO||Cotonou|
+COP||Cooperstown|
+COR||Cordoba|
+COS||Colorado Springs|
+COT||Cotulla|
+COU||Columbia|
+COV||Tarsus|
+COW||Coquimbo|
+COY||Coolawanyah Station|
+COZ||Costanza|
+CPA||Harper|
+CPB||Acandí|
+CPC||Chapelco/San Martin de los Andes|
+CPD||Coober Pedy|
+CPE||Campeche|
+CPF||Blora|
+CPG||Carmen de Patagones|
+CPH|哥本哈根|Copenhagen|哥本哈根
+CPL||Chaparral|
+CPM||Compton|
+CPN||Cape Rodney|
+CPO||Copiapo|
+CPP||Pica|
+CPR||Casper|
+CPS||Cahokia/St Louis|
+CPT||Cape Town|开普敦
+CPU||Cururupu|
+CPV||Campina Grande|
+CPX||Culebra|
+CQA||Canarana|
+CQD||Shahrekord|
+CQF||Calais|
+CQM||Ciudad Real|
+CQS||Costa Marques|
+CQT||Caquetania|
+CQW||Wulong|
+CRA||Craiova|
+CRC||Cartago|
+CRD||Comodoro Rivadavia|
+CRE||North Myrtle Beach|
+CRF||Carnot|
+CRG||Jacksonville|
+CRH||Cherrabah Homestead Resort|
+CRI||Colonel Hill|
+CRJ||Coorabie|
+CRK||Mabalacat|
+CRL||Charleroi|
+CRM||Catarman|
+CRO||Corcoran|
+CRP||Corpus Christi|
+CRQ||Caravelas|
+CRR||Ceres|
+CRS||Corsicana|
+CRT||Crossett|
+CRU||Carriacou Island|
+CRV||Isola di Capo Rizzuto|
+CRW||Charleston|
+CRX||Corinth|
+CRY||Carlton Hill|
+CRZ||Türkmenabat|
+CSA||Colonsay|
+CSB||Caransebeş|
+CSC||Cañas|
+CSD||Cresswell Downs|
+CSE||Crested Butte|
+CSF||Creil|
+CSG||Columbus|
+CSH||Solovetsky Islands|
+CSK||Cap Skirring|
+CSM||Clinton|
+CSN||Carson City|
+CSO||Hecklingen|
+CSQ||Creston|
+CSR||Casuarito|
+CSS||Cassilândia|
+CST||Castaway Island|
+CSU||Santa Cruz do Sul|
+CSV||Crossville|
+CSW||Cabo San Lucas|
+CSX|长沙|Changsha|长沙黄花
+CSY||Cheboksary|
+CSZ||Coronel Suarez|
+CTA||Catania|
+CTB||Cut Bank|
+CTC||Catamarca|
+CTD||Chitré|
+CTE||Cartí Islands|
+CTF||Coatepeque|
+CTG||Cartagena|
+CTH||Coatesville|
+CTI||Cuito Cuanavale|
+CTK||Canton|
+CTL||Charleville|
+CTM||Chetumal|
+CTO||Calverton|
+CTP||Carutapera|
+CTQ||Santa Vitória do Palmar|
+CTS|札幌|Sapporo|札幌
+CTT||Le Castellet, Var|
+CTU|成都|Chengdu|成都双流
+CTV||Saurimo|
+CTW||Cottonwood|
+CTX||Cortland|
+CTY||Cross City|
+CTZ||Clinton|
+CUA||Comondú|
+CUB||Columbia|
+CUC||Cúcuta|
+CUD||Caloundra|
+CUE||Cuenca|
+CUF||Levaldigi|
+CUH||Cushing|
+CUI||Currillo|
+CUJ||Culion|
+CUK||Caye Caulker|
+CUL||Culiacán|
+CUM||Cumaná|
+CUN||Cancún|坎昆
+CUO||Carurú|
+CUP||Carúpano|
+CUQ||Coen|
+CUR||Willemstad|
+CUS||Columbus|
+CUT||Cutral-Co|
+CUU||Chihuahua|
+CUV||Casigua El Cubo|
+CUZ||Cusco|
+CVB||Chungribu|
+CVE||Coveñas|
+CVF||Saint-Bon|
+CVG||Cincinnati / Covington|
+CVH||Lafontaine|
+CVI||Caleta Olivia|
+CVJ||Temixco|
+CVM||Ciudad Victoria|
+CVN||Clovis|
+CVO||Corvallis|
+CVQ||Carnarvon|
+CVS||Clovis|
+CVU||Corvo|
+CWA||Mosinee|
+CWB||Curitiba|
+CWC||Chernivtsi|
+CWF||Lake Charles|
+CWI||Clinton|
+CWJ||Lincang|沧源佤山
+CWK||Chitrakoot|
+CWL||Cardiff|
+CWS||Center Island|
+CWX||Willcox|
+CXB||Cox's Bazar|
+CXC||Chitina|
+CXF||Coldfoot|
+CXH||Vancouver|温哥华
+CXI||Kiritimati|
+CXJ||Caxias Do Sul|
+CXL||Calexico|
+CXN||Candala|
+CXO||Houston|
+CXP||Cilacap|
+CXQ||Wangkat Jungka|
+CXR||Nha Trang/nha Trang aiurportCam Ranh|
+CXY||North Cat Cay|
+CYA||Les Cayes|
+CYB||West End|
+CYC||Caye Chapel|
+CYD||Maya Flats|
+CYF||Chefornak|
+CYI||Shuishang|
+CYL||Coyoles|
+CYM||Chatham|
+CYO||Cayo Largo del Sur|
+CYP||Calbayog City|
+CYR||Colonia del Sacramento|
+CYS||Cheyenne|
+CYT||Yakataga|
+CYU||Cuyo|
+CYW||Celaya|
+CYX||Cherskiy|
+CYZ||Cauayan City|
+CZA||Tinúm|
+CZB||Cruz Alta|
+CZC||Copper Center|
+CZE||Coro|
+CZF||Cape Romanzof|
+CZH||Corozal|
+CZJ||Tupile|
+CZK||Cascade Locks|
+CZL||Constantine|
+CZM||Cozumel|
+CZN||Chisana|
+CZO||Chistochina|
+CZP||Cape Pole|
+CZR||Chara|
+CZS||Cruzeiro Do Sul|
+CZT||Carrizo Springs|
+CZU||Corozal|
+CZX|常州|Changzhou|常州奔牛
+DAA||Fort Belvoir|
+DAB||Daytona Beach|
+DAC||Dhaka|
+DAD||Da Nang|
+DAG||Daggett|
+DAH||Dathina|
+DAK||Dakhla Oases|
+DAL||Dallas|达拉斯
+DAM||Damascus|
+DAN||Danville|
+DAP||Darchula|
+DAR||Dar es Salaam|
+DAS||Great Bear Lake|
+DAT||Datong|大同云冈
+DAU||Daru|
+DAV||David|
+DAX||Dazhou|达州河市
+DAY||Dayton|
+DAZ||Darwaz|
+DBA||Dalbandin|
+DBB||El Alamein|
+DBC||Baicheng|白城长安
+DBK||Kalpitiya Island|
+DBM||Debre Markos|
+DBN||Dublin|都柏林
+DBO||Dubbo|
+DBP||Debepare|
+DBQ||Dubuque|
+DBR||Darbhanga|
+DBS||Dubois|
+DBT||Debre Tabor|
+DBU||Dambulla|
+DBV||Dubrovnik|
+DCA||Washington|华盛顿
+DCF||Canefield|
+DCI||Decimomannu|
+DCK||Dahl Creek|
+DCM||Castres|
+DCN||Derby|
+DCT||Duncan Town|
+DCU||Decatur|
+DCY||Garzê|
+DDC||Dodge City|
+DDD||Kudahuvadhoo|
+DDG||Dandong|丹东浪头
+DDR||Xigazê|
+DDU||Dadu|
+DEA||Dera Ghazi Khan|
+DEB||Debrecen|
+DEC||Decatur|
+DED||Dehradun|
+DEE||Yuzhno-Kurilsk|
+DEF||Dezful|
+DEH||Decorah|
+DEI||Denis Island|
+DEJ||Tongren|
+DEL||New Delhi|
+DEM||Dembidollo|
+DEN||Denver|丹佛
+DEP||Daporijo|
+DEQ||Huzhou|
+DER||Derim|
+DES||Desroches Island|
+DET||Detroit|底特律
+DEX||Dekai|
+DEZ||Deir ez-Zor|
+DFA||Shangluo|
+DFI||Defiance|
+DFP||Palmer|
+DFW|达拉斯|Dallas-Fort Worth|
+DGA||Dangriga|
+DGE||Mudgee|
+DGF||Douglas Lake|
+DGH||Deoghar|
+DGL||Douglas|
+DGM||Colombo|
+DGN||Dahlgren|
+DGO||Durango|
+DGR||Dargaville|
+DGT||Dumaguete City|
+DGU||Dedougou|
+DGW||Douglas|
+DHA||Dhahran|
+DHB||Deer Harbor|
+DHG||Dalnegorsk|
+DHH||Barkol|
+DHI||Dhangarhi|
+DHM||Kangra|
+DHN||Dothan|
+DHR||Den Helder|
+DHT||Dalhart|
+DHX||Kediri|
+DIA||Doha|多哈
+DIB||Dibrugarh|
+DIE||Antisiranana|
+DIG||Diqing|
+DIJ||Dijon|
+DIK||Dickinson|
+DIL||Dili|
+DIM||Dimbokro|
+DIN||Dien Bien Phu|
+DIP||Diapaga|
+DIQ||Divinópolis|
+DIR||Dire Dawa|
+DIS||Dolisie|
+DIU||Diu|
+DIW||Dickwella|
+DIY||Diyarbakır|
+DJA||Djougou|
+DJB||Jambi|
+DJE||Mellita|
+DJG||Djanet|
+DJJ||Sentani|
+DJM||Djambala|
+DJN||Delta Junction|
+DJT||West Palm Beach|
+DJU||Djúpivogur|
+DKA||Katsina|
+DKI||Dunk Island|
+DKK||Dunkirk|
+DKR||Dakar|
+DKS||Dikson|
+DKV||Kaltukatjara|
+DLA||Douala|
+DLC|大连|Dalian|大连周水子
+DLE||Dole|
+DLF||Del Rio|
+DLG||Dillingham|
+DLH||Duluth|
+DLI||Da Lat|
+DLK||Dulkaninna|
+DLL||Dillon|
+DLM||Dalaman|
+DLN||Dillon|
+DLR||Dalnerechensk|
+DLS||Dallesport / The Dalles|
+DLU|大理|Dali|大理荒草坝
+DLY||Dillon's Bay|
+DLZ||Dalanzadgad|
+DMA||Tucson|
+DMB||Taraz|
+DME||Moscow|莫斯科
+DMK|曼谷|Bangkok|曼谷
+DMM||Ad Dammam|
+DMN||Deming|
+DMO||Sedalia|
+DMT||Diamantino|
+DMU||Dimapur|
+DNA||Okinawa|
+DNB||Maramie|
+DND||Dundee|
+DNF||Martuba|
+DNG||Drysdale River|
+DNH||Dunhuang|敦煌莫高
+DNK||Dnipro|
+DNL||Augusta|
+DNN||Dalton|
+DNO||Dianópolis|
+DNP||Dang|
+DNQ||Deniliquin|
+DNR||Dinard|
+DNS||Denison|
+DNU||Dinangat|
+DNV||Danville|
+DNX||Dinder|
+DNZ||Denizli|
+DOA||Doany|
+DOB||Dobo-Warmar Island|
+DOD||Dodoma|
+DOE||Djumu-Djomoe|
+DOG||Dongola|
+DOH|多哈|Doha|多哈
+DOI||Castori Islets|
+DOL||Deauville|
+DOM||Marigot|
+DON||Dos Lagunas|
+DOO||Dorobisoro|
+DOP||Dolpa|
+DOR||Dori|
+DOU||Dourados|
+DOV||Dover|
+DOX||Port Denison|
+DOY||Dongying|东营胜利
+DPA||Chicago/West Chicago|
+DPB||Bahia Inutil|
+DPE||Saint-Aubin-sur-Scie|
+DPG||Dugway Proving Ground|
+DPL||Dipolog|
+DPO||Devonport|
+DPS|巴厘岛|Kuta, Badung|巴厘岛
+DPT||Deputatskiy|
+DQA||Daqing|大庆萨尔图
+DQM||Duqm|
+DRA||Mercury|
+DRB||Derby|
+DRC||Dirico|
+DRD||Dorunda Outstation|
+DRE||Drummond Island|
+DRF||Kenai|
+DRG||Deering|
+DRH||Dabra|
+DRI||DeRidder|
+DRJ||Drietabbetje|
+DRK||Puntarenas|
+DRO||Durango|
+DRP||Legazpi|
+DRS||Dresden|
+DRT||Del Rio|
+DRU||Drummond|
+DRV||Baa Atoll|
+DRW||Darwin|
+DRY||Drysdale River|
+DSC||Dschang|
+DSD||Grande Anse|
+DSE||Dessie|
+DSG||Dilasag|
+DSI||Destin|
+DSK||Dera Ismael Khan|
+DSM||Des Moines|
+DSN|鄂尔多斯|Ordos|鄂尔多斯伊金霍洛
+DSO||Sŏndŏng-ni|
+DSS||Dakar|
+DSV||Dansville|
+DSX||Kaohsiung|
+DSY||Ta Noun|
+DTA||Delta|
+DTB||Siborong-Borong|
+DTD||Datadawai-Borneo Island|
+DTE||Daet|
+DTH||Death Valley|
+DTI||Diamantina|
+DTL||Detroit Lakes|
+DTM||Dortmund|
+DTN||Shreveport|
+DTR||Decatur|
+DTU||Heihe|五大连池德都
+DTW||Detroit|底特律
+DTX||Dallas|
+DUA||Durant|
+DUB|都柏林|Dublin|都柏林
+DUC||Duncan|
+DUD||Dunedin|
+DUE||Chitato|
+DUF||Corolla|
+DUG||Douglas Bisbee|
+DUJ||Dubois|
+DUK||Mubatuba|
+DUM||Dumai|
+DUQ||Duncan|
+DUR||Durban|
+DUS||Düsseldorf|
+DUT||Unalaska|
+DVD||Andavadoaka|
+DVK||Diavik|
+DVL||Devils Lake|
+DVN||Davenport|
+DVO||Davao|
+DVR||Nauiyu|
+DVT||Phoenix|
+DWA||Dwangwa|
+DWB||Soalala|
+DWC||Dubai|迪拜
+DWD||Dawadmi|
+DWH||Houston|休斯顿
+DWO||Sri Jayawardenepura Kotte|
+DWR||Reg|
+DWS||Hulunbuir|
+DXB|迪拜|Dubai|迪拜
+DXD||New Dixie|
+DXE||Madison|
+DXJ||Xiangxi|
+DXN||Gautam Buddha Nagar|
+DXR||Danbury|
+DYG||Zhangjiajie|张家界荷花
+DYL||Doylestown|
+DYM||Diamantina Lakes|
+DYR||Anadyr|
+DYS||Abilene|
+DYU||Dushanbe|
+DYW||Daly Waters|
+DZA||Dzaoudzi|
+DZH||Dazhou|
+DZI||Codazzi|
+DZN||Zhezkazgan|
+DZO||Durazno|
+DZU||Dazu|
+EAA||Eagle|
+EAB||Abs|
+EAE||Emae Island|
+EAL||Mejato Island|
+EAM||Najran|
+EAN||Wheatland|
+EAR||Kearney|
+EAS||Hondarribia|
+EAT||Wenatchee|
+EAU||Eau Claire|
+EAX||Kwatta|
+EBA||Campo nell'Elba|
+EBB||Entebbe|
+EBD||El-Obeid|
+EBG||El Bagre|
+EBH||El Bayadh|
+EBJ||Esbjerg|
+EBL||Arbil|
+EBM||El Borma|
+EBN||Ebadon Island|
+EBO||Ebon Atoll|
+EBS||Webster City|
+EBU||Andrézieux-Bouthéon, Loire|
+EBW||Ebolowa|
+ECA||East Tawas|
+ECG||Elizabeth City|
+ECI||Tola|
+ECN||Tymbou|
+ECO||El Encanto|
+ECP||Panama City Beach|
+ECR||El Charco|
+ECS||Newcastle|
+EDA||Edna Bay|
+EDB||Al Dabbah|
+EDD||Ghan|
+EDE||Edenton|
+EDF||Anchorage|安克雷奇
+EDI||Ingliston, Edinburgh|
+EDK||El Dorado|
+EDL||Eldoret|
+EDM||La Roche-sur-Yon|
+EDN||Yedinka|
+EDO||Edremit|
+EDQ||Erandique|
+EDR||Pormpuraaw|
+EDW||Edwards|
+EEA||Correia Pinto|
+EED||Needles|
+EEK||Eek|
+EEN||Keene|
+EES||Berenice Troglodytica|
+EFD||Houston|休斯顿
+EFG||Efogi|
+EFK||Newport|
+EFL||Kefallinia Island|
+EFW||Jefferson|
+EGA||Engati|
+EGC||Bergerac|
+EGE||Eagle|
+EGH||El Jora|
+EGI||Crestview|
+EGL||Negele Borana|
+EGM||Sege|
+EGN||Geneina|
+EGO||Belgorod|
+EGP||Eagle Pass|
+EGS||Egilsstaðir|
+EGV||Eagle River|
+EGX||Egegik|
+EHL||El Bolsón|
+EHM||Cape Newenham|
+EHU||Ezhou|
+EIB||Hörselberg-Hainich|
+EIE||Yeniseysk|
+EIH||Einasleigh|
+EIK||Yeysk|
+EIL||Fairbanks|
+EIN||Eindhoven|
+EIS||Beef Island|
+EIY||Sapir|
+EJA||Barrancabermeja|
+EJH||Al Wajh|
+EJN||Ejin Banner|额济纳旗桃来
+EJT||Enejit Island|
+EKA||Eureka|
+EKB||Ekibastuz|
+EKI||Elkhart|
+EKN||Elkins|
+EKO||Elko|
+EKS||Shakhtyorsk|
+EKT||Eskilstuna|
+EKX||Elizabethtown|
+ELA||Eagle Lake|
+ELB||El Banco|
+ELC||Elcho Island|
+ELD||El Dorado|
+ELE||El Real de Santa María|
+ELF||El Fasher|
+ELG||El Menia|
+ELH||North Eleuthera|
+ELI||Elim|
+ELJ||Ruperto Polania|
+ELK||Elk City|
+ELL||Ellisras|
+ELM||Elmira/Corning|
+ELN||Ellensburg|
+ELO||El Dorado|
+ELP||El Paso|
+ELQ||Qassim|
+ELR||Elelim|
+ELS||East London|
+ELT||At Tur|
+ELU||Guemar|
+ELV||Elfin Cove|
+ELW||Ellamar|
+ELX||El Tigre|
+ELY||Ely|
+ELZ||Wellsville|
+EMA||Nottingham, Leicestershire|
+EMD||Emerald|
+EME||Emden|
+EMG||Empangeni|
+EMI||Emirau Island|
+EMK||Emmonak|
+EML||Emmen|
+EMM||Kemmerer|
+EMN||Néma|
+EMO||Emo Mission|
+EMP||Emporia|
+EMS||Embessa|
+EMT||El Monte|
+EMX||El Maitén|
+EMY||El Minya|
+ENA||Kenai|
+ENB||Eneabba|
+ENC||Tomblaine, Meurthe-et-Moselle|
+END||Enid|
+ENE||Ende|
+ENF||Enontekio|
+ENG||Enggano|
+ENH||Enshi|恩施许家坪
+ENI||El Nido|
+ENJ||El Naranjo|
+ENK||Enniskillen, Fermanagh and Omagh|
+ENL||Centralia|
+ENN||Nenana|
+ENO||Encarnación|
+ENS||Enschede|
+ENT||Eniwetok Atoll|
+ENU||Enegu|
+ENV||Wendover|
+ENW||Kenosha|
+ENY||Yan'an|延安南泥湾
+EOH||Medellín|
+EOI||Eday|
+EOK||Keokuk|
+EOR||Bolivar|
+EOS||Neosho|
+EPA||El Palomar|
+EPG||Weeping Water|
+EPH||Ephrata|
+EPL||Épinal|
+EPR||Esperance|
+EPT||Eliptamin|
+EPU||Pärnu|
+EQS||Esquel|
+ERA||Erigavo|
+ERC||Erzincan|
+ERD||Berdyansk|
+ERE||Erave|
+ERF||Erfurt|
+ERG||Erbogachen|
+ERH||Errachidia|
+ERI||Erie|
+ERL||Erenhot|二连浩特赛乌素
+ERM||Erechim|
+ERN||Eirunepé|
+ERQ||Elrose Mine|
+ERR||Errol|
+ERS||Windhoek|
+ERT||Erdenet|
+ERU||Erume|
+ERV||Kerrville|
+ERZ||Erzurum|
+ESA||Esa'ala|
+ESB||Ankara|
+ESC||Escanaba|
+ESD||Eastsound|
+ESE||Ensenada|
+ESF||Alexandria|
+ESG||Mariscal Estigarribia|
+ESH||Brighton, East Sussex|
+ESK||Eskişehir|
+ESL||Elista|
+ESM||Tachina|
+ESN||Easton|
+ESO||Espanola|
+ESR||El Salvador|
+ESS||Essen|
+EST||Estherville|
+ESU||Essaouira|
+ESW||Easton|
+ETB||West Bend|
+ETD||Etadunna|
+ETE||Metema|
+ETL||Svetlaya|
+ETM||Eilat|
+ETN||Eastland|
+ETR||Santa Rosa|
+ETS||Enterprise|
+ETZ||Goin|
+EUA||Eua Island|
+EUE||Eureka|
+EUF||Eufaula|
+EUG||Eugene|
+EUM||Neumünster|
+EUN||El Aaiún|
+EUO||Paratebueno|
+EUQ||San Jose|
+EUX||Oranjestad|
+EVD||Eva Downs|
+EVE||Evenes|
+EVG||Sveg|
+EVM||Eveleth|
+EVN||Yerevan|
+EVV||Evansville|
+EVW||Evanston|
+EVX||Fauville, Eure|
+EWB||New Bedford|
+EWE||Agats|
+EWI||Enarotali|
+EWK||Newton|
+EWN||New Bern|
+EWO||Ewo|
+EWR|纽瓦克|Newark|
+EXI||Excursion Inlet|
+EXM||Exmouth|
+EXT||Exeter, Devon|
+EYA||Zeya|
+EYL||Yélimané|
+EYP||Yopal|
+EYR||Yerington|
+EYS||Eliye Springs|
+EYW||Key West|
+EZE|布宜诺斯艾利斯|Buenos Aires|
+EZS||Elazığ|
+FAA||Faranah|
+FAB||Farnborough, Hampshire|
+FAC||Faaite|
+FAE||Vágar|
+FAF||Newport News|
+FAG||Fagurhólsmýri|
+FAH||Farah|
+FAI||Fairbanks|
+FAK||False Island|
+FAM||Farmington|
+FAO||Faro|
+FAQ||Frieda River|
+FAR||Fargo|
+FAT||Fresno|
+FAU||Fahud|
+FAY||Fayetteville|
+FAZ||Fasa|
+FBA||Fonte Boa|
+FBD||Fayzabad|
+FBE||Francisco Beltrão|
+FBG||Fort Bragg|
+FBK||Fairbanks|
+FBL||Faribault|
+FBM||Lubumbashi|
+FBR||Fort Bridger|
+FBS||Friday Harbor|
+FBY||Fairbury|
+FCA||Kalispell|
+FCB||Ficksburg|
+FCH||Fresno|
+FCM||Minneapolis|
+FCN||Wurster Nordseeküste|
+FCO|罗马|Rome|罗马
+FCS||Fort Carson|
+FCY||Forrest City|
+FDA||Fundación|
+FDE||Førde|
+FDF||Fort-de-France|
+FDH||Friedrichshafen|
+FDK||Frederick|
+FDR||Frederick|
+FDU||Bandundu|
+FDY||Findlay|
+FEB||Sanfebagar|
+FEC||Feira de Santana|
+FEG||Fergana|
+FEJ||Feijó|
+FEN||Fernando de Noronha|
+FEP||Freeport|
+FET||Fremont|
+FEZ||Saïss|
+FFA||Kill Devil Hills|
+FFD||Fairford, Gloucestershire|
+FFL||Fairfield|
+FFM||Fergus Falls|
+FFO||Dayton|
+FFT||Frankfort|
+FFU||Futaleufu|
+FGD||Fderik|
+FGI||Apia|
+FGU||Fangatau|
+FHU||Fort Huachuca / Sierra Vista|
+FHZ||Fakahina|
+FID||Fishers Island|
+FIE||Fair Isle|
+FIG||Fria|
+FIH||Kinshasa|
+FIK||Finke|
+FIL||Fillmore|
+FIN||Buki|
+FJR||Fujairah|
+FKB||Rheinmünster|
+FKI||Kisangani|
+FKJ||Fukui|
+FKL||Franklin|
+FKN||Franklin|
+FKQ||Fakfak|
+FKS||Sukagawa|
+FLA||Florencia|
+FLB||Floriano|
+FLD||Fond du Lac|
+FLF||Flensburg|
+FLG||Flagstaff|
+FLH||Flotta Isle|
+FLL||Fort Lauderdale|
+FLM||Filadelfia|
+FLN||Florianópolis|
+FLO||Florence|
+FLP||Flippin|
+FLR||Firenze|
+FLS||Whitemark|
+FLT||Flat|
+FLV||Fort Leavenworth|
+FLW||Santa Cruz das Flores|
+FLX||Fallon|
+FLZ||Sibolga|
+FMA||Formosa|
+FME||Fort Meade|
+FMG||Brasilito|
+FMH||Falmouth|
+FMI||Kalemie|
+FMM||Memmingen|
+FMN||Farmington|
+FMO||Greven|
+FMS||Fort Madison|
+FMT||Faresmaathodaa|
+FMU||Florence|
+FMY||Fort Myers|
+FNA||Freetown|
+FNB||Trollenhagen|
+FNC||Funchal|
+FND||Funadhoo|
+FNE||Fane Mission|
+FNG||Fada N'gourma|
+FNH||Fincha|
+FNI||Nîmes/Garons|
+FNJ||Pyongyang|
+FNL||Loveland|
+FNR||Funter Bay|
+FNT||Flint|
+FNU||Oristano|
+FOA||Foula|
+FOB||Fort Bragg|
+FOC|福州|Fuzhou|福州长乐
+FOD||Fort Dodge|
+FOE||Topeka|
+FOG||Foggia|
+FOK||Westhampton Beach|
+FOM||Foumban|
+FON||La Fortuna|
+FOO||Nomfor|
+FOR||Fortaleza|
+FOU||Fougamou|
+FOY||Foya|
+FPO||Freeport|
+FPR||Fort Pierce|
+FPY||Perry|
+FRA|法兰克福|Frankfurt am Main|法兰克福
+FRB||Forbes|
+FRC||Franca|
+FRD||Friday Harbor|
+FRE||Fera Island|
+FRG||East Farmingdale|
+FRH||French Lick|
+FRI||Fort Riley|
+FRK||Frégate Island|
+FRL||Forlì|
+FRM||Fairmont|
+FRN||Fort Richardson|
+FRO||Florø|
+FRQ||Feramin|
+FRR||Front Royal|
+FRS||San Benito|
+FRT||Frutillar|
+FRW||Francistown|
+FRY||Fryeburg|
+FRZ||Fritzlar|
+FSC||Figari|
+FSD||Sioux Falls|
+FSH||Singkil|
+FSI||Fort Sill|
+FSK||Fort Scott|
+FSL||Fossil Downs Station|
+FSM||Fort Smith|
+FSP||Saint-Pierre|
+FST||Fort Stockton|
+FSU||Fort Sumner|
+FSZ||Makinohara / Shimada|
+FTA||Futuna Island|
+FTE||El Calafate|
+FTI||Fitiuta Village|
+FTK||Fort Knox|
+FTU||Tôlanaro|
+FTW||Fort Worth|
+FTX||Owando|
+FTY||Atlanta|亚特兰大
+FUB||Fulleborn|
+FUE||El Matorral|
+FUG||Yingzhou, Fuyang|阜阳西关
+FUJ||Goto|
+FUK|福冈|Fukuoka|福冈
+FUL||Fullerton|
+FUM||Fuma|
+FUN||Funafuti|
+FUO||Foshan|佛山沙堤
+FUT||Futuna Island|
+FVM||Fuvahmulah Island|
+FVR||Oombulgurri|
+FWA||Fort Wayne|
+FWH||Fort Worth|达拉斯
+FWL||Farewell|
+FXE||Fort Lauderdale|
+FXO||Cuamba|
+FXY||Forest City|
+FYJ||Fuyuan|抚远东极
+FYM||Fayetteville|
+FYN||Fuyun|富蕴可可托海
+FYT||Faya-Largeau|
+FYU||Fort Yukon|
+FYV||Fayetteville|
+FZL||Fuzuli|
+GAA||Guamal|
+GAB||Gabbs|
+GAC||Gracias|
+GAD||Gadsden|
+GAE||Gabès|
+GAF||Gafsa|
+GAG||Gage|
+GAH||Gayndah|
+GAI||Gaithersburg|
+GAJ||Higashine|
+GAL||Galena|
+GAM||Gambell|
+GAN||Gan|
+GAO||Guantánamo|
+GAP||Gusap|
+GAQ||Gao|
+GAR||Garaina|
+GAS||Garissa|
+GAT||Tallard, Hautes-Alpes|
+GAU||Guwahati|
+GAV||Gag Island|
+GAW||Gangaw|
+GAX||Gamba|
+GAY||Gaya|
+GAZ||Woodlark (Muyua) Island|
+GBA||Cirencester, Gloucestershire|
+GBB||Gabala|
+GBC||Gasuke|
+GBD||Great Bend|
+GBE||Gaborone|
+GBF||Negarbo|
+GBG||Galesburg|
+GBH||Galbraith Lake|
+GBI||Kalaburagi|
+GBJ||Grand-Bourg|
+GBK||Gbangbatok|
+GBM||Garbaharey|
+GBP||Gamboola|
+GBR||Great Barrington|
+GBT||Gorgan|
+GBU||Khashm El Girba|
+GBV||Gibb|
+GBW||Ginbata|
+GBZ||Claris|
+GCA||Guacamayas|
+GCC||Gillette|
+GCD||Electric City|
+GCH||Gachsaran|
+GCI||Saint Peter Port|
+GCJ||Midrand|约翰内斯堡
+GCK||Garden City|
+GCM||George Town|
+GCN||Grand Canyon - Tusayan|
+GCT||Littlefield|
+GCV||Gravatai|
+GCW||Peach Springs|
+GCY||Greeneville|
+GDB||Gondia|
+GDC||Greenville|
+GDD||Gordon Downs|
+GDE||Gode|
+GDH||Golden Horn Lodge|
+GDI||Melle|
+GDL||Guadalajara|
+GDM||Gardner|
+GDN||Gdańsk|
+GDO||Guasdualito|
+GDP||Guadalupe|
+GDQ||Azezo|
+GDR||Angra dos Reis|
+GDT||Cockburn Town|
+GDV||Glendive|
+GDW||Gladwin|
+GDX||Magadan|
+GDZ||Gelendzhik|
+GEA||Nouméa|
+GEB||Gebe Island|
+GEC||Lefkoniko|
+GED||Georgetown|
+GEE||George Town|
+GEF||Liangia|
+GEG||Spokane|
+GEL||Santo Ângelo|
+GEM||Mengomeyén|
+GEO||Georgetown|
+GER||Nueva Gerona|
+GES||General Santos|
+GET||Moonyoonooka|
+GEV||Gällivare|
+GEW||Gewoia|
+GEY||Greybull|
+GFD||Greenfield|
+GFE||Grenfell|
+GFF||Griffith|
+GFK||Grand Forks|
+GFL||Glens Falls|
+GFN||Grafton|
+GFO||Bartica|
+GFR||Bréville-sur-Mer, Manche|
+GFY||Grootfontein|
+GGB||Água Boa|
+GGC||Lumbala N'guimbo|
+GGE||Georgetown|
+GGF||Almeirim|
+GGG||Longview|
+GGH||Cianorte|
+GGJ||Guaíra|
+GGM||Kakamega|
+GGN||Gagnoa|
+GGO||Guiglo|
+GGR||Garowe|
+GGS||Gobernador Gregores|
+GGT||Moss Town|
+GGW||Glasgow|
+GHA||El Atteuf|
+GHB||Governor's Harbour|
+GHC||Bullocks Harbour|
+GHE||Garachiné|
+GHF||Giebelstadt|
+GHK||Kennedy Lake|
+GHM||Centerville|
+GHN||Deyang|
+GHS||Melak-Borneo Island|
+GHT||Ghat|
+GHU||Gualeguaychu|
+GHV||Brașov|
+GIB||Gibraltar|
+GIC||Boigu Island|
+GID||Gitega|
+GIF||Winter Haven|
+GIG||Rio De Janeiro|
+GII||Siguiri|
+GIL||Gilgit|
+GIM||Miele Mimbale|
+GIR||Girardot|
+GIS||Gisborne|
+GIT||Geita|
+GIU||Sigiriya|
+GIY||Giyani|
+GIZ||Jizan|
+GJA||Guanaja|
+GJL||Tahir|
+GJM||Guajará-Mirim|
+GJR||Gjögur|
+GJT||Grand Junction|
+GKA||Goronka|
+GKD||Gökçeada|
+GKE||Geilenkirchen|
+GKH||Gorkha|
+GKK||Huvadhu Atoll|
+GKL||Great Keppel Island|
+GKN||Gulkana|
+GKT||Sevierville|
+GLA||Glasgow|
+GLB||Globe|
+GLC||Geladi|
+GLD||Goodland|
+GLE||Gainesville|
+GLF||Golfito|
+GLH||Greenville|
+GLI||Glen Innes|
+GLK||Galcaio|
+GLL||Klanten flyplass|
+GLN||Guelmim|
+GLO||Staverton, Gloucestershire|
+GLP||Gulgubip|
+GLR||Gaylord|
+GLS||Galveston|
+GLT||Gladstone|
+GLU||Gelephu|
+GLV||Golovin|
+GLW||Glasgow|
+GLX||Galela|
+GLZ||Rijen|
+GMA||Gemena|
+GMB||Gambela|
+GMC||Puerto Carreño|
+GMD||Ben Slimane|
+GME||Gomel|
+GMI||Gasmata Island|
+GMM||Gamboma|
+GMO||Gombe|
+GMP||Seoul|首尔
+GMQ||Golog|果洛玛沁
+GMS||Guimarães|
+GMT||Granite Mountain|
+GMU||Greenville|
+GMV||Oljato-Monument Valley|
+GMZ||Alajero, La Gomera Island|
+GNA||Hrodna|
+GNB||Grenoble|
+GND||Saint George's|
+GNF||Quincy|
+GNG||Gooding|
+GNI||Lüdao|
+GNJ||Ganja|
+GNM||Guanambi|
+GNN||Ghinnir|
+GNR||General Roca|
+GNS||Gunungsitoli|
+GNT||Grants|
+GNU||Goodnews|
+GNV||Gainesville|
+GNY||Şanlıurfa|
+GNZ||Ghanzi|
+GOA||Genova|
+GOB||Goba|
+GOC||Gora|
+GOE||Gonaili|
+GOG||Gobabis|
+GOH||Nuuk|
+GOI||Vasco da Gama|
+GOJ||Nizhny Novgorod|
+GOK||Guthrie|
+GOL||Gold Beach|
+GOM||Goma|
+GON||Groton|
+GOP||Gorakhpur|
+GOQ||Golmud|格尔木
+GOR||Gore|
+GOS||Gosford|
+GOT||Göteborg|
+GOU||Garoua|
+GOV||Nhulunbuy|
+GOX||Mopa|
+GOY||Tura|
+GOZ||Gorna Oryahovitsa|
+GPA||Patras|
+GPB||Guarapuava|
+GPD||Mount Gordon Mine|
+GPI||Guapi|
+GPL||Pococi|
+GPN||Pirlangimpi|
+GPO||General Pico|
+GPS||Isla Baltra|
+GPT||Gulfport|
+GPZ||Grand Rapids|
+GQQ||Galion|
+GRA||Puerto Mosquito|
+GRB||Green Bay|
+GRC||Grand Cess|
+GRD||Greenwood|
+GRE||Greenville|
+GRF||Joint Base Lewis McChord|
+GRG||Gardez|
+GRI||Grand Island|
+GRJ||George|
+GRK||Fort Cavazos|
+GRL||Au|
+GRM||Grand Marais|
+GRN||Gordon|
+GRO||Girona|
+GRP||Gurupi|
+GRQ||Groningen|
+GRR||Grand Rapids|
+GRS||Grosseto|
+GRT||Gujrat|
+GRU|圣保罗|São Paulo|
+GRV||Grozny|
+GRW||Santa Cruz da Graciosa|
+GRX||Granada|
+GRY||Grímsey/Sandvík|
+GRZ||Feldkirchen bei Graz|
+GSA||Long Miau|
+GSB||Goldsboro|
+GSC||Gascoyne Junction|
+GSE||Göteborg|
+GSH||Goshen|
+GSI||Grand-Santi|
+GSJ||Puerto San José|
+GSL||Taltheilei Narrows|
+GSM||Qeshm|
+GSN||Mount Gunson|
+GSO||Greensboro|
+GSP||Greenville/Greer/Spartanburg|
+GSQ||Sharq El Owainat|
+GSR||Gardo|
+GSS||Belfast|
+GST||Gustavus|
+GSV||Saratov|
+GTA||Gatokae|
+GTC||Chato District|
+GTE||Groote Eylandt|
+GTF||Great Falls|
+GTG||Grantsburg|
+GTI||Dreschvitz|
+GTK||Sungai Tekai|
+GTN||Glentanner Station|
+GTO||Gorontalo|
+GTP||Grants Pass|
+GTR||Columbus/W Point/Starkville|
+GTS||The Granites Gold Mine|
+GTT||Georgetown|
+GTY||Gettysburg|
+GTZ||Grumeti Game Reserve|
+GUA||Guatemala City|
+GUB||San Quintín|
+GUC||Gunnison|
+GUD||Goundam|
+GUE||Guriaso|
+GUF||Gulf Shores|
+GUG||Guari|
+GUJ||Guaratinguetá|
+GUM||Hagåtña|
+GUO||Guriel|
+GUP||Gallup|
+GUQ||Guanare|
+GUR||Gurney|
+GUS||Peru|
+GUU||Grundarfjörður|
+GUV||Mougulu|
+GUW||Atyrau|
+GUY||Guymon|
+GUZ||Guarapari|
+GVA||Geneva|日内瓦
+GVE||Gordonsville|
+GVI||Green River|
+GVL||Gainesville|
+GVN||Sovetskaya Gavan|
+GVR||Governador Valadares|
+GVT||Greenville|
+GVX||Sandviken|
+GWA||Gwa|
+GWD||Gurandani|
+GWE||Gweru|
+GWL||Gwalior|
+GWO||Greenwood|
+GWS||Glenwood Springs|
+GWT||Sylt|
+GWV||Glendale|
+GXF||Seiyun|
+GXG||Negage|
+GXH||Gannan|甘南夏河
+GXM||Kuala Kurun|
+GXQ||Coyhaique|
+GXX||Yagoua|
+GXY||Greeley|
+GYA||Guayaramerín|
+GYB||Wodgina|
+GYD||Baku|
+GYE||Guayaquil|
+GYG||Magan|
+GYI||Gisenyi|
+GYM||Guaymas|
+GYN||Goiânia|
+GYO||Kabupaten Gayo Lues|
+GYR||Goodyear|
+GYS||Guangyuan|广元盘龙
+GYU||Guyuan|
+GYY||Gary|
+GYZ||Cosmo Newbery|
+GZG||Garzê|
+GZI||Ghazni|
+GZO||Gizo|
+GZP||Gazipaşa|
+GZT||Gaziantep|
+GZW||Qazvin|
+HAA||Hasvik|
+HAB||Hamilton|
+HAC||Hachijojima|
+HAD||Halmstad|
+HAF||Half Moon Bay|
+HAH||Moroni|
+HAI||Three Rivers|
+HAJ||Hannover|
+HAK|海口|Haikou|海口美兰
+HAL||Halali|
+HAM||Hamburg|
+HAN|河内|Hanoi|河内
+HAO||Hamilton|
+HAQ||Haa Dhaalu Atoll|
+HAR||Harrisburg|
+HAS||Hail|
+HAT||Shelburne|
+HAU||Karmøy|
+HAV||Havana|哈瓦那
+HAW||Haverfordwest|
+HAY||Aguachica|
+HAZ||Hatzfeldhaven|
+HBA||Hobart|
+HBB||Hobbs|
+HBD||Habi|
+HBE||Alexandria|
+HBG||Hattiesburg|
+HBH||Entrance Island|
+HBK||Holbrook|
+HBQ||Haibei|
+HBR||Hobart|
+HBT||Hambantota|
+HBU||Bulgan|
+HBX||Hubballi|
+HCA||Big Spring|
+HCC|郑州|Hudson|
+HCJ||Hechi|河池金城江
+HCM||Eyl|
+HCN||Hengchun|
+HCR||Holy Cross|
+HCW||Cheraw|
+HCZ||Chenzhou|
+HDD||Hyderabad|
+HDE||Holdrege|
+HDF||Zirchow|
+HDG||Handan|邯郸
+HDH||Mokuleia|
+HDK||Kulhudhuffushi|
+HDM||Hamadan|
+HDN||Hayden|
+HDO||Ghaziabad|
+HDR||Bandar Abbas|
+HDS||Hoedspruit|
+HDY||Hat Yai|
+HEA||Guzara|
+HEB||Hinthada|
+HED||Herendeen Bay|
+HEE||West Helena|
+HEG||Heglig|
+HEH||Heho|
+HEI||Oesterdeichstrich|
+HEK||Heihe|黑河瑷珲
+HEL|赫尔辛基|Helsinki|赫尔辛基
+HEO||Haelogo|
+HER||Heraklion|
+HES||Hermiston|
+HET|呼和浩特|Hohhot|呼和浩特白塔
+HEW||Jinhua|雅典
+HEZ||Natchez|
+HFA||Haifa|
+HFD||Hartford|
+HFE|合肥|Hefei|合肥新桥
+HFF||Hoffman|
+HFN||Höfn|
+HFS||Råda|
+HFT||Hammerfest|
+HGA||Hargeisa|
+HGD||Hughenden|
+HGE||Higuerote|
+HGH|杭州|Hangzhou|杭州萧山
+HGI||Hollongi|
+HGL||Helgoland|
+HGN||Mae Hong Son|
+HGO||Korhogo|
+HGR||Hagerstown|
+HGS||Freetown|
+HGU||Mount Hagen|
+HGZ||Hogatza|
+HHE||Hachinohe|
+HHH||Hilton Head Island|
+HHI||Wahiawa|
+HHN||Frankfurt am Main|
+HHQ||Hua Hin|
+HHR||Hawthorne|
+HHZ||Hikueru|
+HIA||Huai'an|淮安涟水
+HIB||Hibbing|
+HID||Horn|
+HIE||Whitefield|
+HIF||Ogden|
+HIG||Highbury|
+HII||Lake Havasu City|
+HIJ||Hiroshima|
+HIL||Shilavo|
+HIM||Polonnaruwa Town|
+HIN||Sacheon|
+HIO||Portland|
+HIR||Honiara|
+HIS||Hayman Island|
+HIT||Haivaro|
+HJB||Hejing|
+HJJ||Huaihua|怀化芷江
+HJR||Khajuraho|
+HJT||Khujirt|
+HKA||Blytheville|
+HKB||Healy Lake|
+HKD||Hakodate|
+HKG|香港|Hong Kong|香港
+HKN||Kimbe|
+HKR||Mara Rianta|
+HKS||Jackson|
+HKT||Phuket|普吉岛
+HKY||Hickory|
+HLA||Johannesburg|约翰内斯堡
+HLB||Batesville|
+HLC||Hill City|
+HLD|呼伦贝尔|Hailar|呼伦贝尔东山（海拉尔东山）
+HLE||Jamestown|
+HLF||Hultsfred|
+HLG||Wheeling|
+HLH||Ulanhot|乌兰浩特义勒利特
+HLI||Hollister|
+HLJ||Suihua|
+HLL||Hillside|
+HLM||Holland|
+HLN||Helena|
+HLP||Jakarta|雅加达
+HLV||Helenvale|
+HLW||Hluhluwe|
+HLZ||Hamilton|
+HMA||Khanty-Mansiysk|
+HMB||Suhaj|
+HME||Hassi Messaoud|
+HMG||Hermannsburg|
+HMI|哈密|Hami|哈密伊州
+HMJ||Khmelnytskyi|
+HMN||Alamogordo|
+HMO||Hermosillo|
+HMR||Hamar|
+HMS||Muara Teweh|
+HMT||Hemet|
+HMV||Hemavan|
+HMY||Seosan|
+HNA||Hanamaki|
+HNB||Huntingburg|
+HNC||Hatteras|
+HND||Tokyo|东京
+HNG||Hainan|
+HNH||Hoonah|
+HNI||Heiweni|
+HNL||Honolulu, Oahu|檀香山
+HNM||Hana|
+HNN||Honinabi|
+HNS||Haines|
+HNY||Hengyang|衡阳南岳
+HOA||Hola|
+HOB||Hobbs|
+HOC||Komako|
+HOE||Huay Xai|
+HOF||Hofuf|
+HOG||Holguin|
+HOH||Hohenems|
+HOI||Otepa|
+HOK||Lajamanu|
+HOM||Homer|
+HON||Huron|
+HOO||Đăk R'Lấp|
+HOP||Fort Campbell|
+HOQ||Hof|
+HOR||Horta|
+HOS||Chos Malal|
+HOT||Hot Springs|
+HOU||Houston|休斯顿
+HOV||Ørsta|
+HOX||Hommalinn|
+HPA||Lifuka|
+HPB||Hooper Bay|
+HPE||Hope Vale|
+HPG||Shennongjia|神农架红坪
+HPH||Haiphong|
+HPN||White Plains|
+HPT||Hampton|
+HPV||Hanalei|
+HPY||Baytown|
+HQL||Tashikuergan|
+HQM||Hoquiam|
+HQQ||Anyang|
+HRA||Mnichovo Hradiště|
+HRB|哈尔滨|Harbin|哈尔滨太平
+HRC||Zhayrem|
+HRE||Harare|
+HRG||Hurghada|
+HRH||Aligarh|
+HRI||Mattala|
+HRK||Kharkiv|
+HRL||Harlingen|
+HRM||Hassi R'Mel|
+HRO||Harrison|
+HRR||Campiña|
+HRS||Harrismith|
+HRY||Ghan|
+HRZ||Horizontina|
+HSA||Turkıstan|
+HSB||Harrisburg|
+HSC||Shaoguan|
+HSF||Suifenhe|
+HSG||Saga|
+HSH||Las Vegas|
+HSI||Hastings|
+HSJ||Zhengzhou|
+HSK||Monflorite/Alcalá del Obispo|
+HSL||Huslia|
+HSN|舟山|Zhoushan|舟山普陀山
+HSP||Hot Springs|
+HSR||Rajkot|
+HSS||Hisar|
+HST||Homestead|
+HSV||Huntsville|
+HSZ||Hsinchu City|
+HTA||Chita|
+HTG||Khatanga|
+HTH||Hawthorne|
+HTI||Hamilton Island|
+HTL||Houghton Lake|
+HTM||Hatgal|
+HTN|和田|Hotan|和田
+HTO||East Hampton|
+HTR||Taketomi|
+HTS||Huntington|
+HTT||Mengnai|海西花土沟
+HTV||Huntsville|
+HTW||South Point|
+HTY||Antakya|
+HTZ||Hato Corozal|
+HUA||Redstone Arsnl Huntsville|
+HUC||Humacao|
+HUD||Humboldt|
+HUE||Akwi|
+HUF||Terre Haute|
+HUG||Huehuetenango|
+HUH||Fare|
+HUI||Huế|
+HUJ||Hugo|
+HUK||Hukuntsi|
+HUL||Houlton|
+HUM||Houma|
+HUN||Hualien City|
+HUO||Holingol|霍林郭勒霍林河
+HUS||Hughes|
+HUT||Hutchinson|
+HUU||Huánuco|
+HUV||Hudiksvall|
+HUW||Humaitá|
+HUX||Huatulco|
+HUY||Grimsby, Lincolnshire|
+HUZ||Huizhou|惠州平潭
+HVA||Analalava|
+HVB||Hervey Bay|
+HVD||Khovd|
+HVE||Hanksville|
+HVG||Honningsvåg|
+HVK||Hólmavík|
+HVN||New Haven|
+HVR||Havre|
+HVS||Hartsville|
+HWA||Hawabango|
+HWD||Hayward|
+HWI||Hawk Inlet|
+HWK||Hawker|
+HWN||Gwayi River Farms|
+HWO||Hollywood|
+HWR||Halwara|
+HXD||Delingha|海西德令哈
+HYA||Hyannis|
+HYC||Marlow, Buckinghamshire|
+HYD||Hyderabad|
+HYF||Bainyik|
+HYG||Hydaburg|
+HYL||Hollis|
+HYN|台州|Taizhou|台州路桥
+HYR||Hayward|
+HYS||Hays|
+HYV||Hyvinkää|
+HZA||Heze|
+HZB||Merville, Nord|
+HZG||Hanzhong|汉中城固
+HZH||Liping|
+HZK||Húsavík|
+HZL||Hazleton|
+HZP||Fort Mackay|
+HZU||Chengdu|
+HZV||Hazyview|
+IAA||Igarka|
+IAB||Wichita|
+IAD|华盛顿|Dulles|华盛顿
+IAG||Niagara Falls|
+IAH|休斯敦|Houston|休斯顿
+IAL||Salinas|
+IAM||In Aménas|
+IAN||Kiana|
+IAO||Del Carmen|
+IAQ||Imam Hassan|
+IAR||Tunoshna|
+IAS||Iaşi|
+IAX||Miangas|
+IBA||Ibadan|
+IBB||Puerto Villamil|
+IBE||Ibagué|
+IBI||Iboki|
+IBL||Bazaruto Island|
+IBM||Japal Camp|
+IBO||Ibo|
+IBP||Iberia|
+IBR||Omitama|
+IBZ||Ibiza|
+ICA||Ikabarú|
+ICC||Isla de Coche|
+ICI||Cicia|
+ICK||Nieuw Nickerie|
+ICL||Clarinda|
+ICN|首尔|Seoul|首尔
+ICO||Carles|
+ICS||Cascade|
+ICT||Wichita|
+ICY||Icy Bay|
+IDA||Idaho Falls|
+IDB||Idre|
+IDF||Idiofa|
+IDG||Ida Grove|
+IDH||Grangeville|
+IDI||Indiana|
+IDK||Indulkana|
+IDN||Indagen|
+IDO||Cristalândia|
+IDP||Independence|
+IDR||Indore|
+IDY||Île d'Yeu|
+IEG||Nowe Kramsko|
+IEJ||Ie|
+IES||Riesa|
+IEV||Kyiv|基辅
+IFA||Iowa Falls|
+IFH||Hesa|
+IFJ||Ísafjörður|
+IFN||Isfahan|
+IFO||Ivano-Frankivsk|
+IFP||Bullhead City|
+IFU||Ifuru Island|
+IGA||Matthew Town|
+IGB||Ingeniero Jacobacci|
+IGD||Iğdır|
+IGE||Iguela|
+IGG||Igiugig|
+IGL||Çiğli|
+IGM||Kingman|
+IGN||Balo-i|
+IGO||Chigorodó|
+IGR||Puerto Iguazu|
+IGS||Manching|
+IGT||Sunzha|
+IGU||Foz do Iguaçu|
+IHC||Inhaca|
+IHO||Ihosy|
+IHR||Iranshahr|
+IHU||Ihu|
+IIA||Inis Meáin|
+IIL||Ilam|
+IIS||Nissan Island|
+IJK||Izhevsk|
+IJU||Ijuí|
+IJX||Jacksonville|
+IKA||Tehran|
+IKB||North Wilkesboro|
+IKG||Karakol|
+IKI||Iki|
+IKK||Kankakee|
+IKL||Ikela|
+IKO||Nikolski|
+IKP||Inkerman|
+IKS||Tiksi|
+IKT||Irkutsk|
+IKU||Tamchy|
+ILA||Ilaga|
+ILD||Lleida|
+ILE||Killeen|
+ILF||Ilford|
+ILG||Wilmington|
+ILI||Iliamna|
+ILK||Ilaka|
+ILL||Willmar|
+ILM||Wilmington|
+ILN||Wilmington|
+ILO||Cabatuan|
+ILP||Île des Pins|
+ILQ||Ilo|
+ILR||Ilorin/Ogbomosho|
+ILS||San Salvador|
+ILU||Kilaguni|
+ILY||Isle of Islay, Argyll and Bute|
+ILZ||Dolný Hričov|
+IMA||Iamalele, Fergusson Island|
+IMB||Imbaimadai|
+IMD||Imonda|
+IMF||Imphal|
+IMG||Inhaminga|
+IMK||Simikot|
+IML||Imperial|
+IMM||Immokalee|
+IMN||Imane|
+IMO||Zemio|
+IMP||Imperatriz|
+IMQ||Showt|
+IMT||Kingsford|
+IMU||Akimuga, Mimika|
+INA||Inta|
+INB||Independence|
+INC|银川|Yinchuan|
+IND||Indianapolis|
+INF||In Guezzam|
+INH||Inhambane|
+INI||Niš|
+INJ||Injune|
+INK||Wink|
+INL||International Falls|
+INN||Innsbruck|
+INO||Inongo|
+INQ||Inis Oírr|
+INS||Indian Springs|
+INT||Winston Salem|
+INU||Yaren|
+INV||Inverness, Highland|
+INW||Winslow|
+INX||Inanwatan|
+INY||Inyati|
+INZ||In Salah|
+IOA||Ioannina|
+IOK||Iokea|
+IOM||Castletown, Rushen|
+ION||Impfondo|
+IOP||Ioma|
+IOR||Inis Mór|
+IOS||Ilhéus|
+IOW||Iowa City|
+IPA||Ipota|
+IPC||Isla De Pascua|
+IPE||Ipil|
+IPG||Santo Antônio do Içá|
+IPH||Ipoh|
+IPI||Ipiales|
+IPL||Imperial|
+IPN||Ipatinga|
+IPT||Williamsport|
+IPU||Ipiaú|
+IPZ||Pérez Zeledón|
+IQA||Hīt|
+IQM||Qiemo|且末玉都
+IQN||Qingyang|庆阳西峰
+IQQ||Iquique|
+IQT||Iquitos|
+IRA||Kirakira|
+IRB||Iraan|
+IRC||Circle|
+IRD||Ishurdi|
+IRE||Irecê|
+IRG||Lockhart River|
+IRI||Nduli|
+IRJ||La Rioja|
+IRK||Kirksville|
+IRN||Iriona|
+IRO||Birao|
+IRP||Isiro|
+IRS||Sturgis|
+IRU||Iranamadu|
+IRZ||Santa Isabel do Rio Negro|
+ISA||Mount Isa|
+ISB||Attock|
+ISC||St. Mary's, Isles of Scilly|
+ISD||Iscuandé|
+ISE||Isparta|
+ISG||Ishigaki|
+ISJ||Isla Mujeres|
+ISK||Nashik|
+ISL||Istanbul|伊斯坦布尔
+ISM||Orlando|
+ISO||Kinston|
+ISP||Islip|
+ISQ||Manistique|
+ISS||Wiscasset|
+IST|伊斯坦布尔|Istanbul|伊斯坦布尔
+ISU||Sulaymaniyah|
+ISW||Wisconsin Rapids|
+ITA||Itacoatiara|
+ITB||Itaituba|
+ITE||Ituberá|
+ITH||Ithaca|
+ITI||Itambacuri|
+ITJ||Itajaí|
+ITK||Itokama|
+ITM||Osaka|大阪
+ITN||Itabuna|
+ITO||Hilo|
+ITP||Itaperuna|
+ITQ||Itaqui|
+ITR||Itumbiara|
+ITU||Kurilsk|
+IUA||Ontario County IDA|
+IUE||Alofi|
+IUL||Ilu|
+IUP||Apuí|
+IVC||Invercargill|
+IVG||Berane|
+IVI||Isla Viveros|
+IVL||Ivalo|
+IVO||Chivolo|
+IVR||Inverell|
+IVW||Inverway|
+IWA||Ivanovo|
+IWD||Ironwood|
+IWJ||Masuda|
+IWK||Iwakuni|
+IWO||Ogasawara|
+IWS||Houston|休斯顿
+IXA||Agartala|
+IXB||Siliguri|
+IXC||Chandigarh|
+IXD||Allahabad|
+IXE||Mangaluru|
+IXG||Belgaum|
+IXH||Kailashahar|
+IXI||Lilabari|
+IXJ||Jammu|
+IXK||Keshod|
+IXL||Leh|
+IXM||Madurai|
+IXN||Khowai|
+IXP||Pathankot|
+IXQ||Manik Bhandar|
+IXR||Ranchi|
+IXS||Silchar|
+IXT||Pasighat|
+IXU||Aurangabad|
+IXW||Jamshedpur|
+IXX||Bidar|
+IXY||Kandla|
+IXZ||Port Blair|
+IYK||Inyokern|
+IZA||Juiz de Fora|
+IZE||Hohenlockstedt|
+IZM||Selçuk|
+IZO||Izumo|
+IZT||Ixtepec|
+JAA||Jalalabad|
+JAC||Jackson|
+JAD||Perth|珀斯
+JAE||Jaén|
+JAF||Jaffna|
+JAG||Jacobabad|
+JAI||Jaipur|
+JAK||Jacmel|
+JAL||Emiliano Zapata|
+JAM||Bezmer|
+JAN||Jackson|
+JAP||Puntarenas|
+JAQ||Jacquinot Bay|
+JAR||Jahrom|
+JAS||Jasper|
+JAT||Ailinglapalap Atoll|
+JAU||Jauja|
+JAV||Ilulissat|
+JAW||Araripina|
+JAX||Jacksonville|
+JBB||Jember|
+JBK||Qitai|
+JBQ||La Isabela|
+JBR||Jonesboro|
+JBS||São Borja|
+JBT||Bethel|
+JCB||Joaçaba|
+JCI||New Century|
+JCL||České Budějovice|
+JCM||Jacobina|
+JCR||Jacareacanga|
+JCS||Crateús|
+JCT||Junction|
+JCY||Stonewall|
+JDA||John Day|
+JDE||Hangzhou|
+JDF||Juiz de Fora|
+JDG||Jeju Island|
+JDH||Jodhpur|
+JDN||Jordan|
+JDO||Juazeiro do Norte|
+JDR||São João Del Rei|
+JDZ||Jingdezhen|景德镇罗家
+JED|吉达|Jeddah|吉达
+JEE||Carrefour Sanon|
+JEF||Jefferson City|
+JEG||Aasiaat|
+JEJ||Ailinglapalap Atoll|
+JEK||Jeki|
+JEQ||Jequié|
+JER||St. Peter|
+JFK|纽约|New York|纽约
+JFN||Ashtabula|
+JFR||Paamiut|
+JGA||Jamnagar|
+JGB||Jagdalpur|
+JGD||Jiagedaqi|大兴安岭鄂伦春
+JGN||Jiayuguan|嘉峪关
+JGS||Ji'an|吉安井冈山（三都）
+JHB||Johor Bahru|
+JHF||São Roque|
+JHG|西双版纳|Jinghong|西双版纳嘎洒
+JHL||Albian Village|
+JHM||Lahaina|
+JHN||Mandailing|
+JHS||Sisimiut|
+JHW||Jamestown|
+JIA||Juína|
+JIB||Djibouti City|
+JIC||Jinchang|金昌金川
+JIJ||Jijiga|
+JIK||Ikaria Island|
+JIL||Jilin|
+JIM||Jimma|
+JIN||Jinja|
+JIO||Tiakur|
+JIP||Jipijapa|
+JIQ||Qianjiang|黔江武陵山
+JIR||Jiri|
+JIU||Jiujiang|九江庐山
+JJD||Cruz|
+JJG||Jaguaruna|
+JJI||Juanjuí|
+JJM||Meru-Kinna|
+JJN|泉州|Quanzhou|泉州晋江
+JJU||Qaqortoq|
+JKG||Jönköping|
+JKH||Chios Island|
+JKL||Kalymnos Island|
+JKR||Janakpur|
+JKV||Jacksonville|
+JLA||Cooper Landing|
+JLG||Jalgaon|
+JLN||Joplin|
+JLR||Jabalpur|
+JLS||Jales|
+JMA||Manhuaçu|
+JMB||Jamba|
+JMJ||Pu'er|
+JMK||Mykonos|
+JMO||Jomsom|
+JMR||Maricá|
+JMS||Jamestown|
+JMU|佳木斯|Jiamusi|佳木斯东郊
+JNA||Januária|
+JNB|约翰内斯堡|Johannesburg|约翰内斯堡
+JNG||Jining|济宁曲阜
+JNH|淮安|Xiuzhou, Hangzhou|
+JNJ||Duqm|
+JNU||Juneau|
+JNX||Naxos|
+JNZ|锦州|Jinzhou|锦州锦州湾
+JOE||Joensuu|
+JOG||Yogyakarta|
+JOH||Port St Johns|
+JOI||Joinville|
+JOJ||Hope Bay|
+JOK||Yoshkar-Ola|
+JOL||Jolo|
+JOM||Njombe|
+JOP||Josephstaal|
+JOS||Jos|
+JOT||Joliet|
+JPA||João Pessoa|
+JPE||Paragominas|
+JPO||Patos|
+JPR||Ji-Paraná|
+JPY||Paraty|
+JQA||Uummannaq|
+JQE||Jaqué|
+JRF||Kapolei|
+JRH||Jorhat|
+JRJ||Ganzhou|
+JRN||Juruena|
+JRO||Arusha|
+JRT||Juruti|
+JSB||São Benedito|
+JSH||Crete Island|
+JSI||Skiathos|
+JSJ||Jiansanjiang|建三江湿地
+JSK||Bandar-e-Jask|
+JSM||Chubut|
+JSO||Sobral|
+JSR||Jashore|
+JST||Johnstown|
+JSU||Maniitsoq|
+JSY||Syros Island|
+JTA||Tauá|
+JTC||Bauru|
+JTI||Jataí|
+JTN||Itanhaém|
+JTR||Santorini Island|
+JTY||Astypalaia Island|
+JUA||Juara|
+JUB||Juba|
+JUH||Chizhou|池州九华山
+JUI||Juist|
+JUJ||San Salvador de Jujuy|
+JUL||Juliaca|
+JUM||Jumla|
+JUN||Jundah|
+JUO||Juradó|
+JUR||Jurien Bay|
+JUT||Jutigalpa|
+JUV||Upernavik|
+JUZ||Quzhou|衢州
+JVA||Ankavandra|
+JVI||Manville|
+JVL||Janesville|
+JWA||Jwaneng|
+JWN||Zanjan|
+JWO||Gimseang-ro|
+JXA||Jixi|鸡西兴凯湖
+JXN||Jackson|
+JYR||Jiroft|
+JYV||Jyväskylän Maalaiskunta|
+JZH||Ngawa|九寨黄龙
+KAA||Kasama|
+KAB||Kariba|
+KAC||Qamishli|
+KAD||Kaduna|
+KAE||Kake|
+KAF||Karato|
+KAG||Gangneung|
+KAI||Kaieteur Falls|
+KAJ||Kajaani|
+KAK||Kar|
+KAL||Kaltag|
+KAM||Kamaran|
+KAN||Kano|
+KAO||Kuusamo|
+KAP||Kapanga|
+KAQ||Kamulai Mission|
+KAR||Kamarang|
+KAS||Karasburg|
+KAT||Awanui|
+KAU||Kauhava|
+KAV||Kavanayén|
+KAW||Kawthoung|
+KAX||Kalbarri|
+KAY||Wakaya Island|
+KAZ||Kao|
+KBA||Kabala|
+KBB||Kirkimbie|
+KBC||Birch Creek|
+KBD||Kimberley Downs|
+KBE||Bell Island|
+KBF||Karubaga|
+KBH||Kahama|
+KBI||Kribi|
+KBJ||Petermann|
+KBK||Kushinagar|
+KBL||Kabul|
+KBN||Kabinda|
+KBO||Kabalo|
+KBP||Boryspil|基辅
+KBQ||Kasungu|
+KBR||Kota Baharu|
+KBS||Bo|
+KBT||Kaben|
+KBU||Stagen|
+KBV||Krabi|
+KBW||Chignik|
+KBX||Kambuaya-Papua Island|
+KCA|库车|Kuqa|库车龟兹
+KCB||Kasikasima|
+KCC||Coffman Cove|
+KCD||Kamur|
+KCF||Kandanwari|
+KCG||Chignik|
+KCH||Kuching|
+KCI||Koolan Island|
+KCJ||Komaio|
+KCK||Kirensk|
+KCL||Chignik Flats|
+KCM||Kahramanmaraş|
+KCN||Chernofski Harbor|
+KCO||Kartepe|
+KCP||Kamyan'ka|
+KCQ||Chignik Lake|
+KCR||Colorado Creek|
+KCS||Petermann|
+KCT||Galle|
+KCU||Masindi|
+KCY||Krasnoyarsk|
+KCZ||Nankoku|
+KDA||Kolda|
+KDB||Kambalda West|
+KDC||Kandi|
+KDD||Khuzdar|
+KDE||Koroba|
+KDH||Kandahar|
+KDI||Kendari|
+KDJ||N'Djolé|
+KDK||Kodiak|
+KDL||Kärdla|
+KDM||Huvadhu Atoll|
+KDN||Ndende|
+KDO||Kadhdhoo|
+KDP||Kandep|
+KDQ||Kamberatoro Mission|
+KDR||Kandrian|
+KDS||Kamaran Downs|
+KDT||Nakhon Pathom|
+KDU||Skardu|
+KDV||Vunisea|
+KDW||Kandy|
+KDX||Kadugli|
+KDY||Khandyga|
+KDZ||Kandy|
+KEA||Kerki|
+KEB||Nanwalek|
+KEC||Kasenga|
+KED||Kaédi|
+KEE||Kelle|
+KEF||Reykjavík|
+KEG||Denglagu Mission|
+KEH||Kenmore|
+KEI||Kepi|
+KEJ||Kemerovo|
+KEK||Ekwok|
+KEL||Kiel|
+KEM||Kemi / Tornio|
+KEN||Kenema|
+KEO||Odienne|
+KEP||Nepalgunj|
+KEQ||Kebar|
+KER||Kerman|
+KES||Kelsey|
+KET||Kengtung|
+KEU||Keekorok|
+KEV||Jämsä|
+KEW||Keewaywin|
+KEX||Kanabea|
+KEY||Kericho|
+KEZ||Colombo|
+KFA||Kiffa|
+KFE||Cloudbreak Village|
+KFM||Kirby Lake|
+KFP||False Pass|
+KFS||Kastamonu|
+KFZ||Kukës|
+KGA||Kananga|
+KGB||Konge|
+KGD||Kaliningrad|
+KGE||Kagau Island|
+KGF||Karaganda|
+KGG||Kédougou|
+KGH||Yongai|
+KGI||Broadwood|
+KGJ||Karonga|
+KGK||Koliganek|
+KGL||Kigali|
+KGM||Kungim|
+KGN||Kasongo-Lunda|
+KGO||Kirovograd|
+KGP||Kogalym|
+KGR||Ghan|
+KGS||Kos Island|
+KGT||Garzê|
+KGU||Keningau|
+KGW||Kagi|
+KGX||Grayling|
+KGZ||Glacier Creek|
+KHA||Khaneh|
+KHC||Kerch|
+KHE||Kherson|
+KHG|喀什|Kashgar|喀什
+KHH|高雄|Kaohsiung|高雄
+KHI||Karachi|卡拉奇
+KHJ||Kauhajoki|
+KHK||Khark|
+KHM||Kanti|
+KHN|南昌|Nanchang|南昌昌北
+KHO||Khoka Moya|
+KHS||Khasab|
+KHT||Khost|
+KHU||Kremenchuk|
+KHV||Khabarovsk|
+KHW||Khwai River Lodge|
+KHX||Kihihi|
+KHY||Khoy|
+KHZ||Kauehi|
+KIB||Ivanof Bay|
+KIC||King City|
+KID||Kristianstad|
+KIE||Kieta|
+KIF||Kingfisher Lake|
+KIG||Koingnaas|
+KIH||Kish Island|
+KII||Kibuli|
+KIJ||Niigata|
+KIK||Kirkuk|
+KIL||Kilwa|
+KIM||Kimberley|
+KIN||Kingston|
+KIO||Kili Island|
+KIP||Wichita Falls|
+KIQ||Kira|
+KIR||Farranfore|
+KIS||Kisumu|
+KIT||Kithira Island|
+KIU||Kiunga|
+KIW||Kitwe|
+KIX|大阪|Osaka|大阪
+KIY||Kilwa Masoko|
+KJA||Krasnoyarsk|
+KJB||Orvakal|
+KJH||Kaili|凯里黄平
+KJI||Burqin|布尔津喀纳斯
+KJJ||Kampala|
+KJK||Wevelgem|
+KJP||Zamami|
+KJT||Kertajati|
+KJX||Blangpidie|
+KKA||Koyuk|
+KKB||Kitoi Bay|
+KKC||Khon Kaen|
+KKD||Kokoda|
+KKE||Kerikeri|
+KKG||Konawaruk|
+KKH||Kongiganak|
+KKI||Akiachak|
+KKJ||Kitakyushu|
+KKK||Kalakaket Creek|
+KKL||Karluk Lake|
+KKM||Lop Buri|
+KKN||Kirkenes|
+KKO||Kaikohe|
+KKP||Koolburra|
+KKQ||Krasnoselkup|
+KKR||Raitahiti|
+KKS||Kashan|
+KKT||Kentland|
+KKU||Ekuk|
+KKW||Kikwit|
+KKX||Kikai|
+KKY||Kilkenny|
+KKZ||Krong Khemara Phoumin|
+KLB||Kalabo|
+KLC||Kaolack|
+KLD||Tver|
+KLE||Kaélé|
+KLF||Kaluga|
+KLG||Kalskag|
+KLH||Kolhapur|
+KLI||Kotakoli|
+KLK||Kalokol|
+KLL||Levelock|
+KLM||Kalaleh|
+KLN||Larsen Bay|
+KLO||Kalibo|
+KLP||Seruyan|
+KLR||Kalmar|
+KLS||Kelso|
+KLU||Klagenfurt am Wörthersee|
+KLV||Karlovy Vary|
+KLW||Klawock|
+KLX||Kalamata|
+KLY||Kalima|
+KLZ||Kleinsee|
+KMA||Kerema|
+KMB||Konambe|
+KMC||King Khaled Military City|
+KME||Kamembe|
+KMF||Hoieti|
+KMG|昆明|Kunming|昆明长水
+KMH||Kuruman|
+KMI||Miyazaki|
+KMJ||Kumamoto|
+KMK||Makabana|
+KMM||Kimaam|
+KMN||Kamina|
+KMO||Manokotak|
+KMP||Keetmanshoop|
+KMQ||Kanazawa|
+KMR||Karimui|
+KMS||Kumasi|
+KMU||Kismayo|
+KMV||Kalemyo|
+KMW||Kostroma|
+KMX||Khamis Mushait|
+KMY||Moser Bay|
+KMZ||Kaoma|
+KNA||Viña del Mar|
+KNB||Kanab|
+KND||Kindu|
+KNE||Kanainj|
+KNF||King's Lynn, Norfolk|
+KNG||Kaimana|
+KNH||Shang-I|
+KNJ||Kindamba|
+KNK||Kokhanok|
+KNM||Kaniama|
+KNN||Kankan|
+KNO||Beringin|
+KNP||Capanda|
+KNQ||Koné|
+KNR||Jam|
+KNT||Kennett|
+KNU||Kanpur|
+KNW||New Stuyahok|
+KNX||Kununurra|
+KNZ||Kenieba|
+KOA||Kailua-Kona|
+KOC||Koumac|
+KOD||Kotabangun-Borneo Island|
+KOE||Kupang|
+KOF||Komatipoort|
+KOH||Maramie|
+KOI||Kirkwall, Orkney Islands|
+KOJ||Kagoshima|
+KOK||Kokkola / Kruunupyy|
+KOM||Komo|
+KOO||Kongolo|
+KOP||Nakhon Phanom|
+KOQ||Köthen|
+KOR||Kakoro|
+KOS||Preah Sihanouk|
+KOT||Kotlik|
+KOU||Koulamoutou|
+KOV||Kokshetau|
+KOW||Ganzhou|赣州黄金
+KOX||Kokonao|
+KOY||Olga Bay|
+KOZ||Ouzinkie|
+KPA||Kopiago|
+KPB||Point Baker|
+KPC||Port Clarence|
+KPF||Kondobol|
+KPI||Kapit|
+KPL||Kapal|
+KPN||Kipnuk|
+KPO||Pohang|
+KPP||Kalpower|
+KPR||Port Williams|
+KPT||Jackpot|
+KPV||Perryville|
+KPW||Keperveem|
+KPY||Port Bailey|
+KQA||Akutan|
+KQH||Ajmer|
+KQL||Kol|
+KQR||Karara|
+KQT||Bokhtar|
+KRC||Sungai Penuh|
+KRD||Kurundi Station|
+KRE||Kirundo|
+KRF||Nyland|
+KRG||Karasabai|
+KRI||Kikori|
+KRJ||Amboin|
+KRK||Balice|
+KRL|库尔勒|Korla|库尔勒梨城
+KRM||Karanambo|
+KRN||Kiruna|
+KRO||Kurgan|
+KRP||Karup|
+KRQ||Kramatorsk|
+KRR||Krasnodar|
+KRS||Kristiansand|
+KRT||Khartoum|
+KRU||Gunim|
+KRV||Kimwarer|
+KRW||Turkmenbaşy|
+KRX||Kar Kar Island|
+KRY|克拉玛依|Karamay|克拉玛依古海
+KRZ||Kiri|
+KSA||Okat|
+KSB||Kasonombe|
+KSC||Košice|
+KSD||Karlstad|
+KSE||Kasese|
+KSF||Calden|
+KSG||Kisenden|
+KSH||Kermanshah|
+KSI||Kissidougou|
+KSJ||Kasos Island|
+KSK||Karlskoga|
+KSL||Kassala|
+KSM||St Mary's|
+KSN||Kostanay|
+KSO||Argos Orestiko|
+KSP||Kosipe Mission|
+KSQ||Karshi|
+KSR||Benteng|
+KSS||Sikasso|
+KSU||Kvernberget|
+KSW||Kiryat Shmona|
+KSX||Yasuru|
+KSY||Kars|
+KSZ||Kotlas|
+KTA||Karratha|
+KTB||Thorne Bay|
+KTC||Katiola|
+KTD||Kitadaitōjima|
+KTE||Kerteh|
+KTG||Ketapang|
+KTH||Tikchik|
+KTI||Phnom Penh|
+KTJ||Kichwa Tembo|
+KTL||Kitale|
+KTM|加德满都|Kathmandu|加德满都
+KTN||Ketchikan|
+KTO||Kato|
+KTP||Tinson Pen|
+KTQ||Kitee|
+KTS||Brevig Mission|
+KTT||Kittilä|
+KTU||Kota|
+KTV||Kamarata|
+KTW||Katowice|
+KTY||Kalutara|
+KUA||Kuantan|
+KUB||Seria|
+KUC||Kuria|
+KUD||Kudat|
+KUE||Kolombangara Island|
+KUF||Samara|
+KUG||Kubin Island|
+KUH||Kushiro|
+KUK||Kasigluk|
+KUL|吉隆坡|Sepang|吉隆坡
+KUM||Yakushima|
+KUN||Kaunas|
+KUO||Kuopio / Siilinjärvi|
+KUP||Kupiano|
+KUQ||Kuri|
+KUR||Skazar|
+KUS||Kulusuk|
+KUT||Kopitnari|
+KUU||Bhuntar|
+KUV||Gunsan|
+KUY||Kamusi|
+KVA||Kavala|
+KVB||Skövde|
+KVC||King Cove|
+KVE||Kitava Island|
+KVG||Kavieng|
+KVK||Apatity|
+KVL||Kivalina|
+KVM||Markovo|
+KVO||Kraljevo|
+KVR||Kavalerovo|
+KVU||Korolevu|
+KVX||Kirov|
+KWA||Kwajalein|
+KWB||Karimunjawa|
+KWD||Kavadja|
+KWE||Guiyang|贵阳龙洞堡
+KWF||Waterfall|
+KWG||Kryvyi Rih|
+KWH||Khwahan|
+KWI|科威特|Kuwait City|
+KWJ||Gwangju|
+KWK||Kwigillingok|
+KWL|桂林|Guilin|桂林两江
+KWM||Kowanyama|
+KWN||Quinhagak|
+KWO||Kawito|
+KWP||West Point|
+KWS||Kwailabesi|
+KWT||Kwethluk|
+KWY||Kiwayu|
+KWZ||Kolwezi|
+KXA||Kasaan|
+KXB||Kolaka|
+KXD||Kondinskoye|
+KXE||Klerksdorp|
+KXF||Koro Island|
+KXK||Komsomolsk-on-Amur|
+KXO||Kisoro|
+KXU||Katiu|
+KYA||Konya|
+KYB||Ken's Bore|
+KYD||Orchid Island|
+KYE||Tripoli|
+KYI||Yalata Mission|
+KYK||Karluk|
+KYO||Tampa|
+KYP||Kyaukpyu|
+KYS||Kayes|
+KYT||Kyauktu|
+KYU||Koyukuk|
+KYX||Yalumet|
+KYZ||Kyzyl|
+KZB||Zachar Bay|
+KZD||Krakor|
+KZF||Kaintiba|
+KZG||Kitzingen|
+KZI||Kozani|
+KZN||Kazan|
+KZO||Kyzylorda|
+KZR||Altıntaş|
+KZS||Kastelorizo Island|
+LAA||Lamar|
+LAB||Lab Lab Mission|
+LAC||Pulau Layang-Layang|
+LAD||Luanda|
+LAE||Lae|
+LAF||West Lafayette|
+LAH||Labuha-Halmahera Island|
+LAI||Lannion|
+LAJ||Lages|
+LAK||Aklavik|
+LAL||Lakeland|
+LAM||Los Alamos|
+LAN||Lansing|
+LAO||Laoag City|
+LAP||La Paz|
+LAQ||Al Albraq|
+LAR||Laramie|
+LAS||Las Vegas|拉斯维加斯
+LAU||Lamu|
+LAW||Lawton|
+LAX|洛杉矶|Los Angeles|洛杉矶
+LAY||Ladysmith|
+LAZ||Bom Jesus da Lapa|
+LBA||Leeds, West Yorkshire|
+LBB||Lubbock|
+LBC||Lübeck|
+LBD||Khujand|
+LBE||Latrobe|
+LBF||North Platte|
+LBG||Paris|巴黎
+LBH||Sydney|
+LBI||Albi|
+LBJ||Labuan Bajo, Manggarai Barat|
+LBK||Liboi|
+LBL||Liberal|
+LBM||Luabo|
+LBN||Akorian|
+LBO||Lusambo|
+LBP||Long Banga|
+LBQ||Lambarene|
+LBR||Lábrea|
+LBS||Labasa|
+LBT||Lumberton|
+LBU||Labuan|
+LBV||Libreville|
+LBW||Long Bawan|
+LBX||Lubang|
+LBY||La Baule-Escoublac|
+LBZ||Lucapa|
+LCA||Larnaca|
+LCB||Pontes e Lacerda|
+LCC||Galatina|
+LCD||Louis Trichardt|
+LCE||La Ceiba|
+LCF||Rio Dulce|
+LCG||Culleredo|
+LCH||Lake Charles|
+LCI||Laconia / Gilford|
+LCJ||Łódź|
+LCK||Columbus|
+LCM||La Cumbre|
+LCO||Lague|
+LCP||Loncopue|
+LCQ||Lake City|
+LCR||La Chorrera|
+LCS||Dehong|
+LCT||Shijiazhuang|
+LCX||Longyan|龙岩冠豸山
+LCY||London|伦敦
+LDA||Malda|
+LDB||Londrina|
+LDC||Lindeman Island|
+LDE||Tarbes/Lourdes/Pyrénées|
+LDG||Leshukonskoye|
+LDH||Lord Howe Island|
+LDI||Lindi|
+LDJ||Linden|
+LDK||Lidköping|
+LDM||Ludington|
+LDN||Lamidanda|
+LDO||Aurora|
+LDS||Yichun|伊春林都
+LDU||Lahad Datu|
+LDV||Landivisiau|
+LDW||Lansdowne Station|
+LDX||Saint-Laurent-du-Maroni|
+LDY||Derry, Derry and Strabane|
+LDZ||Londolozi|
+LEA||Exmouth|
+LEB||Lebanon|
+LEC||Lençóis|
+LED|圣彼得堡|St. Petersburg|圣彼得堡
+LEE||Leesburg|
+LEF||Lebakeng|
+LEH||Le Havre|
+LEI||Almería|
+LEJ||Schkeuditz|
+LEK||Labé|
+LEM||Lemmon|
+LEN||La Virgen del Camino|
+LEO||Lekoni|
+LEP||Leopoldina|
+LEQ||Land's End, Cornwall|
+LES||Lesobeng|
+LET||Leticia|
+LEU||La Seu d'Urgell Pyrenees and Andorra|
+LEV||Bureta|
+LEW||Auburn/Lewiston|
+LEX||Lexington|
+LEY||Lelystad|
+LEZ||La Esperanza|
+LFB||Lumbo|
+LFH||Lanping Bai|
+LFI||Hampton|
+LFK||Lufkin|
+LFM||Lamerd|
+LFN||Louisburg|
+LFO||Kelafo|
+LFP||Lakefield|
+LFQ||Linfen|临汾尧都
+LFT||Lafayette|
+LFW||Lomé|
+LGA||New York|纽约
+LGB||Long Beach|
+LGC||LaGrange|
+LGD||La Grande|
+LGE||Lake Gregory|
+LGF||Yuma Proving Ground|
+LGG||Grâce-Hollogne|
+LGI||Deadman's Cay|
+LGK||Langkawi|兰卡威
+LGL||Long Datih|
+LGN||Linga Linga|
+LGO||Langeoog|
+LGQ||Lago Agrio|
+LGR||Cochrane|
+LGS||Malargue|
+LGU||Logan|
+LGW|伦敦|London|伦敦
+LGX||Luuq|
+LGZ||Shannan|
+LHA||Lahr/Schwarzwald|
+LHE||Lahore|
+LHI||Lereh-Papua Island|
+LHK||Xiangyang|
+LHL||Lachin|
+LHN||Linhares|
+LHR|伦敦|London|伦敦
+LHS||Las Heras|
+LHU||Muneambuanas|
+LHV||Lock Haven|
+LHW|兰州|Lanzhou|兰州中川
+LIA||Liangping|
+LIB||Limbunya|
+LIC||Limon|
+LIE||Libenge|
+LIF||Lifou|
+LIG||Limoges/Bellegarde|
+LIH||Lihue, Kauai|
+LII||Mulia-Papua Island|
+LIJ|丽江|Lishui|
+LIK||Likiep Island|
+LIL||Lesquin|
+LIM||Lima|
+LIN||Segrate|米兰
+LIO||Limón|
+LIP||Lins|
+LIQ||Lisala|
+LIR||Liberia|
+LIS|里斯本|Lisbon|里斯本
+LIT||Little Rock|
+LIV||Livengood|
+LIW||Loikaw|
+LIX||Likoma Island|
+LIY||Hinesville|
+LIZ||Limestone|
+LJA||Lodja|
+LJG|丽江|Lijiang|丽江三义
+LJN||Angleton|
+LJU||Zgornji Brnik|
+LKA||Tiwatobi|
+LKB||Lakeba Island|
+LKC||Lekana|
+LKD||Lakeland Downs|
+LKE||Seattle|
+LKG||Lokichogio|
+LKH||Long Akah|
+LKI||Lubang|
+LKK||Kulik Lake|
+LKL||Lakselv|
+LKM||Lolak|
+LKN||Leknes|
+LKO||Lucknow|
+LKP||Lake Placid|
+LKR||Las Khorey|
+LKV||Lakeview|
+LKW||Lekhwair|
+LKY||Lake Manyara National Park|
+LKZ||Brandon, Suffolk|
+LLA||Luleå|
+LLB||Qiannan|黔南荔波
+LLC||Lal-lo|
+LLE||Malelane|
+LLF||Yongzhou|永州零陵
+LLG||Chillagoe|
+LLH||La Lima|
+LLI||Girany Amba|
+LLJ||Lubuk Linggau|
+LLK||Lankaran|
+LLL||Lissadell Station|
+LLM||Lomlom|
+LLN||Kelila|
+LLO||Palopo|
+LLS||Las Lomitas|
+LLT||Lobito|
+LLV||Lüliang|吕梁大武
+LLW||Lumbadzi|
+LLX||Lyndonville|
+LLY||Lumberton|
+LMA||Minchumina|
+LMB||Salima|
+LMC||La Macarena|
+LMD||Los Menucos|
+LME||Le Mans, Sarthe|
+LMH||Limón|
+LMI||Lumi|
+LML||Lae Island|
+LMM||Los Mochis|
+LMN||Limbang|
+LMO||Lossiemouth, Moray|
+LMP||Lampedusa|
+LMQ||Marsa al Brega|
+LMR||Lime Acres|
+LMS||Louisville|
+LMT||Klamath Falls|
+LMU||Bukit Padi|
+LMV||Naifaru|
+LMX||Micay|
+LMY||Lake Murray|
+LMZ||Palma|
+LNA||West Palm Beach|
+LNB||Lamen Bay|
+LND||Lander|
+LNE||Lonorore|
+LNG||Lese|
+LNH|临沧|Alpurrurulam|
+LNI||Point Lonely|
+LNJ||Lincang|临沧博尚
+LNK||Lincoln|
+LNL||Longnan|陇南成县
+LNN||Willoughby|
+LNO||Leonora|
+LNP||Wise|
+LNR||Spring Green|
+LNS||Lancaster|
+LNU||Malinau|
+LNV||Londolovit|
+LNX||Smolensk|
+LNY||Lanai City|
+LNZ||Linz|
+LOB||Los Andes|
+LOC||Lock|
+LOD||Longana|
+LOH||La Toma|
+LOI||Lontras|
+LOK||Lodwar|
+LOL||Lovelock|
+LOM||Lagos de Moreno|
+LOO||Laghouat|
+LOP||Mataram|
+LOS|拉各斯|Lagos|
+LOT||Chicago/Romeoville|
+LOU||Louisville|
+LOV||Monclova|
+LOW||Louisa|
+LOY||Loiyangalani|
+LOZ||London|伦敦
+LPA||Gran Canaria Island|
+LPB||La Paz / El Alto|
+LPC||Lompoc|
+LPD||La Pedrera|
+LPE||La Primavera|
+LPF||Liupanshui|六盘水月照
+LPG||La Plata|
+LPI||Linköping|
+LPJ||Guayabal|
+LPK||Lipetsk|
+LPL||Liverpool|
+LPM||Lamap|
+LPN||Leron Plains|
+LPO||La Porte|
+LPP||Lappeenranta|
+LPQ||Luang Phabang|
+LPS||Lopez|
+LPU||Long Apung-Borneo Island|
+LPX||Liepāja|
+LPY||Chaspuzac, Haute-Loire|
+LQK||Pickens|
+LQM||Puerto Leguízamo|
+LQN||Qala-i-Naw|
+LRA||Larissa|
+LRB||Leribe|
+LRD||Laredo|
+LRE||Longreach|
+LRF||Jacksonville|
+LRG||Loralai|
+LRH||La Rochelle|
+LRJ||Le Mars|
+LRL||Niamtougou|
+LRM||La Romana|
+LRQ||Laurie River|
+LRR||Lar|
+LRS||Leros Island|
+LRT||Lorient/Lann/Bihoué|
+LRU||Las Cruces|
+LRV||Gran Roque Island|
+LSA||Losuia|
+LSB||Lordsburg|
+LSC||La Serena-Coquimbo|
+LSE||La Crosse|
+LSF||Fort Benning|
+LSG||Leshan|
+LSH||Lashio|
+LSI||Lerwick, Shetland|
+LSJ||Long Island|
+LSK||Lusk|
+LSL||Los Chiles|
+LSM||Long Semado|
+LSN||Los Banos|
+LSO||Les Sables-d'Olonne|
+LSP||Paraguaná|
+LSQ||Los Angeles|洛杉矶
+LSR||Kutacane|
+LSS||Les Saintes|
+LST||Launceston|
+LSU||Long Sukang|
+LSV||Las Vegas|拉斯维加斯
+LSW||Lhok Seumawe-Sumatra Island|
+LSX||Lhok Sukon-Sumatra Island|
+LSY||Lismore|
+LSZ||Mali Lošinj|
+LTA||Tzaneen|
+LTC||Lai|
+LTD||Ghadames|
+LTF||Leitre|
+LTG||Langtang|
+LTH||Ho Chi Minh City|
+LTI||Altai|
+LTK||Latakia|
+LTL||Lastourville|
+LTM||Lethem|
+LTN||Luton, Luton|伦敦
+LTO||Loreto|
+LTP||Lyndhurst|
+LTQ||Le Touquet-Paris-Plage|
+LTS||Altus|
+LTT||Saint-Tropez|
+LTU||Latur|
+LTV||Lotus Vale|
+LTW||California|
+LTX||Latacunga|
+LUA||Lukla|
+LUB||Lumid Pau|
+LUC||Laucala Island|
+LUD||Luderitz|
+LUE||Lučenec|
+LUF||Glendale|菲尼克斯
+LUG||Agno|
+LUI||La Unión|
+LUK||Cincinnati|
+LUL||Laurel|
+LUM||Dehong|
+LUN||Lusaka|
+LUO||Luena|
+LUP||Kalaupapa|
+LUQ||San Luis|
+LUR||Cape Lisburne|
+LUT||Laura Station|
+LUV||Langgur|
+LUW||Luwok|
+LUX||Luxembourg|
+LUZ||Lublin|
+LVA||Laval, Mayenne|
+LVD||Lime Village|
+LVI||Livingstone|
+LVK||Livermore|
+LVL||Lawrenceville|
+LVM||Livingston|
+LVO||Laverton|
+LVP||Lavan Airport|
+LVR||Lucas do Rio Verde|
+LVS||Las Vegas|拉斯维加斯
+LWA||Lebak|
+LWB||Lewisburg|
+LWC||Lawrence|
+LWE||Lewoleba|
+LWI||Lowai|
+LWK||Lerwick, Shetland Islands|
+LWL||Wells|
+LWM||Lawrence|
+LWN||Gyumri|
+LWO||Lviv|
+LWR||Leeuwarden|
+LWS||Lewiston|
+LWT||Lewistown|
+LWV||Lawrenceville|
+LWY||Lawas|
+LXA|拉萨|Shannan|拉萨贡嘎
+LXG||Luang Namtha|
+LXN||Lexington|
+LXR||Luxor|
+LXS||Limnos Island|
+LXU||Lukulu|
+LXV||Leadville|
+LYA||Luoyang|洛阳北郊
+LYB||Blossom Village|
+LYC||Lycksele|
+LYG|连云港|Lianyungang|连云港花果山
+LYH||Lynchburg|
+LYI||Linyi|临沂启阳
+LYK||Lunyuk|
+LYN||Chassieu, Lyon|
+LYO||Lyons|
+LYP||Faisalabad|
+LYR||Longyearbyen|
+LYS||Colombier-Saugnieu, Rhône|
+LYT||Lady Elliot Island|
+LYU||Ely|
+LYX||Romney Marsh, Kent|
+LZA||Luiza|
+LZC||Lázaro Cárdenas|
+LZG||Nanchong|
+LZH||Liuzhou|柳州白莲
+LZI||Luozi|
+LZM||Luzamba|
+LZN||Matsu|
+LZO|泸州|Luzhou|泸州蓝田
+LZU||Lawrenceville|
+LZY||Nyingchi|林芝米林
+MAA||Chennai|
+MAB||Marabá|
+MAC||Macon|
+MAD|马德里|Madrid|马德里
+MAE||Madera|
+MAF||Midland|
+MAG||Madang|
+MAH||Mahón|
+MAJ||Majuro Atoll|
+MAK||Malakal|
+MAL||Mangole Island|
+MAM||Matamoros|
+MAN|曼彻斯特|Manchester, Greater Manchester|
+MAO||Manaus|
+MAP||Mamai|
+MAR||Maracaibo|
+MAS||Manus Island|
+MAT||Matadi|
+MAV||Maloelap Island|
+MAW||Malden|
+MAX||Ouro Sogui|
+MAY||Mangrove Cay|
+MAZ||Mayaguez|
+MBA||Mombasa|
+MBC||M'Bigou|
+MBD||Mafeking|
+MBE||Monbetsu|
+MBG||Mobridge|
+MBH||Maryborough|
+MBI||Mbeya|
+MBJ||Montego Bay|
+MBK||Matupá|
+MBL||Manistee|
+MBM||Mkambati|
+MBN||Wunaamin Miliwundi Ranges|
+MBO||Mamburao|
+MBP||Moyobamba|
+MBQ||Mbarara|
+MBS||Freeland|
+MBT||Masbate|
+MBU||Mbambanakira|
+MBV||Masa|
+MBW||Melbourne|墨尔本
+MBX||Maribor|
+MBY||Moberly|
+MBZ||Maués|
+MCA||Macenta|
+MCB||McComb|
+MCC||Sacramento|
+MCD||Mackinac Island|
+MCE||Merced|
+MCF||Tampa|
+MCG||McGrath|
+MCI||Kansas City|
+MCJ||La Mina-Maicao|
+MCK||McCook|
+MCL||Denali Park|
+MCN||Macon|
+MCO||Orlando|
+MCP||Macapá|
+MCS||Monte Caseros|
+MCT|马斯喀特|Muscat/Seeb|
+MCU||Lépaud, Creuse|
+MCV||McArthur River Mine|
+MCW||Mason City|
+MCX||Makhachkala|
+MCY||Maroochydore|
+MCZ||Maceió|
+MDB||Hope Creek|
+MDC||Manado|
+MDD||Midland|
+MDE||Medellín|
+MDF||Medford|
+MDG|牡丹江|Mudanjiang|牡丹江海浪
+MDH||Murphysboro|
+MDI||Makurdi|
+MDJ||Madras|
+MDK||Mbandaka|
+MDL||Mandalay|
+MDM||Munduku|
+MDN||Madison|
+MDO||Middleton Island|
+MDP||Mindiptana-Papua Island|
+MDQ||Mar del Plata|
+MDR||Mara Rianta|
+MDS||Middle Caicos|
+MDT||Harrisburg|
+MDU||Mendi|
+MDV||Médouneu, Gabon|
+MDW||Chicago|芝加哥
+MDX||Mercedes|
+MDY||Sand Island|
+MDZ||Mendoza|
+MEA||Macaé|
+MEB||Essendon Fields|墨尔本
+MEC||Manta|
+MED||Medina|
+MEE||Maré|
+MEF||Melfi|
+MEG||Malanje|
+MEH||Mehamn|
+MEI||Meridian|
+MEJ||Meadville|
+MEK||Meknes|
+MEL|墨尔本|Melbourne|墨尔本
+MEM||Memphis|
+MEN||Mende/Brénoux|
+MEO||Manteo|
+MEP||Mersing|
+MEQ||Kuala Pesisir|
+MER||Merced|
+MES||Medan|
+MET||Moreton|
+MEU||Almeirim|
+MEV||Minden|
+MEW||Mweka|
+MEX||Mexico City|墨西哥城
+MEY||Meghauli|
+MEZ||Musina|
+MFA||Kilindoni|
+MFB||Monfort|
+MFC||Mafeteng|
+MFD||Mansfield|
+MFE||McAllen|
+MFF||Moanda|
+MFG||Muzaffarabad|
+MFH||Mesquite|
+MFI||Marshfield|
+MFJ||Moala|
+MFK||Matsu|
+MFL||Wando Vale|
+MFM|澳门|Nossa Senhora do Carmo|澳门
+MFO||Manguna|
+MFQ||Maradi|
+MFR||Medford|
+MFS||Miraflores|
+MFU||Mfuwe|
+MFV||Melfa|
+MFX||Les Allues|
+MFZ||Demgulu|
+MGA||Managua|
+MGB||Mount Gambier|
+MGC||Michigan City|
+MGD||Magdalena|
+MGE||Marietta|
+MGF||Maringá|
+MGH||Margate|
+MGI||Matagorda Island|
+MGJ||Montgomery|
+MGK||Mong Tong|
+MGL||Mönchengladbach|
+MGM||Montgomery|
+MGN||Magangué|
+MGP||Manga Mission|
+MGQ||Mogadishu|
+MGR||Moultrie|
+MGS||Mangaia Island|
+MGT||Milingimbi Island|
+MGU||Manaung|
+MGW||Morgantown|
+MGX||Moabi|
+MGY||Dayton|
+MGZ||Mkeik|
+MHA||Mahdia|
+MHC||Dalcahue|
+MHD||Mashhad|
+MHE||Mitchell|
+MHF||Morichal|
+MHG||Mannheim|
+MHH||Marsh Harbour|
+MHI||Moucha Island|
+MHK||Manhattan|
+MHL||Marshall|
+MHM||Manaoba|
+MHN||Mullen|
+MHO||Wunaamin Miliwundi Ranges|
+MHQ||Mariehamn|
+MHR||Sacramento|
+MHS||Dunsmuir|
+MHT||Manchester|
+MHU||Mount Hotham|
+MHV||Mojave|
+MHW||El Bañado|
+MHX||Manihiki Island|
+MHY||Morehead|
+MHZ||Bury Saint Edmunds, Suffolk|
+MIA|迈阿密|Miami|迈阿密
+MIB||Minot|
+MIC||Minneapolis|
+MID||Mérida|
+MIE||Muncie|
+MIF||Monahans|
+MIG||Mianyang|绵阳南郊
+MIH||Mitchell Plateau|
+MII||Marília|
+MIJ||Mili Island|
+MIK||Mikkeli|
+MIM||Merimbula|
+MIO||Miami|
+MIP||Mitzpe Ramon|
+MIQ||Omaha|
+MIR||Monastir|
+MIS||Misima Island|
+MIT||Shafter|
+MIU||Maiduguri|
+MIV||Millville|
+MIW||Marshalltown|
+MIX||Mirití-Paraná|
+MIZ||Mainoru|
+MJA||Manja|
+MJB||Mejit Atoll|
+MJD||Moenjodaro|
+MJE||Majkin|
+MJF||Mosjøen|
+MJG||Mayajigua|
+MJI||Tripoli|
+MJJ||Moki|
+MJK||Denham|
+MJL||Mouila|
+MJM||Mbuji Mayi|
+MJN||Mahajanga|
+MJO||Mount Etjo Safari Lodge|
+MJQ||Jackson|
+MJR||Miramar|
+MJS||Maganja|
+MJT||Mytilene|
+MJU||Mamuju|
+MJW||Gonarezhou National Park|
+MJX||Toms River|
+MJY||Motygino|
+MJZ||Mirny|
+MKB||Mekambo|
+MKC||Kansas City|
+MKE||Milwaukee|
+MKG||Muskegon|
+MKH||Mokhotlong|
+MKI||Mboki|
+MKJ||Makoua|
+MKK||Kaunakakai|
+MKL||Jackson|
+MKM||Mukah|
+MKN||Babase Island|
+MKO||Muskogee|
+MKP||Makemo|
+MKQ||Merauke|
+MKS||Mekane Selam|
+MKT||Mankato|
+MKU||Makokou|
+MKW||Manokwari|
+MKY||Mackay|
+MKZ||Malacca|
+MLA||Valletta|
+MLB||Melbourne|墨尔本
+MLC||Mc Alester|
+MLD||Malad City|
+MLE|马累|Malé|马累
+MLF||Milford|
+MLG||Malang|
+MLI||Moline|
+MLJ||Milledgeville|
+MLK||Malta|
+MLL||Marshall|
+MLM||Morelia|
+MLN||Melilla|
+MLO||Milos Island|
+MLP||Malabang|
+MLQ||Malalaua|
+MLS||Miles City|
+MLT||Millinocket|
+MLU||Monroe|
+MLV||Merluna|
+MLW||Monrovia|
+MLX||Malatya|
+MLY||Manley Hot Springs|
+MLZ||Melo|
+MMB||Ōzora|
+MMC||Ciudad Mante|
+MMD||Minamidaito|
+MME||Darlington, Durham|
+MMF||Mamfe|
+MMH||Mammoth Lakes|
+MMI||Athens|雅典
+MMJ||Matsumoto|
+MMK||Murmansk|
+MML||Marshall|
+MMN||Stow|
+MMO||Vila do Maio|
+MMP||Santa Cruz de Mompóx|
+MMQ||Mbala|
+MMS||Marks|
+MMT||Eastover|
+MMU||Morristown|
+MMV||Mal Island|
+MMX||Malmö|
+MMY||Miyakojima|
+MMZ||Maymana|
+MNA||Karakelong Island|
+MNB||Muanda|
+MNC||Nacala|
+MND||Medina|
+MNE||Mungeranie|
+MNF||Mana Island|
+MNG||Maningrida|
+MNH||Al Masna'ah|
+MNI||Gerald's Park|
+MNJ||Mananjary|
+MNK||Maiana|
+MNL|马尼拉|Manila|马尼拉
+MNM||Menominee|
+MNN||Marion|
+MNO||Manono|
+MNP||Hermit Islands|
+MNR||Mongu|
+MNS||Mansa|
+MNT||Minto|
+MNU||Mawlamyine|
+MNX||Manicoré|
+MNY||Stirling Island|
+MNZ||Manassas|
+MOA||Moa|
+MOB||Mobile|
+MOC||Montes Claros|
+MOD||Modesto|
+MOF||Waioti|
+MOG||Mong Hsat|
+MOH||Morowali|
+MOI||Mitiaro Island|
+MOJ||Moengo|
+MOK||Muynak|
+MOL||Årø|
+MOM||Moudjeria|
+MOO||Moomba|
+MOP||Mount Pleasant|
+MOQ||Morondava|
+MOR||Morristown|
+MOS||Elim|
+MOT||Minot|
+MOU||Mountain Village|
+MOV||Moranbah|
+MOX||Morris|
+MOY||Monterrey|
+MOZ||Moorea-Maiao|
+MPA||Mpacha|
+MPB||Miami|
+MPC||Muko Muko|
+MPD||Sindhri|
+MPF||Mapoda|
+MPG||Makini|
+MPH||Caticlan|
+MPI||Mamitupu|
+MPJ||Morrilton|
+MPL||Montpellier/Méditerranée|
+MPM||Maputo|
+MPN||Mount Pleasant|
+MPO||Mount Pocono|
+MPP||Mulatupo|
+MPR||Mc Pherson|
+MPS||Mount Pleasant|
+MPT||Maliana|
+MPU||Tatau Island|
+MPV||Barre/Montpelier|
+MPW||Mariupol|
+MPX||Miyanmin|
+MPY||Maripasoula|
+MPZ||Mount Pleasant|
+MQA||Eighty Mile Beach|
+MQB||Macomb|
+MQC||Miquelon|
+MQD||Maquinchao|
+MQE||Marqua|
+MQF||Magnitogorsk|
+MQG||Midgard|
+MQH||Minaçu|
+MQJ||Khonuu|
+MQK||San Matías|
+MQL||Mildura|
+MQM||Mardin|
+MQN||Mo i Rana|
+MQO||Malam|
+MQP||Mbombela|
+MQQ||Moundou|
+MQR||Mosquera|
+MQS||Lovell|
+MQT||Gwinn|
+MQU||Mariquita|
+MQV||Sayada|
+MQW||Mc Rae|
+MQX||Mekele|
+MQY||Smyrna|
+MRA||Misrata|
+MRB||Martinsburg|
+MRC||Columbia/Mount Pleasant|
+MRD||Mérida|
+MRE||Serena|
+MRF||Marfa|
+MRG||Mareeba|
+MRH||May River|
+MRI||Anchorage|安克雷奇
+MRK||Marco Island|
+MRM||Manari|
+MRN||Morganton|
+MRO||Masterton|
+MRP||Marla|
+MRQ||Gasan|
+MRR||Macará|
+MRS||Marignane, Bouches-du-Rhône|
+MRT||Moroak|
+MRU||Plaine Magnien|
+MRV||Mineralnyye Vody|
+MRW||Rødby|
+MRX||Mahshahr|
+MRY||Monterey|
+MRZ||Moree|
+MSA||Muskrat Dam|
+MSB||Saint Martin|
+MSC||Mesa|
+MSG||Matsaile|
+MSH||Masirah|
+MSI||Masalembo Island|
+MSJ||Misawa|
+MSK||Puerto Gaitán|
+MSL||Muscle Shoals|
+MSM||Masi Manimba|
+MSN||Madison|
+MSO||Missoula|
+MSP||Minneapolis|明尼阿波利斯
+MSQ||Minsk|
+MSR||Muş|
+MSS||Massena|
+MST||Maastricht|
+MSU||Maseru|
+MSV||Monticello|
+MSW||Massawa|
+MSX||Mossendjo|
+MSY||New Orleans|新奥尔良
+MSZ||Moçâmedes|
+MTB||Montelíbano|
+MTC||Mount Clemens|
+MTE||Monte Alegre|
+MTF||Mizan Teferi|
+MTG||Vila Bela Da Santíssima Trindade|
+MTH||Marathon|
+MTI||Vila do Mosteiros|
+MTJ||Montrose|
+MTK||Makin Island|
+MTM||Metlakatla|
+MTN||Baltimore|
+MTO||Mattoon|
+MTP||Montauk|
+MTR||Montería|
+MTS||Manzini|
+MTT||Cosoleacaque|
+MTU||Montepuez|
+MTV||Ablow|
+MTW||Manitowoc|
+MTX||Fairbanks|
+MTY||Monterrey|
+MTZ||Masada|
+MUA||Munda|
+MUB||Maun|
+MUC|慕尼黑|Munich|慕尼黑
+MUD||Mueda|
+MUE||Waimea|
+MUG||Mulege|
+MUH||Marsa Matruh|
+MUI||Fort Indiantown Gap|
+MUJ||Omo National Park|
+MUK||Mauke Island|
+MUL||Moultrie|
+MUM||Muli|
+MUN||Maturín|
+MUO||Mountain Home|
+MUQ||Muccan Station|
+MUR||Marudi|
+MUS||Ogasawara|
+MUT||Muscatine|
+MUU||Maraú|
+MUW||Ghriss|
+MUX||Multan|
+MUY||Mouyondzi|
+MUZ||Musoma|
+MVA||Myvatn|
+MVB||Franceville|
+MVC||Monroeville|
+MVD||Ciudad de la Costa|
+MVE||Montevideo|
+MVF||Mossoró|
+MVK||Mulka|
+MVL||Morrisville|
+MVM||Kayenta|
+MVN||Mount Vernon|
+MVO||Mongo|
+MVP||Mitú|
+MVQ||Mogilev|
+MVR||Maroua|
+MVS||Mucuri|
+MVU||Musgrave|
+MVV||Megève|
+MVW||Burlington|
+MVX||Minvoul|
+MVY||Martha's Vineyard|
+MVZ||Masvingo|
+MWA||Marion|
+MWC||Milwaukee|
+MWD||Mianwali|
+MWE||Merowe|
+MWF||Maewo Island|
+MWG||Marawaka|
+MWH||Moses Lake|
+MWI||Maramuni|
+MWJ||Matthews Ridge|
+MWK||Palmatak|
+MWL||Mineral Wells|
+MWM||Windom|
+MWN||Mwadui|
+MWO||Middletown|
+MWQ||Magway|
+MWR||Motswari Private Game Reserve|
+MWS||Morowali|
+MWT||Moolawatana Station|
+MWU||Mussau Island|
+MWV||Sen Monorom|
+MWX||Muan|
+MWY||Miranda Downs|
+MWZ||Mwanza|
+MXA||Manila|
+MXB||Masamba|
+MXC||Monticello|
+MXD||Marion Downs|
+MXE||Maxton|
+MXF||Montgomery|
+MXH||Moro|
+MXI||Mati|
+MXJ||Minna|
+MXK||Mindik|
+MXL||Mexicali|
+MXM||Morombe|
+MXN||Morlaix/Ploujean|
+MXO||Monticello|
+MXP|米兰|Ferno|
+MXQ||Cairu|
+MXR||Myrhorod|
+MXS||Maota|
+MXT||Maintirano|
+MXV||Mörön|
+MXW||Mandalgobi|
+MXX||Mora|
+MXY||Mccarthy|
+MXZ||Meizhou|梅州梅县
+MYA||Moruya|
+MYB||Mayumba|
+MYC||Maracay|
+MYD||Malindi|
+MYE||Miyakejima|
+MYF||San Diego|
+MYG||Abraham Bay Settlement|
+MYH||Marble Canyon|
+MYI||Murray Island|
+MYJ||Matsuyama|
+MYK||May Creek|
+MYL||McCall|
+MYM||Monkey Mountain|
+MYN||Marib|
+MYP||Mary|
+MYQ||Mysore|
+MYR||Myrtle Beach|
+MYS||Moyale|
+MYT||Myitkyina|
+MYU||Mekoryuk|
+MYV||Marysville|
+MYW||Mtwara|
+MYX||Menyamya|
+MYY||Miri|
+MYZ||Monkey Bay|
+MZA||Mazamari|
+MZB||Mocímboa da Praia|
+MZC||Mitzic|
+MZD||Santiago de Méndez|
+MZE||Spanish Lookout|
+MZG||Huxi|
+MZH||Amasya|
+MZI||Sévaré|
+MZJ||Marana|
+MZK||Marakei|
+MZL||Manizales|
+MZN||Minj|
+MZO||Manzanillo|
+MZQ||Mkuze|
+MZR||Mazar-i-Sharif|
+MZS||Moradabad|
+MZT||Mazatlàn|
+MZU||Muzaffarpur|
+MZV||Mulu|
+MZW||Mecheria|
+MZY||Mossel Bay|
+MZZ||Marion|
+NAA||Narrabri|
+NAD||Macanal|
+NAE||Natitingou|
+NAF||Banaina-Borneo Island|
+NAG||Nagpur|
+NAH||Tabukan Utara, Sangihe Islands|
+NAI||Annai|
+NAJ||Nakhchivan|
+NAK||Chaloem Phra Kiat|
+NAL||Nalchik|
+NAM||Namniwel|
+NAN||Nadi|
+NAO|南充|Nanchong|南充高坪
+NAP||Napoli|
+NAQ||Qaanaaq|
+NAR||Armenia|
+NAS||Nassau|
+NAT||Natal|
+NAU||Napuka Island|
+NAV||Nevşehir|
+NAY||Beijing|北京南苑
+NAZ||Star Harbor|
+NBA||Nambaiyufa|
+NBB||Barranco Minas|
+NBC||Nizhnekamsk|
+NBE||Enfidha|
+NBG||New Orleans|新奥尔良
+NBH||Nambucca Heads|
+NBJ||Luanda|
+NBL||San Blas|
+NBN||San Antonio de Palé|
+NBO|内罗毕|Nairobi|内罗毕
+NBS||Baishan|白山长白山
+NBW||Guantanamo Bay Naval Station|
+NBX||Nabire|
+NCA||North Caicos|
+NCE||Nice, Alpes-Maritimes|
+NCG||Nuevo Casas Grandes|
+NCH||Nachingwea|
+NCI||Necocli|
+NCJ||Sunchales|
+NCL||Newcastle upon Tyne, Tyne and Wear|
+NCN||Chenega|
+NCO||North Kingstown|
+NCR||San Carlos|
+NCS||Newcastle|
+NCT||Nicoya/Guanacate|
+NCU||Nukus|
+NCY||Annecy|
+NDA||Bandanaira|
+NDB||Nouadhibou|
+NDC||Nanded|
+NDD||Sumbe|
+NDE||Mandera|
+NDF||N'dalatando|
+NDG||Qiqihar|齐齐哈尔三家子
+NDI||Namudi|
+NDJ||N'Djamena|
+NDK||Namorik Atoll|
+NDL||N'Délé|
+NDM||Mendi|
+NDN||Nadunumu|
+NDR||Al Aaroui|
+NDS||Sandstone|
+NDU||Rundu|
+NDY||Sanday|
+NEC||Necochea|
+NEG||Negril|
+NEI||Terney|
+NEJ||Nejo|
+NEK||Nekemte|
+NEL||Lakehurst|
+NEN||Jacksonville|
+NER||Neryungri|
+NEV||Charlestown|
+NEW||New Orleans|新奥尔良
+NFG||Nefteyugansk|
+NFL||Fallon|
+NFO||Angaha, Niuafo'ou Island|
+NFR||Nafurah 1|
+NGB||Ningbo|宁波栎社
+NGD||Anegada|
+NGE||N'Gaoundéré|
+NGF||Kaneohe|
+NGI||Ngau|
+NGK||Nogliki|
+NGL||Ngala|
+NGO||Tokoname|名古屋
+NGP||Corpus Christi|
+NGQ||Shiquanhe|阿里昆莎
+NGS||Nagasaki|
+NGU||Norfolk|
+NGW||Corpus Christi|
+NGX||Ngawal|
+NHD||Dubai|
+NHF||New Halfa|
+NHK||Patuxent River|
+NHT||Northolt, Greater London|
+NHV||Nuku Hiva|
+NHX||Foley|
+NHZ||Brunswick|
+NIA||Nimba|
+NIB||Nikolai|
+NIG||Nikunau|
+NIK||Niokolo-Koba National Park|
+NIM||Niamey|
+NIN||Ninilchik|
+NIO||Nioki|
+NIP||Jacksonville|
+NIR||Beeville|
+NIS||Simberi Island|
+NIT||Niort/Souché|
+NIU||Naiu Atoll|
+NIX||Nioro du Sahel|
+NJA||Ayase / Yamato|
+NJC||Nizhnevartovsk|
+NJF||Najaf|
+NJJ||Heihe|
+NJK||El Centro|
+NKA||Ntoum|
+NKC||Nouakchott|
+NKD||Sinak|
+NKG|南京|Nanjing|南京禄口
+NKI||Tuxekan Island|
+NKL||N'Kolo-Fuma|
+NKM||Nagoya|名古屋
+NKN||Gwarawon|
+NKO||Ankokoambo|
+NKP||Nukutepipi|
+NKT||Şırnak|
+NKU||Nkaus|
+NKW||Diego Garcia|
+NKX||San Diego|
+NKY||Nkayi|
+NLA||Ndola|
+NLC||Lemoore|
+NLD||Nuevo Laredo|
+NLE||Niles|
+NLF||Darnley Island|
+NLG||Nelson Lagoon|
+NLH||Ninglang|
+NLI||Nikolayevsk-na-Amure Airport|
+NLK||Burnt Pine|
+NLN||Kneeland|
+NLO||N'dolo|
+NLP||Nelspruit|
+NLT||Xinyuan|新源那拉提
+NLU||Mexico City|
+NLV||Mykolaiv|
+NMA||Namangan|
+NMB||Daman|
+NMC||Normans Cay|
+NME||Nightmute|
+NMF||Noonu Atoll|
+NMG||Isla del Rey|
+NMI||Navi Mumbai|
+NML||Fort McMurray|
+NMN||Namane|
+NMP||Basalt|
+NMS||Namsang|
+NMT||Namtu|
+NNA||Kenitra|
+NNB||Santa Ana Island|
+NND||Nangade|
+NNG|南宁|Nanning|南宁吴圩
+NNI||Namutoni|
+NNK||Naknek|
+NNL||Nondalton|
+NNM||Naryan Mar|
+NNR||Inverin|
+NNU||Nanuque|
+NNX||Nunukan-Nunukan Island|
+NNY||Nanyang|南阳姜营
+NOA||Nowra Hill|
+NOB||Nicoya|
+NOC||Charlestown|
+NOD||Norddeich|
+NOG||Nogales|
+NOI||Krymsk|
+NOJ||Noyabrsk|
+NOK||Nova Xavantina|
+NOM||Nomad River|
+NON||Nonouti|
+NOO||Naoro Vilage|
+NOP||Sinop|
+NOR||Norðfjörður|
+NOS||Nosy Be|
+NOT||Novato|
+NOU||Nouméa|
+NOV||Huambo|
+NOZ||Novokuznetsk|
+NPA||Pensacola|
+NPE||Napier|
+NPG||Nipa|
+NPH||Nephi|
+NPL||New Plymouth|
+NPO||Nanga Pinoh-Borneo Island|
+NPP||Napperby|
+NPR||Novo Progresso|
+NPT||Newport|
+NPU||San Pedro de Urabá|
+NPY||Mpanda|
+NQA||Millington|
+NQI||Kingsville|
+NQL||Niquelândia|
+NQN||Neuquén|
+NQT||Nottingham, Nottinghamshire|
+NQU||Nuquí|
+NQX||Key West|
+NQY||Newquay|
+NQZ||Astana|
+NRA||Narrandera|
+NRB||Jacksonville|
+NRD||Norderney|
+NRE||Namrole|
+NRG||Narrogin|
+NRI||Afton|
+NRK||Norrköping|
+NRL||North Ronaldsay|
+NRM||Keibane|
+NRN||Weeze|
+NRR||Ceiba|
+NRS||Imperial Beach|
+NRT|东京|Narita|东京
+NRY||Newry|
+NSB||Bimini|
+NSE||Milton|
+NSH||Nowshahr|
+NSI||Yaoundé|
+NSK||Norilsk|
+NSL||Slayton|
+NSM||Norseman|
+NSN||Nelson|
+NSR||São Raimundo Nonato|
+NST||Nakhon Si Thammarat|
+NTB||Notodden|
+NTC||Santa Carolina|
+NTD||Point Mugu|
+NTE||Nantes|
+NTG|南通|Nantong|
+NTI||Bintuni|
+NTJ||Manti|
+NTL||Williamtown|
+NTN||Normanton|
+NTQ||Wajima|
+NTR||Monterrey|
+NTT||Niuatoputapu|
+NTU||Virginia Beach|
+NTX||Ranai-Natuna Besar Island|
+NTY||Pilanesberg|
+NUA||Nuwara Eliya|
+NUD||En Nahud|
+NUE||Nuremberg|
+NUF||Hatton|
+NUG||Nuguria Island|
+NUH||Nunchia|
+NUI||Nuiqsut|
+NUJ||Amirabad|
+NUK||Nukutavake|
+NUL||Nulato|
+NUM||Sharma|
+NUP||Nunapitchuk|
+NUQ||Mountain View|
+NUS||Norsup|
+NUU||Nakuru|
+NUW||Oak Harbor|
+NUX||Novy Urengoy|
+NVA||Neiva|
+NVD||Nevada|
+NVI||Navoi|
+NVM||Nova Mutum|
+NVN||Beckwourth|
+NVP||Novo Aripuanã|
+NVS||Marzy, Nièvre|
+NVT||Navegantes|
+NVY||Neyveli|
+NWA||Fomboni|
+NWH||Newport|
+NWI||Norwich, Norfolk|
+NWT||Nowata|
+NYA||Nyagan|
+NYE||Nyeri|
+NYG||Quantico|
+NYI||Sunyani|
+NYK||Gathiuru|
+NYM||Nadym|
+NYO||Nyköping|斯德哥尔摩
+NYR||Nyurba|
+NYS||New York|
+NYT||Naypyitaw|
+NYU||Nyaung U|
+NYW||Monywar|
+NZA||Nzagi|
+NZC||Nazca|
+NZE||Nzérékoré|
+NZG||Nizhneangarsk|
+NZH||Manzhouli|满洲里西郊
+NZL||Zhalantun|扎兰屯成吉思汗
+NZY||San Diego|圣迭戈
+OAA||Baraki Barak|
+OAG||Orange|
+OAH||Shindand|
+OAI||Bagram|
+OAJ||Richlands|
+OAK||Oakland|
+OAL||Cacoal|
+OAN||Olanchito|
+OAR||Marina|
+OAS||Sharana|
+OAX||Oaxaca|
+OAZ||Lashkar Gah|
+OBA||Oban|
+OBC||Obock|
+OBD||Obano|
+OBE||Okeechobee|
+OBF||Weßling|
+OBI||Óbidos|
+OBL||Zoersel|
+OBM||Morobe|
+OBN||North Connel|
+OBO||Obihiro|
+OBS||Lanas, Ardèche|
+OBU||Kobuk|
+OBX||Obo|
+OCA||Key Largo|
+OCC||Coca|
+OCE||Ocean City|
+OCF||Ocala|
+OCH||Nacogdoches|
+OCJ||Boscobel|
+OCN||Oceanside|
+OCS||Corisco Island|
+OCV||Ocaña|
+OCW||Washington|华盛顿
+ODA||Ouadda|
+ODB||Córdoba|
+ODC||Oakdale|
+ODE||Odense|
+ODH||Hook, Hampshire|
+ODJ||Ouanda Djallé|
+ODL||Cordillo Downs|
+ODM||Accident|
+ODN||Long Seridan|
+ODO||Bodaybo|
+ODR||Ord River|
+ODS||Odesa|
+ODT||Odessa|
+ODW||Oak Harbor|
+ODY||Oudomsay|
+OEA||Lawrenceville|
+OEC||Oecussi-Ambeno|
+OEM||Paloemeu|
+OEO||Osceola|
+OER||Örnsköldsvik|
+OES||San Antonio Oeste|
+OFF||Omaha|
+OFI||Ouango Fitini|
+OFK||Norfolk|
+OFU||Ofu|
+OGA||Ogallala|
+OGB||Orangeburg|
+OGD||Ogden|
+OGG||Kahului|
+OGL||Ogle|
+OGM||Ustupu|
+OGN||Yonaguni|
+OGO||Abengourou|
+OGR||Bongor|
+OGS||Ogdensburg|
+OGU||Ordu|
+OGX||Ouargla|
+OGZ||Beslan|
+OHB||Moramanga|
+OHD||Ohrid|
+OHE||Mohe|漠河古莲
+OHH||Okha|
+OHI||Oshakati|
+OHO||Okhotsk|
+OHR||Wyk auf Föhr|
+OHS||Suhar|
+OHT||Kohat|
+OIA||Ourilândia do Norte|
+OIC||Norwich|
+OIM||Izu Oshima|
+OIR||Okushiri Island|
+OIT||Oita|
+OJC||Olathe|
+OJU||Tojo Una-Una|
+OKA||Naha|冲绳
+OKB||Orchid Beach|
+OKC||Oklahoma City|
+OKD||Sapporo|札幌
+OKE||Wadomari|
+OKF||Okaukuejo|
+OKG||Okoyo|
+OKI||Okinoshima|
+OKJ||Okayama|
+OKK||Kokomo|
+OKL||Oksibil|
+OKM||Okmulgee|
+OKN||Okondja|
+OKO||Fussa|
+OKP||Oksapmin|
+OKQ||Okaba|
+OKR||Yorke Island|
+OKS||Oshkosh|
+OKT||Kzyl-Yar|
+OKU||Mokuti Lodge|
+OKV||Okao|
+OLA||Ørland|
+OLB||Olbia|
+OLC||São Paulo De Olivença|
+OLD||Old Town|
+OLE||Olean|
+OLF||Wolf Point|
+OLG||Mara|
+OLH||Old Harbor|
+OLI||Rif|
+OLJ||Olpoi|
+OLK||Fuerte Olimpo|
+OLL||Oyo|
+OLM||Olympia|
+OLN||Sarmiento|
+OLO||Olomouc|
+OLP||Olympic Dam|
+OLQ||Olsobip|
+OLR||Khost|
+OLS||Nogales|
+OLU||Columbus|
+OLV||Olive Branch|
+OLX||Serena|
+OLY||Olney-Noble|
+OLZ||Olyokminsk|
+OMA||Omaha|
+OMB||Omboue|
+OMC||Ormoc City|
+OMD||Oranjemund|
+OME||Nome|
+OMF||Mafraq|
+OMG||Omega|
+OMH||Urmia|
+OMI||Omidiyeh|
+OMJ||Nagasaki|
+OMK||Omak|
+OMM||Marmul|
+OMN||Zomin|
+OMO||Mostar|
+OMR||Oradea|
+OMS||Omsk|
+OMY||Tbeng Meanchey|
+ONA||Winona|
+ONB||Onange Mission|
+OND||Ondangwa|
+ONH||Oneonta|
+ONI||Moanamani|
+ONJ||Kitaakita|
+ONK||Olenyok|
+ONL||O'Neill|
+ONM||Socorro|
+ONO||Ontario|
+ONP||Newport|
+ONQ||Zonguldak|
+ONT||Ontario|
+ONU||Ono-i-Lau|
+ONX||Colón|
+ONY||Olney|
+OOA||Cedar|
+OOD||Koodaideri Mine|
+OOK||Toksook Bay|
+OOL||Gold Coast|
+OOM||Cooma|
+OOT||Onotoa|
+OPA||Kópasker|
+OPB||Maitanakunai|
+OPF||Miami|迈阿密
+OPL||Opelousas|
+OPO||Porto|
+OPP||Salinópolis|
+OPS||Sinop|
+OPU||Balimo|
+OPW||Opuwa|
+OQN||Kokand|
+ORA||Orán|
+ORB||Örebro|
+ORC||Orocue|
+ORD|芝加哥|Chicago|芝加哥
+ORE||Saint-Denis-de-l'Hôtel, Loiret|
+ORF||Norfolk|
+ORG||Paramaribo|
+ORH||Worcester|
+ORI||Port Lions|
+ORJ||Orinduik|
+ORK||Cork|
+ORL||Orlando|
+ORM||Northampton, Northamptonshire|
+ORN||Es-Sénia|
+ORO||Yoro|
+ORP||Orapa|
+ORT||Northway|
+ORU||Oruro|
+ORV||Noorvik|
+ORW||Ormara Raik|
+ORX||Oriximiná|
+ORY|巴黎|Paris|巴黎
+ORZ||Orange Walk|
+OSB||Osage Beach|
+OSC||Oscoda|
+OSD||Östersund|
+OSE||Omora|
+OSG||Ossima|
+OSH||Oshkosh|
+OSI||Osijek|
+OSJ||Mara Simba|
+OSK||Oskarshamn|
+OSL|奥斯陆|Oslo|奥斯陆
+OSM||Mosul|
+OSN||Pyeongtaek|
+OSR||Mošnov|
+OSS||Osh|
+OST||Oostende|
+OSU||Columbus|
+OSW||Orsk|
+OSX||Kosciusko|
+OSY||Namsos|
+OTC||Bol|
+OTD||Contadora Island|
+OTG||Worthington|
+OTH||North Bend|
+OTI||Gotalalamo-Morotai Island|
+OTJ||Otjiwarongo|
+OTK||Tillamook|
+OTL||Boutilimit|
+OTM||Ottumwa|
+OTN||Oaktown|
+OTO||Wulan|
+OTP||Otopeni|
+OTQ||Otog Front Banner|
+OTR||Corredores|
+OTS||Anacortes|
+OTT||Cotriguaçu|
+OTU||Remedios|
+OTZ||Kotzebue|
+OUA||Ouagadougou|
+OUD||Ahl Angad|
+OUG||Ouahigouya|
+OUH||Oudtshoorn|
+OUI||Ushant|
+OUL||Oulu / Oulunsalo|
+OUM||Oum Hadjer|
+OUN||Norman|
+OUR||Batouri|
+OUS||Ourinhos|
+OUT||Bousso|
+OUZ||Zouérate|
+OVA||Bekily|
+OVB||Novosibirsk|
+OVD||Ranón|
+OVE||Oroville|
+OVG||Overberg|
+OVL||Ovalle|
+OVR||Olavarria|
+OVS||Sovetskiy|
+OWA||Owatonna|
+OWB||Owensboro|
+OWD||Norwood|
+OWK||Norridgewock|
+OXB||Bissau|
+OXC||Oxford|
+OXD||Oxford|
+OXF||Kidlington, Oxfordshire|
+OXO||Orientos|
+OXR||Oxnard|
+OYA||Goya|
+OYC||Camopi|
+OYE||Oyem|
+OYG||Moyo|
+OYK||Oiapoque|
+OYL||Moyale|
+OYN||Ouyen|
+OYO||Tres Arroyos|
+OYP||Saint-Georges-de-l'Oyapock|
+OZA||Ozona|
+OZC||Ozamiz|
+OZG||Zagora|
+OZH||Zaporizhia|
+OZP||Morón|
+OZR||Fort Rucker/Ozark|
+OZZ||Ouarzazate|
+PAA||Hpa-N|
+PAB||Bilaspur|
+PAC||Albrook|
+PAD||Büren|
+PAE||Everett|
+PAF||Pakuba|
+PAG||Pagadian|
+PAH||Paducah|
+PAJ||Parachinar|
+PAK||Hanapepe|
+PAL||La Dorada|
+PAM||Panama City|
+PAO||Palo Alto|
+PAP||Port-au-Prince|
+PAQ||Palmer|
+PAS||Paros|
+PAT||Patna|
+PAU||Pauk|
+PAV||Paulo Afonso|
+PAW||Pambwa Station|
+PAX||Port-de-Paix|
+PAY||Pamol|
+PAZ||Poza Rica|
+PBA||Cairu|
+PBB||Paranaíba|
+PBC||Puebla|
+PBD||Porbandar|
+PBE||Puerto Berrio|
+PBF||Pine Bluff|
+PBG||Plattsburgh|
+PBH||Paro|
+PBJ||Paama Island|
+PBL||Puerto Cabello|
+PBM||Paramaribo|
+PBN||Port Amboim|
+PBO||Paraburdoo|
+PBP||Nandayure|
+PBQ||Pimenta Bueno|
+PBR||Puerto Barrios|
+PBT||Puerto Leda|
+PBU||Putao|
+PBX||Porto Alegre do Norte|
+PBZ||Plettenberg Bay|
+PCA||Portage Creek|
+PCB||Jakarta|雅加达
+PCC||Puerto Rico|
+PCD||Prairie Du Chien|
+PCF||Potchefstroom|
+PCG||Paso Caballos|
+PCH||Palacios|
+PCJ||Puerto La Victoria|
+PCL||Pucallpa|
+PCM||Playa del Carmen|
+PCN||Koromiko|
+PCO||La Ribera|
+PCP||São Tomé & Príncipe|
+PCQ||Phongsaly|
+PCR||Puerto Carreño|
+PCS||Picos|
+PCT||Princeton/Rocky Hill|
+PCU||Poplarville|
+PCV||Mulegé|
+PDA||Puerto Inírida|
+PDB||Pedro Bay|
+PDC||Népoui|
+PDD||Ponta do Ouro|
+PDF||Prado|
+PDG||Padang|
+PDI||Pindiu|
+PDK||Atlanta|亚特兰大
+PDL||Ponta Delgada|
+PDM||Pedasí|
+PDN||Kangaroo Island|
+PDO||Talang Gudang-Sumatra Island|
+PDP||Punta del Este|
+PDR||Presidente Dutra|
+PDS||Piedras Negras|
+PDT||Pendleton|
+PDU||Paysandú|
+PDV||Plovdiv|
+PDX||Portland|波特兰
+PDZ||Capure|
+PEA||Ironstone|
+PEB||Pebane|
+PEC||Pelican|
+PED||Pardubice|
+PEE||Perm|
+PEF||Peenemünde|
+PEG||Perugia|
+PEH||Pehuajó|
+PEI||Pereira|
+PEK|北京|Beijing|北京首都
+PEL||Pelaneng|
+PEM||Puerto Maldonado|
+PEN||Penang|
+PEP||Peppimenarti|
+PEQ||Pecos|
+PER|珀斯|Perth|珀斯
+PES||Petrozavodsk|
+PET||Pelotas|
+PEU||Puerto Lempira|
+PEV||Pécs|
+PEW||Peshawar|
+PEX||Pechora|
+PEY||Penong|
+PEZ||Penza|
+PFA||Harbin|
+PFB||Passo Fundo|
+PFC||Pacific City|
+PFM||Primrose|
+PFO||Paphos|
+PFQ||Parsabad|
+PFR||Ilebo|
+PGA||Page|
+PGB||Pangoa|
+PGC||Petersburg|
+PGD||Punta Gorda|
+PGF||Perpignan/Rivesaltes|
+PGH||Pantnagar|
+PGI||Chitato|
+PGK||Pangkal Pinang|
+PGL||Pascagoula|
+PGM||Port Graham|
+PGN||Pangia|
+PGO||Pagosa Springs|
+PGQ||Pekaulang|
+PGR||Paragould|
+PGS||Peach Springs|
+PGU||Khiyaroo|
+PGV||Greenville|
+PGX||Périgueux/Bassillac|
+PGZ||Ponta Grossa|
+PHA||Phan Rang|
+PHB||Parnaíba|
+PHC||Port Harcourt|
+PHD||New Philadelphia|
+PHE||Port Hedland|
+PHF||Newport News|
+PHG||Port Harcourt|
+PHH||Pokhara|
+PHI||Pinheiro|
+PHK||Pahokee|
+PHL||Philadelphia|
+PHN||Port Huron|
+PHO||Point Hope|
+PHP||Philip|
+PHQ||Phosphate Hill|
+PHR||Nanuku Auberge Resort|
+PHS||Phitsanulok|
+PHT||Paris|
+PHW||Phalaborwa|
+PHX||Phoenix|菲尼克斯
+PIA||Peoria|
+PIB||Moselle|
+PIC||Pine Cay|
+PIE||Pinellas Park|圣彼得堡
+PIH||Pocatello|
+PIK||Prestwick, South Ayrshire|
+PIL||Pilar|
+PIM||Pine Mountain|
+PIN||Parintins|
+PIO||Pisco|
+PIP||Pilot Point|
+PIQ||Pipillipai|
+PIR||Pierre|
+PIS||Poitiers/Biard|
+PIT||Pittsburgh|
+PIU||Piura|
+PIV||Pirapora|
+PIW||Pikwitonei|
+PIX||Pico Island|
+PIZ||Point Lay|
+PJA||Pajala|
+PJB||Payson|
+PJC||Pedro Juan Caballero|
+PJG||Panjgur|
+PJM||Puerto Jimenez|
+PKA||Napaskiak|
+PKB||Parkersburg|
+PKC||Petropavlovsk-Kamchatsky|
+PKD||Park Rapids|
+PKE||Parkes|
+PKF||Park Falls|
+PKG||Pangkor Island|
+PKJ||Playa Grande|
+PKK||Pakhokku|
+PKM||Port Kaituma|
+PKN||Pangkalanbun|
+PKO||Parakou|
+PKR||Pokhara|
+PKT||Wadeye|
+PKU||Pekanbaru|
+PKV||Pskov|
+PKW||Selebi Phikwe|
+PKX|北京|Beijing|北京大兴
+PKY||Palangkaraya|
+PKZ||Pakse|
+PLA||Planadas|
+PLD||Carrillo|
+PLE||Paiela|
+PLF||Pala|
+PLJ||Placencia|
+PLK||Branson / Hollister|
+PLL||Manaus|
+PLM||Palembang|
+PLN||Pellston|
+PLO||Port Lincoln|
+PLQ||Palanga|
+PLR||Pell City|
+PLS||Providenciales|
+PLT||Plato|
+PLU||Belo Horizonte|
+PLV||Poltava|
+PLW||Palu|
+PLX||Semey|
+PLY||Plymouth|
+PLZ||Gqeberha|
+PMA||Chake Chake|
+PMB||Pembina|
+PMC||Puerto Montt|
+PMD||Palmdale|
+PMF||Parma|
+PMG||Ponta Porã|
+PMH||Portsmouth|
+PMI||Palma de Mallorca|
+PML||Cold Bay|
+PMN||Pumani|
+PMO||Palermo|
+PMP||Pimaga|
+PMQ||Perito Moreno|
+PMR||Palmerston North|
+PMS||Tadmur|
+PMT||Paramakatoi|
+PMV||Isla Margarita|
+PMW||Palmas|
+PMY||Puerto Madryn|
+PMZ||Palmar Sur|
+PNA||Pamplona|
+PNB||Porto Nacional|
+PNC||Ponca City|
+PND||Punta Gorda|
+PNE||Philadelphia|
+PNG||Paranaguá|
+PNH|金边|Phnom Penh|
+PNI||Pohnpei Island|
+PNJ||Yantai|
+PNK||Pontianak|
+PNL||Pantelleria|
+PNN||Princeton|
+PNP||Popondetta|
+PNQ||Pune|
+PNR||Pointe Noire|
+PNS||Pensacola|
+PNT||Puerto Natales|
+PNU||Panguitch|
+PNV||Panevėžys|
+PNX||Denison|
+PNY||Puducherry|
+PNZ||Petrolina|
+POA||Porto Alegre|
+POB||Fort Bragg|
+POC||La Verne|
+POD||Podor|
+POE||Fort Polk|
+POF||Poplar Bluff|
+POG||Port Gentil|
+POH||Pocahontas|
+POI||Potosí|
+POJ||Patos de Minas|
+POL||Pemba|
+POM||Port Moresby|
+PON||Poptún|
+POO||Poços De Caldas|
+POP||Puerto Plata|
+POR||Pori|
+POS||Port of Spain|
+POT||Ken Jones|
+POU||Poughkeepsie|
+POV||Prešov|
+POW||Sečovlje|
+POX||Cormeilles-en-Vexin, Val-d'Oise|
+POY||Powell|
+POZ||Poznań|
+PPA||Pampa|
+PPB||Presidente Prudente|
+PPC||Prospect Creek|
+PPE||Puerto Peñasco|
+PPF||Parsons|
+PPG||Pago Pago|
+PPH||Paraitepuy de Ikabarú|
+PPJ||Jakarta|
+PPK||Petropavl|
+PPL||Phaplu|
+PPM||Pompano Beach|
+PPN||Popayán|
+PPP||Proserpine|
+PPR||Pasir Pengarayan|
+PPS||Puerto Princesa|
+PPT||Papeete|帕皮提
+PPU||Pa Pun|
+PPV||Port Protection|
+PPW||Papa Westray, Orkney Islands|
+PPX||Nepesi|
+PPY||Pouso Alegre|
+PPZ||Puerto Paez|
+PQC||Phu Quoc Island|
+PQI||Presque Isle|
+PQM||Palenque|
+PQQ||Port Macquarie|
+PQS||Pilot Station|
+PRA||Parana|
+PRB||Paso Robles|
+PRC||Prescott|
+PRD||Pardoo|
+PRE||Pore|
+PRG|布拉格|Prague|布拉格
+PRI||Praslin Island|
+PRK||Prieska|
+PRM||Portimão|
+PRN||Prishtina|
+PRO||Perry|
+PRP||Propriano|
+PRQ||Presidencia Roque Sáenz Peña|
+PRR||Paruima|
+PRS||Parasi|
+PRU||Pye|
+PRV||Přerov|
+PRW||Prentice|
+PRX||Paris|巴黎
+PRY||Pretoria|
+PRZ||Prineville|
+PSA||Pisa|
+PSB||Philipsburg|
+PSC||Pasco|
+PSD||Port Said|
+PSE||Ponce|
+PSF||Pittsfield|
+PSG||Petersburg|
+PSH||Sankt Peter-Ording|
+PSI||Pasni|
+PSJ||Poso-Celebes Island|
+PSK||Dublin|
+PSL||Perth, Perth and Kinross|珀斯
+PSM||Portsmouth|
+PSN||Palestine|
+PSO||Chachagüí|
+PSP||Palm Springs|
+PSQ||Essington|
+PSR||Pescara|
+PSS||Posadas|
+PSU||Putussibau-Borneo Island|
+PSW||Passos|
+PSX||Palacios|
+PSY||Stanley|
+PSZ||Puerto Suárez|
+PTA||Port Alsworth|
+PTB||Petersburg|
+PTC||Port Alice|
+PTD||Port Alexander|
+PTF||Malolo Lailai Island|
+PTG||Polokwane|
+PTH||Port Heiden|
+PTK||Pontiac|
+PTL||Máncora|
+PTM||Palmarito|
+PTN||Patterson|
+PTO||Pato Branco|
+PTP||Pointe-à-Pitre|
+PTQ||Porto de Moz|
+PTS||Pittsburg|
+PTT||Pratt|
+PTU||Platinum|
+PTV||Porterville|
+PTW||Pottstown|
+PTX||Pitalito|
+PTY||Tocumen|
+PTZ||Shell Mera|
+PUA||Puas Mission|
+PUB||Pueblo|
+PUC||Price|
+PUD||Puerto Deseado|
+PUE||Puerto Obaldía|
+PUF||Pau/Pyrénées|
+PUJ||Punta Cana|
+PUK||Pukaruha|
+PUL||Poulsbo|
+PUN||Punia|
+PUP||Po|
+PUQ||Punta Arenas|
+PUR||Puerto Rico/Manuripi|
+PUS|釜山|Busan|釜山
+PUT||Puttaparthi|
+PUU||Puerto Asís|
+PUV||Malabou|
+PUW||Pullman|
+PUX||Puerto Varas|
+PUY||Pula|
+PUZ||Puerto Cabezas|
+PVA||Providencia|
+PVC||Provincetown|
+PVD||Providence/Warwick|
+PVF||Placerville|
+PVG|上海|Shanghai|上海浦东
+PVH||Porto Velho|
+PVI||Paranavaí|
+PVK||Preveza|
+PVL||Pikeville|
+PVO||Portoviejo|
+PVR||Puerto Vallarta|
+PVS||Chukotka|
+PVU||Provo|
+PVW||Plainview|
+PWA||Oklahoma City|
+PWD||Plentywood|
+PWE||Apapelgino|
+PWI||Pawe|
+PWK||Chicago/Prospect Heights/Wheeling|
+PWL||Purwokerto-Java Island|
+PWM||Portland|波特兰
+PWN||Pitts Town|
+PWO||Pweto|
+PWQ||Pavlodar|
+PWR||Port Walter|
+PWT||Bremerton|
+PWY||Pinedale|
+PXA||Bentayan|
+PXH||Mount Eba|
+PXL||Polacca|
+PXM||Puerto Escondido|
+PXO||Vila Baleira|
+PXR||Surin|
+PXU||Pleiku|
+PYA||Puerto Boyacá|
+PYB||Jeypore|
+PYC||Ukupseni|
+PYE||Penrhyn Island|
+PYG||Pakyong|
+PYH||Puerto Ayacucho|
+PYJ||Yakutia|
+PYK||Karaj|
+PYL||Perry Island|
+PYM||Plymouth|
+PYN||Payán|
+PYO||Puerto Putumayo|
+PYR||Andravida|
+PYS||Paradise|
+PYT||Paracatu|
+PYV||Yaviza|
+PYY||Pai|
+PZA||Paz de Ariporo|
+PZB||Pietermaritzburg|
+PZH||Fort Sandeman|
+PZI||Panzhihua|
+PZK||Pukapuka Atoll|
+PZL||Phinda|
+PZO||Guyana City|
+PZR||Bajo Baudó|
+PZS||Temuco|
+PZU||Port Sudan|
+PZY||Piešťany|
+QBC||Bella Coola|
+QCH||Colatina|
+QCP||Currais Novos|
+QCY||Lincoln, Lincolnshire|
+QDB||Cachoeira Do Sul|
+QDV||Jundiaí|
+QGF||Montenegro|
+QGP||Garanhuns|
+QGU||Gifu|
+QHR||Debre Zeyit|
+QHU||Husum|
+QHV||Novo Hamburgo|
+QIG||Iguatu|
+QIT||Itapetinga|
+QJP||Pocheon|
+QMJ||Masjed Soleyman|
+QOW||Owerri|
+QPG||Paya Lebar|
+QRA||Johannesburg|约翰内斯堡
+QRF||Bragado|
+QRO||Querétaro|
+QRW||Okpe|
+QSC||São Carlos|
+QSF||Sétif|
+QSI||Moshi|
+QSR||Salerno|
+QSX||New Amsterdam|
+QSZ||Shache|莎车叶尔羌
+QUB||Ubari|
+QUG||Chichester, West Sussex|
+QUO||Uyo|
+QUY||St Ives, Cambridgeshire|
+RAA||Rakanda|
+RAB||Kokopo|
+RAC||Racine|
+RAD||Tortola|
+RAE||Arar|
+RAF||Rafaela|
+RAG||Raglan|
+RAH||Rafha|
+RAI||Praia|
+RAJ||Rajkot|
+RAK||Marrakesh|
+RAL||Riverside|
+RAN||Ravenna|
+RAO||Ribeirão Preto|
+RAP||Rapid City|
+RAQ||Raha|
+RAR||Avarua|
+RAS||Rasht|
+RAV||Cravo Norte|
+RAW||Arawa|
+RAZ||Rawalakot|
+RBA||Rabat|
+RBB||Borba|
+RBC||Robinvale|
+RBD||Dallas|达拉斯
+RBE||Ratanakiri|
+RBF||Big Bear|
+RBG||Roseburg|
+RBI||Rabi Island|
+RBJ||Rebun|
+RBK||Murrieta|
+RBL||Red Bluff|
+RBM||Atting|
+RBO||Roboré|
+RBP||Rabaraba|
+RBQ||Rurrenabaque|
+RBR||Rio Branco|
+RBT||Marsabit|
+RBU||Roebourne|
+RBV||Ramata|
+RBW||Walterboro|
+RBX||Rumbek|
+RBY||Ruby|
+RBZ||Shahrisabz|
+RCA||Rapid City|
+RCB||Richards Bay|
+RCE||Roche Harbor|
+RCH||Riohacha|
+RCK||Rockdale|
+RCL||Redcliffe|
+RCO||Rochefort/Saint-Agnant|
+RCQ||Reconquista|
+RCR||Rochester|
+RCS||Rochester, Kent|
+RCU||Rio Cuarto|
+RCY||Port Nelson|
+RDA||Rockhampton Downs|
+RDB||Red Dog|
+RDC||Redenção|
+RDD||Redding|
+RDE||Merdei-Papua Island|
+RDG||Reading|
+RDL||El Hassana|
+RDM||Redmond|
+RDN||Redang|
+RDO||Radom|
+RDP||Durgapur|
+RDR||Grand Forks|
+RDS||Rincon de los Sauces|
+RDT||Richard Toll|
+RDU||Raleigh/Durham|
+RDV||Red Devil|
+RDZ||Rodez/Marcillac|
+REA||Reao|
+REB||Lärz|
+REC||Recife|
+RED||Reedsville|
+REE||Lubbock|
+REG||Reggio Calabria|
+REI||Régina|
+REL||Rawson|
+REN||Orenburg|
+REO||Rome|
+REQ||Chagai|
+RER||Retalhuleu|
+RES||Resistencia|
+RET||Røst|
+REU||Reus|
+REW||Rewa|
+REX||Reynosa|
+REY||Reyes|
+REZ||Resende|
+RFA||Rafaï|
+RFD||Chicago/Rockford|
+RFG||Refugio|
+RFK||Rolling Fork|
+RFN||Raufarhöfn|
+RFP||Uturoa|
+RFR||Rio Frio / Progreso|
+RFS||La Rosita|
+RGA||Rio Grande|
+RGH||Balurghat|
+RGK||Gorno-Altaysk|
+RGL||Rio Gallegos|
+RGN|仰光|Yangon|
+RGO||Hoemun-ri|
+RGR||Ranger|
+RGS||Burgos|
+RGT||Rengat-Sumatra Island|
+RHA||Reykhólar|
+RHD||Termas de Río Hondo|
+RHG||Ruhengeri|
+RHI||Rhinelander|
+RHN||Rosh Pinah|
+RHO||Rhodes|
+RHP||Ramechhap|
+RHT||Badanjilin|阿拉善右旗巴丹吉林
+RHV||San Jose|
+RIA||Santa Maria|
+RIB||Riberalta|
+RIC||Richmond|
+RID||Richmond|
+RIE||Rice Lake|
+RIF||Richfield|
+RIG||Rio Grande|
+RIH||Río Hato|
+RIJ||Rioja|
+RIL||Rifle|
+RIM||Rodriguez de Mendoza|
+RIN||Ringi Cove|
+RIR||Riverside|
+RIS||Rishiri|
+RIV||Riverside|
+RIW||Riverton|
+RIX||Riga|
+RIY||Mukalla|
+RIZ||Rizhao|日照山字河
+RJA||Madhurapudi|
+RJB||Rajbiraj|
+RJH||Rajshahi|
+RJI||Rajouri|
+RJK||Rijeka|
+RJL||Logroño|
+RJM||Waisai|
+RJN||Rafsanjan|
+RKD||Rockland|
+RKE||Roskilde|哥本哈根
+RKH||Rock Hill|
+RKI||Sipura Island|
+RKP||Rockport|
+RKR||Poteau|
+RKS||Rock Springs|
+RKT||Ras Al Khaimah|
+RKU||Yule Island|
+RKV||Reykjavík|
+RKW||Rockwood|
+RKY||Rokeby|
+RKZ||Xigazê|日喀则和平
+RLA||Rolla|
+RLD||Richland|
+RLG||Laage|
+RLK||Bayannur|巴彦淖尔天吉泰
+RLO||Merlo|
+RLP||Rosella Plains|
+RLR||Isalo|
+RLT||Arlit|
+RMA||Roma|
+RMB||Buraimi|
+RMD||Ramagundam|
+RME||Rome|罗马
+RMF||Marsa Alam|
+RMG||Rome|罗马
+RMI||Rimini|
+RML||Colombo|科伦坡
+RMO||Chişinău|
+RMP||Rampart|
+RMQ|台中|Taichung|
+RMS||Ramstein-Miesenbach|
+RMT||Rimatara Island|
+RMU||Corvera|
+RMY||Mariposa|
+RMZ||Tobolsk|
+RNA||Arona|
+RNB||Ronneby|
+RNC||Mc Minnville|
+RND||Universal City|
+RNE||Saint-Léger-sur-Roanne|
+RNH||New Richmond|
+RNI||Corn Island|
+RNJ||Yoron|
+RNL||Rennell Island|
+RNM||Ghaba|
+RNN||Rønne|
+RNO||Reno|
+RNP||Rongelap Island|
+RNS||Saint-Jacques-de-la-Lande, Ille-et-Vilaine|
+RNT||Renton|
+RNU||Ranau|
+RNZ||Rensselaer|
+ROA||Roanoke|
+ROB||Monrovia|
+ROC||Rochester|
+ROD||Robertson|
+ROF||Montague|
+ROG||Rogers|
+ROI||Roi Et|
+ROK||Rockhampton|
+ROL||Roosevelt|
+RON||Paipa|
+ROO||Rondonópolis|
+ROP||Rota Island|
+ROR||Babelthuap Island|
+ROS||Rosario|
+ROT||Rotorua|
+ROU||Shtraklevo|
+ROV||Rostov-on-Don|
+ROW||Roswell|
+ROX||Roseau|
+ROY||Rio Mayo|
+ROZ||Rota|
+RPA||Rolpa|
+RPB||Roper Bar|
+RPM||Roper River|
+RPN||Rosh Pina|
+RPR||Raipur|
+RPU||Urucu|
+RPV||Roper Valley|
+RPX||Roundup|
+RQA||Ruoqiang Town|
+RQO||El Reno|
+RQW||Qayyarah|
+RQY||Shimoga|
+RRG||Port Mathurin|
+RRJ||Rio de Janeiro|
+RRK||Rourkela|
+RRL||Merrill|
+RRM||Marromeu|
+RRR||Raroia|
+RRS||Røros|
+RRT||Warroad|
+RSA||Santa Rosa|
+RSD||Rock Sound|
+RSE||Sydney|
+RSH||Russian Mission|
+RSI||Hanak|
+RSJ||Rosario|
+RSK||Ransiki-Papua Island|
+RSL||Russell|
+RSN||Ruston|
+RSS||Ad Damazin|
+RST||Rochester|
+RSU||Yeosu|
+RSW||Fort Myers|
+RSX||Rouses Point|
+RTA||Rotuma|
+RTB||Coxen Hole|
+RTE||São Paulo|
+RTG||Satar Tacik, Manggarai|
+RTI||Ba'a - Rote Island|
+RTL||Okoboji|
+RTM||Rotterdam|
+RTN||Raton|
+RTO||Tangerang-Java Island|
+RTP||Yagoonya|
+RTU||Maratua|
+RUA||Arua|
+RUD||Shahrud|
+RUE||Butembo|
+RUF||Amgotro|
+RUG||Rugao|
+RUH|利雅得|Riyadh|利雅得
+RUI||Alto|
+RUK||Rukumkot|
+RUL||Maavaarulu|
+RUM||Rumjatar|
+RUN||Sainte-Marie|
+RUP||Rupsi|
+RUS||Marau|
+RUT||Rutland|
+RUU||Kawbenaberi|
+RUV||Rubelsanto|
+RUY||Copán Ruinas|
+RVA||Farafangana|
+RVC||River Cess|
+RVD||Rio Verde|
+RVE||Saravena|
+RVK||Rørvik|
+RVN||Rovaniemi|
+RVO||Reivilo|
+RVR||Green River|
+RVS||Tulsa|
+RVY||Rivera/Santana do Livramento|
+RWF||Redwood Falls|
+RWI||Rocky Mount|
+RWL||Rawlins|
+RWN||Rivne|
+RXA||Ar Rawdah|
+RXE||Rexburg|
+RXS||Roxas City|
+RYB||Rybinsk|
+RYK||Rahim Yar Khan|
+RYL||Lower Zambezi River|
+RYN||Royan/Médis|
+RYO||Rio Turbio|
+RZA||Puerto Santa Cruz|
+RZE||Jasionka|
+RZH||Preobrazheniye|
+RZP||Taytay|
+RZR||Ramsar|
+RZS||Sawan Gas Field|
+RZV||Rize|
+SAA||Saratoga|
+SAB||Zion's Hill|
+SAC||Sacramento|
+SAD||Safford|
+SAF||Santa Fe|
+SAG||Kakadi|
+SAH||Sanaa|
+SAI||Siem Reap|
+SAK||Sauðárkrókur|
+SAL||San Salvador|
+SAM||Salamo|
+SAN||San Diego|圣迭戈
+SAP||San Pedro Sula|
+SAQ||Andros Island|
+SAR||Sparta|
+SAS||Salton City|
+SAT||San Antonio|
+SAU||Sabu-Sawu Island|
+SAV||Savannah|
+SAW||Pendik, Istanbul|伊斯坦布尔
+SAX||Boca de Sábalo|
+SAZ||Sasstown|
+SBA||Santa Barbara|
+SBB||Santa Bárbara|
+SBC||Selbang|
+SBD||San Bernardino|
+SBF||Sardeh Band|
+SBG||Sabang|
+SBH||Gustavia|
+SBI||Koundara|
+SBJ||São Mateus|
+SBK||Trémuson, Côtes-d'Armor|
+SBL||Santa Ana del Yacuma|
+SBM||Sheboygan|
+SBN||South Bend|
+SBO||Salina|
+SBP||San Luis Obispo|
+SBQ||Sibi|
+SBR||Saibai Island|
+SBS||Steamboat Springs|
+SBT||Sabetta|
+SBU||Springbok|
+SBV||Sabah|
+SBW||Sibu|
+SBX||Shelby|
+SBY||Salisbury|
+SBZ||Sibiu|
+SCA||Santa Catalina|
+SCB||Scribner|
+SCC||Deadhorse|
+SCD||Sulaco|
+SCE||State College|
+SCF||Scottsdale|
+SCH||Schenectady|
+SCI||San Cristóbal|
+SCK||Stockton|
+SCL|圣地亚哥|Santiago|
+SCM||Scammon Bay|
+SCN||Saarbrücken|
+SCO||Aktau|
+SCP||Saint-Crépin, Hautes-Alpes|
+SCQ||Santiago de Compostela|
+SCR||Malung-Sälen|
+SCT||Mori|
+SCU||Santiago|
+SCV||Suceava|
+SCW||Syktyvkar|
+SCX||Salina Cruz|
+SCY||Puerto Baquerizo Moreno|
+SCZ||Santa Cruz/Graciosa Bay/Luova|
+SDB||Langebaanweg|
+SDC||Sand Creek|
+SDD||Lubango|
+SDE||Santiago del Estero|
+SDF||Louisville|
+SDI||Saidor|
+SDJ||Natori|
+SDK||Sandakan|
+SDL||Sundsvall/ Härnösand|
+SDM||San Diego|圣迭戈
+SDN||Sandane|
+SDP||Sand Point|
+SDQ||Santo Domingo|
+SDR||Santander|
+SDS||Sado|
+SDT||Saidu Sharif|
+SDU||Rio de Janeiro|
+SDW||Chipi|
+SDX||Sedona|
+SDY||Sidney|
+SEA|西雅图|Seattle|西雅图
+SEB||Sabha|
+SEE||San Diego/El Cajon|
+SEF||Sebring|
+SEG||Selinsgrove|
+SEH||Senggeh|
+SEK||Srednekolymsk|
+SEM||Selma|
+SEN||Southend-on-Sea, Essex|
+SEO||Séguéla|
+SEP||Stephenville|
+SEQ||Bengkalis-Sumatra Island|
+SER||Seymour|
+SES||Svetlogorsk|
+SET||Serra Talhada|
+SEU||Seronera|
+SEW||Siwa Oasis|
+SEY||Sélibaby|
+SEZ||Victoria|
+SFA||Sfax|
+SFB||Orlando|
+SFC||St-François|
+SFD||San Fernando de Apure|
+SFE||San Fernando|
+SFF||Spokane|
+SFG||Grand Case|
+SFH||Mexicali|
+SFJ||Kangerlussuaq|
+SFK||Soure|
+SFL||São Filipe|
+SFM||Sanford|
+SFN||Santa Fe|
+SFO|旧金山|San Francisco|旧金山
+SFS||Olongapo|
+SFT||Skellefteå|
+SFU||Safia|
+SFV||Santa Fé do Sul|
+SFX||Ciudad Guayana|
+SFZ||Pawtucket|
+SGA||Shiveh|
+SGC||Surgut|
+SGD||Sønderborg|
+SGE||Burbach|
+SGF||Springfield|
+SGH||Springfield|
+SGI||Sargodha|
+SGK||Sengapi|
+SGL||Cavite|
+SGM||Mulegé|
+SGN|胡志明市|Ho Chi Minh City|胡志明市
+SGP||Shay Gap|
+SGQ||Sanggata|
+SGR||Houston|
+SGT||Stuttgart|
+SGU||St George|
+SGV||Sierra Grande|
+SGW||Saginaw Bay|
+SGX||Songea|
+SGY||Skagway|
+SHA|上海|Shanghai|上海虹桥
+SHB||Nakashibetsu|
+SHC||Shire Inda Selassie|
+SHD||Weyers Cave|
+SHE|沈阳|Shenyang|沈阳桃仙
+SHF||Shihezi|
+SHG||Shungnak|
+SHH||Shishmaref|
+SHI||Miyakojima|
+SHJ||Sharjah|
+SHK||Sehonghong|
+SHL||Shillong|
+SHM||Shirahama|
+SHN||Shelton|
+SHO||Mpaka|
+SHR||Sheridan|
+SHS||Jingzhou|
+SHV||Shreveport|
+SHW||Sharurah|
+SHX||Shageluk|
+SHY||Shinyanga|
+SHZ||Seshutes|
+SIA||Xi'an|西安西关
+SIB||Sibiti|
+SIC||Las Perlas|
+SID||Espargos|
+SIF||Simara|
+SIG||San Juan|
+SIH||Silgadi Doti|
+SIJ||Siglufjörður|
+SIK||Sikeston|
+SIL||Sila Mission|
+SIM||Simbai|
+SIN|新加坡|Singapore|新加坡
+SIP||Simferopol|
+SIQ||Pasirkuning-Singkep Island|
+SIR||Sion|
+SIS||Sishen|
+SIT||Sitka|
+SIU||Siuna|
+SIV||Sullivan|
+SIW||Parapat-Sumatra Island|
+SIX||Singleton|
+SIY||Montague|
+SIZ||Sissano|
+SJA||San Juan de Marcona|
+SJB||San Joaquín|
+SJC||San Jose|
+SJD||San José del Cabo|
+SJE||San José Del Guaviare|
+SJF||Cruz Bay|
+SJH||San Juan Del César|
+SJI||San Jose|
+SJJ||Sarajevo|
+SJK||São José Dos Campos|
+SJL||São Gabriel da Cachoeira|
+SJN||St Johns|
+SJO||San José|
+SJP||São José do Rio Preto|
+SJQ||Sesheke|
+SJR||San Juan De Uraba|
+SJS||San José de Chiquitos|
+SJT||San Angelo|
+SJU||San Juan|
+SJV||San Javier|
+SJW|石家庄|Shijiazhuang|石家庄正定
+SJX||Sartaneja|
+SJY||Seinäjoki / Ilmajoki|
+SJZ||Velas|
+SKA||Spokane|
+SKB||Basseterre|
+SKC||Suki|
+SKD||Samarkand|
+SKF||San Antonio|
+SKG||Thessaloniki|
+SKH||Surkhet|
+SKJ||Singkawang|
+SKK||Shaktoolik|
+SKL||Ashaig, Highland|
+SKM||Skeldon|
+SKN||Hadsel|
+SKO||Sokoto|
+SKP||Ilinden|
+SKQ||Sekakes|
+SKR||Shakiso|
+SKS||Vojens|
+SKT||Sialkot|
+SKU||Skiros Island|
+SKV||Saint Catherine|
+SKW||Skwentna|
+SKX||Saransk|
+SKZ||Sukkur|
+SLA||Salta|
+SLB||Storm Lake|
+SLC||Salt Lake City|
+SLD||Sliač|
+SLE||Salem|
+SLF||As-Sulayyil|
+SLG||Siloam Springs|
+SLH||Sola|
+SLI||Solwesi|
+SLJ||Karijini National Park|
+SLK||Saranac Lake|
+SLL||Salalah|
+SLM||Salamanca|
+SLN||Salina|
+SLO||Salem|
+SLP||San Luis Potosí|
+SLQ||Sleetmute|
+SLR||Sulphur Springs|
+SLT||Salida|
+SLU||Castries|
+SLV||Jubbarhatti|
+SLW||Saltillo|
+SLX||Salt Cay|
+SLY||Salekhard|
+SLZ||São Luís|
+SMA||Vila do Porto|
+SMB||Cerro Sombrero|
+SMD||Fort Wayne|
+SME||Somerset|
+SMF||Sacramento|
+SMH||Sapmanga|
+SMI||Samos Island|
+SMJ||Sim|
+SMK||St Michael|
+SML||Stella Maris|
+SMM||Semporna|
+SMN||Salmon|
+SMO||Santa Monica|
+SMP||Stockholm|
+SMQ||Sampit|
+SMR||Santa Marta|
+SMS||Vohilava|
+SMT||Sorriso|
+SMU||Sheep Mountain|
+SMV||Samedan|
+SMW||Smara|
+SMX||Santa Maria|
+SMY||Simenti|
+SMZ||Stoelmanseiland|
+SNA||Santa Ana|
+SNB||Milikapiti|
+SNC||Salinas/La Libertad|
+SNE||Preguiça|
+SNF||San Felipe|
+SNG||San Ignacio de Velasco|
+SNI||Greenville|
+SNJ||Sandino|
+SNK||Snyder|
+SNL||Shawnee|
+SNM||San Ignacio de Moxos|
+SNN||Shannon|
+SNP||St Paul Island|
+SNQ||San Quintín|
+SNR||Saint-Nazaire/Montoir|
+SNS||Salinas|
+SNT||Sabana de Torres|
+SNU||Santa Clara|
+SNV||Santa Elena de Uairén|
+SNW||Thandwe|
+SNX||Semnan|
+SNY||Sidney|
+SNZ||Rio de Janeiro|
+SOA||Sóc Trăng|
+SOB||Sármellék|
+SOC||Surakarta|
+SOD||Sorocaba|
+SOE||Souanke|
+SOF||Sofia|
+SOG||Sogndal|
+SOH||Solita|
+SOJ||Sørkjosen|
+SOK||Semonkong|
+SOL||Solomon|
+SOM||El Tigre|
+SON||Luganville|
+SOO||Söderhamn|
+SOP||Carthage|
+SOQ||Sorong|
+SOR||T2|
+SOT||Sodankyla|
+SOU||Southampton|
+SOV||Seldovia|
+SOW||Show Low|
+SOX||Sogamoso|
+SOY||Stronsay|
+SOZ||Solenzara|
+SPA||Spartanburg|
+SPB||Charlotte Amalie|
+SPC||Sta Cruz de la Palma, La Palma Island|
+SPD||Saidpur|
+SPE||Sepulot|
+SPF||Spearfish|
+SPG||St Petersburg|圣彼得堡
+SPH||Sopu|
+SPI||Springfield|
+SPJ||Sparti|
+SPM||Trier|
+SPN||I Fadang, Saipan|塞班岛
+SPP||Menongue|
+SPR||San Pedro|
+SPS||Wichita Falls|
+SPT||Sipitang|
+SPU||Split|
+SPV||Sepik Plains|
+SPW||Spencer|
+SPX||Al Jiza|
+SPZ||Springdale|
+SQA||Santa Ynez|
+SQB||Piedras|
+SQD||Shangrao|上饶三清山
+SQE||San Luis De Palenque|
+SQF||Solano|
+SQG||Sintang|
+SQH||Mai Son|
+SQI||Rock Falls|
+SQJ||Sanming|三明沙县
+SQK||Sidi El Barrani|
+SQL||San Carlos|
+SQM||São Miguel do Araguaia|
+SQN||Sanana|
+SQO||Storuman|
+SQQ||Šiauliai|
+SQR||Soroako|
+SQS||Spanish Lookout|
+SQT||Samarai Island|
+SQU||Plaza Saposoa|
+SQV||Sequim|
+SQW||Skive|
+SQX||São Miguel do Oeste|
+SQY||São Lourenço Do Sul|
+SRA||Santa Rosa|
+SRB||Santa Rosa|
+SRC||Searcy|
+SRD||San Ramón / Mamoré|
+SRE||Sucre|
+SRG||Semarang|
+SRH||Sarh|
+SRJ||San Borja|
+SRL||Mulegé|
+SRM||Sandringham Station|
+SRO||Santana Ramos|
+SRP||Leirvik|
+SRQ||Sarasota/Bradenton|
+SRR||North Stradbroke Island|
+SRS||San Marcos|
+SRT||Soroti|
+SRU||Falam|
+SRV||Stony River|
+SRW||Salisbury|
+SRX||Sirt|
+SRY||Sari|
+SRZ||Santa Cruz|
+SSA||Salvador|
+SSB||Christiansted|
+SSC||Sumter|
+SSD||San Felipe|
+SSE||Solapur|
+SSF||San Antonio|
+SSG||Malabo|
+SSH||Sharm El Sheikh|
+SSI||St Simons Island|
+SSJ||Alstahaug|
+SSK||Sturt Creek|
+SSL||Santa Rosalia|
+SSN||Seongnam|
+SSO||São Lourenço|
+SSP||Silver Plains|
+SSQ||La Sarre|
+SSR||Pentecost Island|
+SSS||Siassi|
+SST||Santa Teresita|
+SSW||Friday Harbor|
+SSX||Singita Safari Lodge|
+SSY||Mbanza Congo|
+SSZ||Guarujá|
+STA||Skjern|
+STB||San Carlos del Zulia|
+STC||Saint Cloud|
+STD||Santo Domingo|
+STE||Stevens Point|
+STF||Stephens Island|
+STG||St George|
+STH||Strathmore|
+STI||Santiago|
+STJ||St Joseph|
+STK||Sterling|
+STL||St Louis|
+STM||Santarém|
+STN||London, Essex|伦敦
+STP||Saint Paul|
+STQ||St Marys|
+STR||Stuttgart|
+STS||Santa Rosa|
+STT||Charlotte Amalie|
+STU||Santa Cruz|
+STV||Surat|
+STW||Stavropol|
+STX||Christiansted|
+STY||Salto|
+SUA||Stuart|
+SUB||Surabaya|
+SUD||Stroud|
+SUE||Sturgeon Bay|
+SUF||Lamezia Terme|
+SUG||Surigao City|
+SUI||Sukhumi|
+SUJ||Satu Mare|
+SUK||Batagay-Alyta|
+SUL||Sui|
+SUM||Sumter|
+SUN||Hailey|
+SUO||Sunriver|
+SUP||Sumenep|
+SUQ||Sucúa|
+SUR||Summer Beaver|
+SUS||St Louis|
+SUT||Sumbawanga|
+SUU||Fairfield|
+SUV||Nausori|
+SUW||Superior|
+SUX||Sioux City|
+SUY||Suntar|
+SVA||Savoonga|
+SVB||Sambava|
+SVC||Silver City|
+SVD||Kingstown|
+SVE||Susanville|
+SVF||Savé|
+SVG||Stavanger|
+SVH||Statesville|
+SVI||San Vicente Del Caguán|
+SVJ||Svolvær|
+SVK||Silver Creek|
+SVL||Savonlinna|
+SVN||Savannah|
+SVO|莫斯科|Moscow|莫斯科
+SVP||Kuito|
+SVQ||Seville|
+SVS||Stevens Village|
+SVT||Savuti|
+SVU||Savusavu|
+SVV||San Salvador de Paul|
+SVW||Sparrevohn|
+SVX||Yekaterinburg|
+SVZ||San Antonio del Tachira|
+SWA||Jieyang|揭阳潮汕
+SWB||Shaw River|
+SWD||Seward|
+SWE||Siwea|
+SWF||Newburgh|
+SWG||Satwag|
+SWJ||Malekula Island|
+SWL||San Vicente|
+SWN||Sherpur Naqeebpur|
+SWO||Stillwater|
+SWP||Swakopmund|
+SWQ||Sumbawa Besar|
+SWR||Silur Mission|
+SWS||Swansea|
+SWT||Strezhevoy|
+SWU||Suwon|
+SWV||Evensk|
+SWW||Sweetwater|
+SWX||Shakawe|
+SWY||Sitiawan|
+SXA||Sialum|
+SXB||Strasbourg|
+SXE||Sale|
+SXG||Senanga|
+SXH||Sehulea|
+SXI||Siri|
+SXJ||Shanshan|
+SXK||Saumlaki-Yamdena Island|
+SXL||Sligo|
+SXM||Sint Maarten|
+SXN||Sowa|
+SXO||São Félix Do Araguaia|
+SXP||Nunam Iqua|
+SXQ||Soldotna|
+SXR||Srinagar|
+SXS||Sahabat|
+SXT||Taman Negara|
+SXU||Soddu|
+SXV||Salem|
+SXW||Sauren|
+SXX||São Félix do Xingu|
+SXY||Sidney|
+SXZ||Siirt|
+SYA||Shemya|
+SYB||Seal Bay|
+SYC||Shiringayoc|
+SYD|悉尼|Sydney|悉尼
+SYE||Sa'dah|
+SYF||Gabriola Island|
+SYH||Namche Bazaar|
+SYI||Shelbyville|
+SYJ||Sirjan|
+SYK||Stykkishólmur|
+SYM||Pu'er|普洱思茅
+SYN||Dennison|
+SYO||Shonai|
+SYP||Santiago|
+SYQ||San Jose|
+SYR||Syracuse|
+SYS||Saskylakh|
+SYT||L'Hôpital-le-Mercier, Saône-et-Loire|
+SYU||Sue Islet|
+SYV||Sylvester|
+SYW||Sehwan Sharif|
+SYX|三亚|Sanya|三亚凤凰
+SYY||Stornoway, Western Isles|
+SYZ||Shiraz|
+SZA||Soyo|
+SZB||Subang|吉隆坡
+SZE||Semera|
+SZF||Samsun|
+SZG||Salzburg|
+SZH||Shuozhou|
+SZI||Zaysan|
+SZJ||Isla de la Juventud|
+SZK||Skukuza|
+SZL||Knob Noster|
+SZM||Sesriem|
+SZN||Santa Cruz Island|
+SZP||Santa Paula|
+SZS||Oban|
+SZV||Suzhou|
+SZX|深圳|Shenzhen|深圳宝安
+SZY||Szymany|
+SZZ||Szczecin|
+TAB||Scarborough|
+TAC||Tacloban City|
+TAD||Trinidad|
+TAE||Daegu|
+TAF||Tafraoui|
+TAG||Panglao|
+TAH||Tanna Island|
+TAI||Taiz|
+TAJ||Aitape|
+TAK||Takamatsu|
+TAL||Tanana|
+TAM||Ciudad Madero|
+TAO|青岛|Qingdao|青岛胶东
+TAP||Tapachula|
+TAQ||Tarcoola|
+TAR||Grottaglie|
+TAS|塔什干|Tashkent|塔什干
+TAT||Poprad|
+TAU||Tauramena|
+TAW||Tacuarembo|
+TAX||Tikong-Taliabu Island|
+TAY||Tartu|
+TAZ||Daşoguz|
+TBB||Tuy Hoa|
+TBC||Tuba City|
+TBD||Timbiqui|
+TBE||Timbunke|
+TBG||Tabubil|
+TBH||Tablas Island|
+TBI||Cat Island|
+TBJ||Tabarka|
+TBM||Tumbang Samba-Borneo Island|
+TBN||Fort Leonard Wood|
+TBO||Tabora|
+TBP||Tumbes|
+TBQ||Tarabo|
+TBR||Statesboro|
+TBS||Tbilisi|
+TBT||Tabatinga|
+TBU||Nuku'alofa|
+TBV||Tabal Island|
+TBW||Tambov|
+TBX||Tambelan|
+TBY||Tshabong|
+TBZ||Tabriz|
+TCA||Tennant Creek|
+TCB||Treasure Cay|
+TCC||Tucumcari|
+TCD||Tarapacá|
+TCE||Mihail Kogălniceanu|
+TCF||Tocoa|
+TCG||Tacheng|塔城千泉
+TCH||Tchibanga|
+TCJ||Torembi|
+TCK||Tinboli|
+TCL||Tuscaloosa|
+TCM||Tacoma|
+TCN||Tehuacán|
+TCO||Tumaco|
+TCP||Taba|
+TCQ||Tacna|
+TCR||Vagaikulam|
+TCS||Truth or Consequences|
+TCT||Takotna|
+TCU||Homeward|
+TCX||Tabas|
+TCY||Terrace Bay|
+TCZ||Baoshan|腾冲驼峰
+TDA||Trinidad|
+TDB||Tetebedi|
+TDD||Trinidad|
+TDG||Tandag|
+TDJ||Tadjoura|
+TDK||Taldykorgan|
+TDL||Tandil|
+TDN||Drysdale River|
+TDO||Toledo|
+TDP||Corrientes|
+TDS||Sasereme|
+TDT||Timbavati|
+TDV||Tanandava|
+TDW||Amarillo|
+TDX||Laem Ngop|
+TDZ||Toledo|
+TEA||Tela|
+TEB||Teterboro|
+TEC||Telêmaco Borba|
+TED||Thisted|
+TEE||Tébessi|
+TEG||Tenkodogo|
+TEH||Tetlin|
+TEI||Tezu|
+TEK||Tatitlek|
+TEL||Telupid|
+TEM||Temora|
+TEN||Tongren|铜仁凤凰
+TEO||Terapo Mission|
+TEP||Teptep|
+TEQ||Çorlu|
+TER||Praia da Vitória|
+TES||Tessenei|
+TET||Tete|
+TEV||Teruel|
+TEX||Telluride|
+TEY||Þingeyri|
+TFB||Tifalmin|
+TFF||Tefé|
+TFI||Tufi|
+TFL||Teófilo Otoni|
+TFM||Telefomin|
+TFN||Tenerife|
+TFS||Tenerife|
+TFT||Taftan|
+TFU|成都|Chengdu|
+TFY||Krui|
+TGA||Western Water Catchment|
+TGB||Rizal|
+TGC||Belawai|
+TGD||Podgorica|
+TGG||Kuala Terengganu|
+TGH||Tongoa Island|
+TGI||Tingo Maria|
+TGJ||Tiga|
+TGK||Taganrog|
+TGL||Sudest Island|
+TGM||Recea|
+TGN||Morwell|
+TGO||Tongliao|通辽
+TGP||Bor|
+TGQ||Tangará da Serra|
+TGR||Touggourt|
+TGS||Chokwé|
+TGT||Tanga|
+TGU||Tegucigalpa|
+TGZ||Tuxtla Gutiérrez|
+THA||Tullahoma|
+THB||Thaba-Tseka|
+THC||Zwedru|
+THD||Thanh Hóa|
+THE||Teresina|
+THG||Biloela|
+THI||Tichitt|
+THK||Thakhek|
+THL||Tachileik|
+THM||Thompson Falls|
+THN||Trollhättan|
+THO||Þórshöfn|
+THP||Thermopolis|
+THQ||Tianshui|天水麦积山
+THR||Tehran|
+THT||Tamchakett|
+THU||Pituffik|
+THV||Thomasville|
+THW||Trincomalee|
+THX||Turukhansk|
+THY||Thohoyandou|
+THZ||Tahoua|
+TIA||Rinas|
+TIB||Tibú|
+TIC||Arno Atoll|
+TID||Tiaret|
+TIE||Tippi|
+TIF||Taif|
+TIH||Tuherahera|
+TII||Tarinkot|
+TIJ||Tijuana|
+TIK||Oklahoma City|
+TIL||Cheadle|
+TIM||Timika|
+TIN||Tindouf|
+TIO||Tilin|
+TIQ||Tinian Island|
+TIR||Tirupati|
+TIV||Tivat|
+TIW||Tacoma|
+TIX||Titusville|
+TIY||Tidjikja|
+TIZ||Tari|
+TJA||Tarija|
+TJB||Tanjung Balai-Karinmunbesar Island|
+TJC||Ticantiquí|
+TJG||Tanta-Tabalong|
+TJH||Toyooka|
+TJI||Trujillo|
+TJK||Tokat|
+TJL||Três Lagoas|
+TJM||Tyumen|
+TJN||Takume|
+TJQ||Tanjung Pandan|
+TJS||Tanjung Selor-Borneo Island|
+TJU||Kulob|
+TJV||Thanjavur|
+TKA||Talkeetna|
+TKB||Tekadu|
+TKC||Tiko|
+TKD||Sekondi-Takoradi|
+TKE||Tenakee Springs|
+TKF||Truckee|
+TKG||Bandar Lampung|
+TKH||Takhli|
+TKI||Tokeen|
+TKJ||Tok|
+TKK||Weno Island|
+TKL||Taku Lodge|
+TKM||Taksimo|
+TKN||Amagi|
+TKO||Tlokoeng|
+TKQ||Kigoma|
+TKR||Thakurgaon|
+TKS||Tokushima|
+TKU||Turku|
+TKV||Tatakoto|
+TKW||Tekin|
+TKY||Turkey Creek|
+TKZ||Tokoroa|
+TLA||Teller|
+TLB||Tarbela|
+TLC||Toluca|
+TLD||Tuli Lodge|
+TLE||Toliara|
+TLF||Telida|
+TLH||Tallahassee|
+TLI||Toli Toli-Celebes Island|
+TLJ||Takotna|
+TLK||Talakan Oil Field|
+TLL||Tallinn|
+TLM||Zenata|
+TLN||Hyères, Var|
+TLO||Tol|
+TLP||Tumolbil|
+TLQ||Turpan|吐鲁番交河
+TLR||Tulare|
+TLS||Toulouse/Blagnac|
+TLT||Tuluksak|
+TLU||Santiago de Tolú|
+TLV||Tel Aviv|特拉维夫
+TLW||Talasea|
+TLX||Talca|
+TLY||Plastun|
+TLZ||Catalão|
+TMA||Tifton|
+TMB||Miami|
+TMC||Radamata|
+TMD||Timbedra|
+TME||Tame|
+TMF||Thimarafushi|
+TMG||Tomanggong|
+TMH||Tanah Merah|
+TMI||Tumling Tar|
+TMJ||Termez|
+TML||Tamale|
+TMM||Toamasina|
+TMN||Tamana Island|
+TMP||Tampere / Pirkkala|
+TMQ||Tambao|
+TMR||Tamanrasset|
+TMS||São Tomé|
+TMT||Oriximiná|
+TMU||Nicoya|
+TMW||Tamworth|
+TMX||Timimoun|
+TMY||Tiom-Papua Island|
+TNA|济南|Jinan|济南遥墙
+TNB||Tanah Grogot|
+TNC||Tin City|
+TND||Trinidad|
+TNE||Tanegashima|
+TNF||Toussus-le-Noble, Yvelines|
+TNG||Tangier|
+TNH||Tonghua|通化三源浦
+TNJ||Tanjung Pinang-Bintan Island|
+TNK||Tununak|
+TNL||Ternopil|
+TNM||Villa Las Estrellas|
+TNN||Tainan|
+TNO||Tamarindo|
+TNP||Twentynine Palms|
+TNQ||Teraina|
+TNR||Antananarivo|
+TNS||Tungsten|
+TNT||Miami|迈阿密
+TNU||Newton|
+TNV||Tabuaeran Island|
+TNW||Ahuano|
+TNZ||Tosontsengel|
+TOA||Torrance|
+TOB||Adam|
+TOC||Toccoa|
+TOD||Tioman Island|
+TOE||Tozeur|
+TOF||Tomsk|
+TOG||Togiak Village|
+TOH||Loh/Linua|
+TOI||Troy|
+TOJ||Madrid|马德里
+TOK||Torokina|
+TOL||Toledo|
+TOM||Timbuktu|
+TON||Tonu|
+TOO||Coto Brus|
+TOP||Topeka|
+TOQ||Tocopilla|
+TOR||Torrington|
+TOS||Tromsø|
+TOT||Totness|
+TOU||Touho|
+TOV||Tortola|
+TOW||Toledo|
+TOX||Tobolsk|
+TOY||Toyama|
+TOZ||Touba|
+TPA||Tampa|
+TPC||Tarapoa|
+TPE|台北|Taoyuan|台北
+TPF||Tampa|
+TPG||Taiping|
+TPH||Tonopah|
+TPI||Tapini|
+TPJ||Taplejung|
+TPK||Tapaktuan|
+TPL||Temple|
+TPN||Tiputini|
+TPP||Tarapoto|
+TPQ||Tepic|
+TPR||Tom Price|
+TPS||Trapani|
+TPT||Tapeta|
+TPU||Tikapur|
+TPX||Tupai Atoll|
+TQD||Al Habbaniyah|
+TQL||Tarko-Sale|
+TQN||Taleqan|
+TQO||Tulum|
+TQP||Trepell|
+TQQ||Waha-Tomea Island|
+TQS||Tres Esquinas|
+TRA||Tarama|
+TRC||Torreón|
+TRD||Trondheim|
+TRE||Balemartine, Argyll and Bute|
+TRF||Sandefjord|
+TRG||Tauranga|
+TRH||Trona|
+TRI||Blountville|
+TRJ||Tarakbits|
+TRK||Tarakan|
+TRL||Terrell|
+TRM||Palm Springs|
+TRN||Caselle Torinese|
+TRO||Taree|
+TRQ||Tarauacá|
+TRR||Trincomalee|
+TRS||Ronchi dei Legionari/Trieste|
+TRT||Toraja|
+TRU||Trujillo|
+TRV||Thiruvananthapuram|
+TRW||South Tarawa|
+TRX||Trenton|
+TRY||Tororo|
+TRZ||Tiruchirappalli|
+TSA||Taipei|台北
+TSB||Tsumeb|
+TSC||Taisha|
+TSD||Tshipise|
+TSF||Treviso|
+TSG||Tanacross|
+TSH||Tshikapa|
+TSI||Tsile Tsile|
+TSJ||Tsushima|
+TSL||Tamuín|
+TSM||Taos|
+TSN|天津|Tianjin|天津滨海
+TSP||Tehachapi|
+TSQ||Torres|
+TSR||Timişoara|
+TST||Trang|
+TSU||Tabiteuea South|
+TSV||Townsville|
+TSW||Tsewi|
+TSY||Cibeureum, Tasikmalaya-Java Island|
+TSZ||Tsetserleg|
+TTA||Tan Tan|
+TTC||Taltal|
+TTD||Portland|
+TTE||Ternate|
+TTG||Tartagal|
+TTH||Thumrait|
+TTI||Tetiaroa|
+TTJ||Tottori|
+TTL||Nanuya Levu Island|
+TTM||Tablón De Tamara|
+TTN||Ewing Township|
+TTO||Britton|
+TTQ||Tortuguero|
+TTR||Makale|
+TTS||Tsaratanana|
+TTT||Taitung City|
+TTU||Tétouan|
+TTW||Tissamaharama|
+TTX||Anjo Peninsula|
+TUA||Tulcán|
+TUC||San Miguel de Tucumán|
+TUD||Tambacounda|
+TUF||Tours, Indre-et-Loire|
+TUG||Tuguegarao City|
+TUH||Manchester|
+TUI||Turaif|
+TUJ||Tum|
+TUK||Turbat|
+TUL||Tulsa|
+TUM||Tumut|
+TUN||Tunis|
+TUO||Taupo|
+TUP||Tupelo|
+TUQ||Tougan|
+TUR||Tucuruí|
+TUS||Tucson|
+TUU||Tabuk|
+TUV||Tucupita|
+TUW||Coetupo|
+TUX||Tumbler Ridge|
+TUY||Tulum|
+TVA||Morafenobe|
+TVC||Traverse City|
+TVF||Thief River Falls|
+TVI||Thomasville|
+TVL||South Lake Tahoe|
+TVS||Tangshan|
+TVT||Tashkent|
+TVU||Matei|
+TVY||Dawei|
+TWA||Twin Hills|
+TWB||Toowoomba|
+TWC||Tumxuk|
+TWD||Port Townsend|
+TWE||Taylor|
+TWF||Twin Falls|
+TWH||Two Harbors|
+TWP||Torwood|
+TWT||Bongao|
+TWU||Tawau|
+TWY||Tawa|
+TWZ||Twitzel|
+TXC||Orsha|
+TXE||Takengon|
+TXF||Teixeira de Freitas|
+TXK||Texarkana|
+TXM||Atinjoe|
+TXN||Huangshan|黄山屯溪
+TXR||Tanbar Station|
+TXU||Tabou|
+TYA||Tula|
+TYC||Taiyuan|
+TYD||Tynda|
+TYE||Tyonek|
+TYF||Torsby|
+TYL||Talara|
+TYM||Staniel Cay|
+TYN|太原|Taiyuan|太原武宿
+TYP||Tobermorey|
+TYR||Tyler|
+TYS||Knoxville/Maryville|
+TYT||Treinta y Tres|
+TYZ||Taylor|
+TZA||Belize City|
+TZC||Caro|
+TZL||Dubrave Gornje|
+TZM||Tizimin|
+TZN||Andros|
+TZO||Ankisatra|
+TZX||Trabzon|
+UAB||Sarıçam|
+UAC||San Luis Río Colorado|
+UAE||Aue|
+UAH||Ua Huka|
+UAI||Suai|
+UAL||Luau|
+UAM||Yigo|
+UAP||Ua Pou|
+UAQ||San Juan|
+UAR||Bouarfa|
+UAS||Isiolo West|
+UAX||Uaxactun|
+UBA||Uberaba|
+UBB||Mabuiag Island|
+UBI||Buin|
+UBJ||Ube|
+UBN||Ulaanbaatar|
+UBP||Ubon Ratchathani|
+UBS||Columbus|
+UBT||Ubatuba|
+UBU||Kalumburu|
+UCB||Ulanqab|乌兰察布集宁
+UCC||Mercury|
+UCE||Eunice|
+UCK||Lutsk|
+UCN||Buchanan|
+UCT||Ukhta|
+UCY||Union City|
+UCZ||Uchiza|
+UDA||Undara|
+UDD||Bermuda Dunes|
+UDE||Uden|
+UDI||Uberlândia|
+UDJ||Uzhhorod|
+UDR||Udaipur|
+UEL||Quelimane|
+UEN||Urengoy|
+UEO||Kumejima|
+UES||Waukesha|
+UET||Quetta|
+UFA||Ufa|
+UGA||Bulgan|
+UGB||Pilot Point|
+UGC||Urgench|
+UGI||San Juan|
+UGL||Union Glacier|
+UGN||Chicago/Waukegan|芝加哥
+UGO||Uige|
+UGS||Ugashik|
+UGT||Khankhongor|
+UGU||Bilogai|
+UHE||Uherské Hradiště|
+UHS||Aleksandrovsk-Sakhalinskiy|
+UIB||Quibdó|
+UIH||Quy Nohn|
+UII||Utila Island|
+UIK||Ust-Ilimsk|
+UIL||Quillayute|
+UIN||Quincy|
+UIO||Quito|
+UIP||Quimper/Pluguffan|
+UIT||Jabor Jaluit Atoll|
+UJE||Ujae Atoll|
+UJN||Bongsan-ri, Uljin|
+UJU||Uiju|
+UKA||Ukunda|
+UKB||Kobe|
+UKE||Bhawanipatna|
+UKG||Ust-Kuyga|
+UKH||Mukhaizna Oil Field|
+UKI||Ukiah|
+UKK||Ust-Kamenogorsk|
+UKN||Waukon|
+UKR||Mukayras|
+UKS||Sevastopol|
+UKT||Quakertown|
+UKU||Nuku|
+UKX||Ust-Kut|
+ULA||San Julian|
+ULB||Ambrym Island|
+ULD||Ulundi|
+ULE||Sule|
+ULG||Ölgii|
+ULH||Al-Ula|
+ULI||Falalop Island|
+ULK||Lensk|
+ULM||New Ulm|
+ULN||Ulaanbaatar|
+ULO||Ulaangom|
+ULQ||Tuluá|
+ULS||Mulatos|
+ULU||Gulu|
+ULV||Ulyanovsk|
+ULX||Ulusaba|
+ULY||Cherdakly|
+ULZ||Uliastai|
+UMA||Maisí|
+UMB||Kalumbila|
+UMC||Umba|
+UME||Umeå|
+UMI||Quince Mil|
+UMM||Cantwell|
+UMR||Woomera|
+UMS||Ust-Maya|
+UMT||Umiat|
+UMU||Umuarama|
+UMY||Sumy|
+UMZ||Mena|
+UNA||Una|
+UNC||Unguía|
+UND||Kunduz|
+UNE||Qacha's Nek|
+UNG||Kiunga|
+UNI||Union Island|
+UNK||Unalakleet|
+UNN||Ranong|
+UNR||Öndörkhaan|
+UNU||Juneau|
+UOA||Moruroa Atoll|
+UOL||Buol|
+UOS||Sewanee|
+UOX||Oxford|
+UPB||Havana|
+UPG||Makassar|
+UPL||Upala|
+UPN||Uruapan|
+UPP||Hawi|
+UPR||Upiara|
+UPV||Pewsey, Wiltshire|
+URA||Uralsk|
+URC|乌鲁木齐|Ürümqi|乌鲁木齐地窝堡
+URD||Ebermannstadt|
+URE||Kuressaare|
+URG||Uruguaiana|
+URI||La Uribe|
+URJ||Uray|
+URM||Urimán|
+URN||Urgun|
+URO||Boos|
+URR||Urrao|
+URS||Kursk|
+URT||Surat Thani|
+URU||Uroubi|
+URY||Gurayat|
+URZ||Orūzgān|
+USA||Concord|
+USC||Union|
+USH||Ushuaia|
+USI||Mabaruma|
+USJ||Usharal|
+USK||Usinsk|
+USL||Useless Loop|
+USM||Na Thon|
+USN||Ulsan|
+USQ||Uşak|
+USR||Ust-Nera|
+USS||Sancti Spiritus|
+UST||St Augustine|
+USU||Coron|
+UTA||Mutare|
+UTD||Nutwood Downs|
+UTE||Bultfontein|
+UTG||Quthing|
+UTH||Udon Thani|
+UTI||Utti / Valkeala|
+UTK||Utirik Island|
+UTM||Tunica|
+UTN||Upington|
+UTO||Utopia Creek|
+UTP||Rayong|
+UTS||Ust-Tsylma|
+UTT||Mthatha|
+UTU||Ustupu|
+UTW||Queenstown|
+UUA||Bugulma|
+UUD||Ulan Ude|
+UUK||Kuparuk|
+UUS||Yuzhno-Sakhalinsk|
+UUU||Manumu|
+UVA||Uvalde|
+UVE||Ouvéa|
+UVF||Vieux Fort|
+UVI||União da Vitória|
+UVL||Kharja Oases|
+UVO||Uvol|
+UWA||Ware|
+UYL||Nyala|
+UYN||Yulin|榆林榆阳
+UYU||Quijarro|
+UZC||Stapari|
+UZM||Hope Bay|
+UZR||Urzhar|
+UZU||Curuzu Cuatia|
+VAA||Vaasa|
+VAB||Yavarate|
+VAC||Cloppenburg|
+VAD||Valdosta|
+VAF||Chabeuil, Drôme|
+VAG||Varginha|
+VAH||Vallegrande|
+VAI||Vanimo|
+VAK||Chevak|
+VAL||Valença|
+VAM||Maamigili|
+VAN||Van|
+VAO||Suavanao|
+VAP||Viña Del Mar|
+VAQ||Vanavara|
+VAR||Varna|
+VAS||Sivas|
+VAT||Vatomandry|
+VAV||Vava'u Island|
+VAW||Vardø|
+VBA||Aeng|
+VBC||Mandalay|
+VBG||Lompoc|
+VBP||Bokpyinn|
+VBS||Montichiari|
+VBV||Vanua Balavu|
+VBY||Visby|
+VCA||Can Tho|
+VCC||Vacaria|
+VCD||Victoria River|
+VCE||Venezia|
+VCF||Valcheta|
+VCH||Vichadero|
+VCL||Tam Nghĩa|
+VCP||Campinas|
+VCS||Con Dao|
+VCT||Victoria|
+VCV||Victorville|
+VDA||Eilat|
+VDC||Vitória da Conquista|
+VDE||El Hierro Island|
+VDH||Dong Hoi|
+VDI||Vidalia|
+VDM||Viedma / Carmen de Patagones|
+VDO||Van Don|
+VDR||Villa Dolores|
+VDS||Vadsø|
+VDY||Toranagallu|
+VDZ||Valdez|
+VEE||Venetie|
+VEG||Maikwak|
+VEL||Vernal|
+VEO||Severo-Yeniseysk|
+VER||Veracruz|
+VEV||Barakoma|
+VEX||Tioga|
+VEY||Vestmannaeyjar|
+VFA||Victoria Falls|
+VGA||Vijayawada|
+VGD||Vologda|
+VGO||Vigo|
+VGS||General Villegas|
+VGT||Las Vegas|拉斯维加斯
+VGZ||Villa Garzón|
+VHC||Saurimo|
+VHM||Vilhelmina|
+VHN||Van Horn|
+VHV||Verkhnevilyuisk|
+VHY||Charmeil, Allier|
+VHZ||Vahitahi|
+VIA||Videira|
+VIE|维也纳|Vienna|维也纳
+VIG||El Vigía|
+VIH||Vichy|
+VII||Vinh|
+VIJ||Spanish Town|
+VIL||Dakhla|
+VIN||Vinnitsa|
+VIP||Payerne|
+VIQ||Viqueque|
+VIR||Durban|
+VIS||Visalia|
+VIT||Alava|
+VIU||Viru|
+VIV||Vivigani|
+VIX||Vitória|
+VIY||Vélizy-Villacoublay, Yvelines|
+VJB||Xai-Xai|
+VJI||Abingdon|
+VJQ||Gurue|
+VKG||Rach Gia|
+VKO||Moscow|莫斯科
+VKS||Vicksburg|
+VKT||Vorkuta|
+VKV||Arkhangelsk|
+VLA||Vandalia|
+VLC||Valencia|
+VLD||Valdosta|
+VLE||Grand Canyon|
+VLG||Villa Gesell|
+VLI||Port Vila|
+VLL||Valladolid|
+VLM||Villamontes|
+VLN||Valencia|
+VLP||Vila Rica|
+VLR||Vallenar|
+VLS||Epi Island|
+VLU||Velikiye Luki|
+VLV||Valera|
+VLY||Angelsey|
+VME||Villa Mercedes|
+VMI||Puerto Vallemi|
+VMU||Baimuru|
+VNA||Salavan|
+VNC||Venice|
+VND||Vangaindrano|
+VNE||Vannes/Meucon|
+VNO||Vilnius|
+VNS||Varanasi|
+VNT||Ventspils|
+VNX||Vilanculo|
+VNY||Van Nuys|
+VOD||Vodochody|
+VOG||Volgograd|
+VOH||Vohemar|
+VOI||Voinjama|
+VOK||Camp Douglas|
+VOL||Nea Anchialos|
+VOT||Votuporanga|
+VOZ||Voronezh|
+VPE||Ngiva|
+VPG||Kikambala|
+VPN||Vopnafjörður|
+VPS||Valparaiso|
+VPY||Chimoio|
+VPZ||Valparaiso|
+VQQ||Jacksonville|
+VQS||Vieques|
+VRA||Matanzas|
+VRB||Vero Beach|
+VRC||Virac|
+VRE||Vredendal|
+VRI||Varandey|
+VRK||Varkaus / Joroinen|
+VRL||Vila Real|
+VRN||Caselle|
+VRO||Santa Marta|
+VRS||Versailles|
+VRU||Vryburg|
+VRZ||Lavras|
+VSA||Villahermosa|
+VSE||Viseu|
+VSF||North Springfield|
+VST||Stockholm / Västerås|
+VSV||Shravasti|
+VTB||Vitebsk|
+VTE|万象|Vientiane|
+VTF||Vatulele|
+VTG||Vũng Tàu|
+VTM||Beersheba|
+VTN||Valentine|
+VTU||Las Tunas|
+VTZ||Visakhapatnam|
+VUP||Valledupar|
+VUS||Velikiy Ustyug|
+VUU||Liwonde National Park|
+VVB||Mahanoro|
+VVC||Villavicencio|
+VVI||Santa Cruz|
+VVK||Västervik|
+VVN||Las Malvinas|
+VVO||Artyom|
+VVZ||Illizi|
+VXC||Lichinga|
+VXE||São Pedro|
+VXO||Växjö|
+VYD||Vryheid|
+VYI||Vilyuisk|
+VYS||Peru|
+WAA||Wales|
+WAD||Andriamena|
+WAE||Wadi Al Dawasir|
+WAF||Waana|
+WAG||Wanganui|
+WAH||Wahpeton|
+WAI||Antsohihy|
+WAJ||Wavoi Falls|
+WAK||Ankazoabo|
+WAL||Wallops Island|
+WAM||Ambatondrazaka|
+WAO||Wabo|
+WAP||Palena|
+WAQ||Antsalova|
+WAT||Waterford|
+WAU||Wauchope|
+WAW|华沙|Warsaw|华沙
+WAX||Zuwarah|
+WAY||Waynesburg|
+WBA||Wahai|
+WBB||Stebbins|
+WBC||Wapolu|
+WBD||Befandriana|
+WBE||Bealanana|
+WBG||Jagel|
+WBK||West Branch|
+WBM||Wapenamanda|
+WBO||Beroroha|
+WBQ||Beaver|
+WBR||Big Rapids|
+WBU||Boulder|
+WBW||Wilkes-Barre|
+WCA||Castro|
+WCD||Cundeelee|
+WCH||Chaitén|
+WCR||Chandalar Lake|
+WDA||Ain District|
+WDB||Weda|
+WDG||Enid|
+WDH||Windhoek|
+WDN||Eastsound|
+WDR||Winder|
+WDS||Shiyan|十堰武当山
+WEA||Weatherford|
+WED||Wedau|
+WEF|潍坊|Weifang|潍坊南苑
+WEH||Weihai|威海大水泊
+WEI||Weipa|
+WEL||Welkom|
+WEP||Weam|
+WET||Tigi|
+WFB||Ketchikan|
+WFI||Fianarantsoa|
+WFK||Frenchville|
+WGA||Forest Hill|
+WGB||Bahawalnagar|
+WGC||Warangal|
+WGN||Shaoyang|邵阳武冈
+WGO||Winchester|
+WGP||Waingapu-Sumba Island|
+WGT||Laceby|
+WHA||Wuhu|
+WHD||Hyder|
+WHF||Wadi Halfa|
+WHK||Whakatāne|
+WHL||Welshpool|
+WHN||Wuhan|
+WHP||Pacoima|洛杉矶
+WHS||Whalsay, Shetlands|
+WHT||Wharton|
+WHU||Wuhu|
+WIB||Vernon|
+WIC||Wick|
+WIE||Wiesbaden|
+WIK||Waiheke Island|
+WIL||Nairobi|内罗毕
+WIR||Wairoa|
+WIU||Garove Island|
+WJA||Woja|
+WJF||Lancaster|
+WJR||Wajir|
+WJU||Wonju|
+WKA||Wanaka|
+WKF||Pretoria|
+WKI||Hwange|
+WKJ||Wakkanai|
+WKK||Aleknagik|
+WKN||Wakunai|
+WKR||Walkers Cay|
+WLA||Eighty Mile Beach|
+WLD||Winfield / Arkansas City|
+WLG||Wellington|惠灵顿
+WLH||Walaha|
+WLK||Selawik|
+WLR||Loring|
+WLS||Wallis Island|
+WLU||Puri|
+WLW||Willows|
+WMA||Mandritsara|
+WMC||Winnemucca|
+WMD||Mandabe|
+WMH||Mountain Home|
+WMI||Nowy Dwór Mazowiecki|华沙
+WMK||Meyers Chuck|
+WML||Malaimbandy|
+WMN||Maroantsetra|
+WMO||White Mountain|
+WMP||Mampikony|
+WMR||Mananara Nord|
+WMT||Zunyi|
+WMX||Wamena|
+WNA||Napakiak|
+WND||Laverton|
+WNH||Wenshan|
+WNI||Wangi-wangi Island|
+WNN||Wunnumin Lake|
+WNP||Naga|
+WNR||Windorah|
+WNS||Nawabashah|
+WNU||Wanuma|
+WNZ|温州|Wenzhou|温州龙湾
+WOA||Wonenara|
+WOE||Hoogerheide|
+WOK||Uonquén|
+WOL||Albion Park Rail|
+WON||Wondoola|
+WOS||Wonsan|
+WOT||Wang'an|
+WOW||Willow|
+WPA||Puerto Aysén|
+WPB||Port Bergé|
+WPC||Pincher Creek|
+WPK||Wrotham Park|
+WPL||Powell River|
+WPM||Wipim|
+WPO||Paonia|
+WPR||Porvenir|
+WPU||Puerto Williams|
+WRA||Warder|
+WRB||Warner Robins|
+WRE||Whangarei|
+WRG||Wrangell|
+WRH||Orku|
+WRI||Wrightstown|
+WRL||Worland|
+WRN||Windarling Mine|
+WRO||Wrocław|
+WRT||Warton|
+WRY||Westray, Orkney Islands|
+WRZ||Weerawila|
+WSA||Wasua|
+WSB||Steamboat Bay|
+WSF||Cape Sarichef|
+WSG||Washington|
+WSH||Shirley|
+WSI||Sydney|
+WSK||Wushan|
+WSM||Wiseman|
+WSN||South Naknek|
+WSO||Washabo|
+WSP||Waspam|
+WSR||Wasior|
+WST||Westerly|
+WSU||Wasu|
+WSX||West Sound|
+WSY||Shute Harbour|
+WSZ||Westport|
+WTA||Tambohorano|
+WTB||Toowoomba|
+WTD||West End|
+WTE||Wotje|
+WTK||Noatak|
+WTL||Tuntutuliak|
+WTN||Lincoln, Lincolnshire|
+WTO||Wotho Island|
+WTP||Fatima Mission|
+WTR||Whiteriver|
+WTS||Tsiroanomandidy|
+WTT||Wantoat|
+WTZ||Whitianga|
+WUA||Wuhai|乌海
+WUG||Wau|
+WUH|武汉|Wuhan|武汉天河
+WUI||Murrin Murrin|
+WUM||Wasum|
+WUS||Wuyishan|
+WUT||Xinzhou|忻州五台山
+WUU||Wau|
+WUV||Wuvulu Island|
+WUX||Wuxi|苏南硕放
+WUZ||Tangbu|梧州西江
+WVB||Walvis Bay|
+WVI||Watsonville|
+WVK||Manakara|
+WVL||Waterville|
+WVN||Wilhelmshaven|
+WWA||Wasilla|
+WWD||Wildwood|
+WWI||Woodie Woodie|
+WWK||Wewak|
+WWP||Whale Pass|
+WWR||Woodward|
+WWT||Mertarvik|
+WWY||West Wyalong|
+WXN|万州|Wanzhou|万州五桥
+WYA||Whyalla|
+WYB||Yes Bay|
+WYE||Yengema|
+WYS||West Yellowstone|
+WZA||Wa|
+WZQ||Urad Middle Banner|
+XAI||Xinyang|
+XAL||Álamos|
+XAP||Chapecó|
+XAR||Aribinda|
+XAU||Saül|
+XBB||Blubber Bay|
+XBE||Bearskin Lake|
+XBG||Bogande|
+XBJ||Birjand|
+XBN||Biniguni|
+XBO||Boulsa|
+XBR||Brockville|
+XCH||Flying Fish Cove|
+XCL||Cluff Lake|
+XCM||Chatham-Kent|
+XCO||Colac Otway Shire|
+XCR||Chalons en Champagne|
+XDE||Diebougou|
+XDJ||Djibo|
+XEN||Huludao|
+XES||Lake Geneva|
+XFN||Xiangyang|襄阳刘集
+XFT||Big Pine Key, Florida|
+XFW||Hamburg|
+XGA||Gaoua|
+XGG||Gorom-Gorom|
+XGN||Xangongo|
+XGR||Kangiqsualujjuaq|
+XIC||Liangshan|西昌青山
+XIE||Xienglom|
+XIG||Xinguara|
+XIJ||Ahmed Al Jaber AB|
+XIL||Xilinhot|锡林浩特
+XIN||Meizhou|
+XIY|西安|Xi'an|西安咸阳
+XJD||Ar Rayyan|多哈
+XJM||Mangla|
+XKA||Kantchari|
+XKH||Xieng Khouang|
+XKS||Kasabonika|
+XKY||Kaya|
+XLB||Lac Brochet|
+XLS||Saint Louis|
+XLU||Leo|
+XMA||Maramag|
+XMD||Madison|
+XMG||Mahendranagar|
+XMI||Masasi|
+XMN|厦门|Xiamen|厦门高崎
+XMP||Macmillan Pass|
+XMS||Macas|
+XMY||Yam Island|
+XNA||Fayetteville/Springdale/Rogers|
+XNH||Nasiriyah|
+XNN|西宁|Haidong|西宁曹家堡
+XNT||Xingtai|
+XNU||Nouna|
+XPA||Pama|
+XPK||Pukatawagan|
+XPL||Palmerola|
+XPP||Poplar River|
+XPR||Pine Ridge|
+XQP||Quepos|
+XQU||Qualicum Beach|
+XRH||Richmond|
+XRQ||New Barag Right Banner|
+XRR||Ross River|
+XRY||Jerez de la Frontera|
+XSB||Sir Bani Yas|
+XSC||South Caicos|
+XSD||Tonopah|
+XSE||Sebba|
+XSI||South Indian Lake|
+XSO||Siocon|
+XSP||Seletar|新加坡
+XTG||Thargomindah|
+XTL||Tadoule Lake|
+XUZ||Xuzhou|徐州观音
+XWA||Williston|
+XYA||Yandina|
+XYE||Ye|
+XYR||Yellow River Mission|
+XZA||Zabré|
+YAA||Anahim Lake|
+YAB||Arctic Bay|
+YAC||Cat Lake|
+YAE||Yartsevo|
+YAG||Fort Frances|
+YAH||La Grande-4|
+YAI||Chillan|
+YAJ||Saturna Island|
+YAK||Yakutat|
+YAL||Alert Bay|
+YAM||Sault Ste Marie|
+YAN||Yangambi|
+YAO||Yaoundé|
+YAP||Yap Island|
+YAQ||Maple Bay|
+YAR||La Grande-3|
+YAS||Yasawa Island|
+YAT||Attawapiskat|
+YAU||Kattiniq|
+YAV||Miners Bay|
+YAX||Angling Lake|
+YAY||St. Anthony|
+YAZ||Tofino|
+YBA||Banff|
+YBB||Kugaaruk|
+YBC||Baie-Comeau|
+YBE||Uranium City|
+YBF||Bamfield|
+YBG||Saguenay|
+YBH||Bull Harbour|
+YBI||Black Tickle|
+YBJ||Baie-Johan-Beetz|
+YBK||Baker Lake|
+YBL||Campbell River|
+YBO||Bob Quinn Lake|
+YBP|宜宾|Yibin|宜宾五粮液
+YBQ||Thetis Island|
+YBR||Brandon|
+YBS||Opapimiskan Lake|
+YBT||Brochet|
+YBV||Berens River|
+YBW||Bedwell Harbour|
+YBX||Blanc-Sablon|
+YBY||Bonnyville|
+YCA||Courtenay|
+YCB||Cambridge Bay|
+YCC||Cornwall|
+YCD||Nanaimo|
+YCE||Huron Park|
+YCF||Cortes Bay|
+YCG||Castlegar|
+YCH||Miramichi|
+YCK||Colville Lake|
+YCL||Charlo|
+YCM||Niagara-on-the-Lake|
+YCN||Cochrane|
+YCO||Kugluktuk|
+YCQ||Chetwynd|
+YCR||Cross Lake|
+YCS||Chesterfield Inlet|
+YCT||Coronation|
+YCU||Yuncheng|运城张孝
+YCW||Chilliwack|
+YCY||Clyde River|
+YCZ||Fairmont Hot Springs|
+YDA||Dawson City|
+YDB||Burwash Landing|
+YDC||Drayton Valley|
+YDF||Deer Lake|
+YDG||Digby|
+YDJ||Hatchet Lake|
+YDL||Dease Lake|
+YDN||Dauphin|
+YDO||Dolbeau-Saint-Felicien|
+YDP||Nain|
+YDQ||Dawson Creek|
+YDT||Delta|
+YDU||Kasba Lake|
+YDV||Bloodvein River|
+YDW||Obre Lake|
+YEB||Echo Bay|
+YEC||Yecheon-ri|
+YEG||Edmonton|
+YEH||Yinchuan|
+YEI||Yenişehir|
+YEK||Arviat|
+YEL||Elliot Lake|
+YEM||Sheguiandah|
+YEN||Estevan|
+YEO||Yeovil, Somerset|
+YER||Fort Severn|
+YES||Yasuj|
+YET||Edson|
+YEU||Eureka|
+YEV||Inuvik|
+YEY||Amos|
+YFA||Fort Albany|
+YFB||Iqaluit|
+YFC||Fredericton|
+YFE||Forestville|
+YFG||Fontanges|
+YFH||Fort Hope|
+YFI||Suncor Energy Site|
+YFJ||Wekweètì|
+YFL||Fort Reliance|
+YFO||Flin Flon|
+YFR||Fort Resolution|
+YFS||Fort Simpson|
+YFX||St. Lewis|
+YGA||Chongqing|
+YGB||Texada|
+YGE||Gorge Harbour|
+YGG||Salt Spring Island|
+YGH||Fort Good Hope|
+YGJ||Yonago|
+YGK||Kingston|
+YGL||La Grande Rivière|
+YGM||Gimli|
+YGN||Broughton Island|
+YGO||Gods Lake Narrows|
+YGP||Gaspé|
+YGQ||Geraldton|
+YGR||Les Îles-de-la-Madeleine|
+YGT||Igloolik|
+YGV||Havre-Saint-Pierre|
+YGW||Kuujjuarapik|
+YGX||Gillam|
+YGZ||Grise Fiord|
+YHA||Port Hope Simpson|
+YHB||Hudson Bay|
+YHC||Hecate Island|
+YHD||Dryden|
+YHE||Hope|
+YHF||Hearst|
+YHG||Charlottetown|
+YHH||Campbell River|
+YHI||Ulukhaktok|
+YHJ||Nanchang|
+YHK||Gjoa Haven|
+YHM||Hamilton|
+YHN||Hornepayne|
+YHO||Hopedale|
+YHP||Poplar Hill|
+YHR||Chevery|
+YHS||Sechelt|
+YHT||Haines Junction|
+YHU||Montréal|蒙特利尔
+YHY||Hay River|
+YHZ||Halifax|
+YIA||Yogyakarta|
+YIB||Atikokan|
+YIC||Yichun|宜春明月山
+YIE||Arxan|阿尔山伊尔施
+YIF||St-Augustin|
+YIG||Stuart Island|
+YIH||Yichang|宜昌三峡
+YIK||Ivujivik|
+YIN|伊宁|Ili|伊宁
+YIO||Pond Inlet|
+YIP||Detroit|底特律
+YIV||Island Lake|
+YIW|义乌|Yiwu/Jinhua|义乌
+YJA||Jasper|
+YJF||Fort Liard|
+YJN||St Jean|
+YJP||Hinton|
+YJS||Samjiyŏn|
+YKA||Kamloops|
+YKC||Collins Bay|
+YKD||Kincardine|
+YKE||Knee Lake|
+YKF||Breslau|
+YKG||Kangirsuk|
+YKH||Yingkou|营口兰旗
+YKJ||Key Lake|
+YKK||Kitkatla|
+YKL||Schefferville|
+YKM||Yakima|
+YKN||Yankton|
+YKO||Hakkari|
+YKQ||Waskaganish|
+YKS||Yakutsk|
+YKT||Klemtu|
+YKU||Chisasibi|
+YKX||Kirkland Lake|
+YKY||Kindersley|
+YLB||Lac La Biche|
+YLC||Kimmirut|
+YLD||Chapleau|
+YLE||Whatì|
+YLG||Yalgoo|
+YLH||Lansdowne House|
+YLI||Ylivieska|
+YLJ||Meadow Lake|
+YLK||Barrie|
+YLL||Lloydminster|
+YLP||Longue-Pointe-de-Mingan|
+YLQ||La Tuque|
+YLR||Leaf Rapids|
+YLS||Lebel-sur-Quévillon|
+YLT||Alert|
+YLV||Yevlakh|
+YLW||Kelowna|
+YLX||Yulin|
+YLY||Langley|
+YMA||Mayo|
+YMB||Merritt|
+YME||Matane|
+YMF||Galiano Island|
+YMG||Manitouwadge|
+YMH||Mary's Harbour|
+YMJ||Moose Jaw|
+YMK||Mys Kamennyi|
+YML||Charlevoix|
+YMM||Fort McMurray|
+YMN||Makkovik|
+YMO||Moosonee|
+YMP||Port McNeill|
+YMS||Yurimaguas|
+YMT||Chibougamau|
+YMU||Mansons Landing|
+YMV||Mary River|
+YMW||Messines|
+YMX||Montréal|蒙特利尔
+YNA||Natashquan|
+YNB||Yanbu|
+YNC||Wemindji|
+YND||Gatineau|
+YNE||Norway House|
+YNG||Youngstown/Warren|
+YNH||Hudson's Hope|
+YNJ|延吉|Yanji|延吉朝阳川
+YNL||Points North Landing|
+YNM||Matagami|
+YNO||North Spirit Lake|
+YNP||Natuashish|
+YNS||Nemiscau|
+YNT|烟台|Yantai|烟台蓬莱
+YNX||Snap Lake Mine|
+YNY||Gonghang-ro|
+YNZ||Yancheng|盐城南洋
+YOA||Ekati|
+YOC||Old Crow|
+YOD||Cold Lake|
+YOE||Donnelly|
+YOG||Ogoki Post|
+YOH||Oxford House|
+YOI||Éléonore Mine|
+YOJ||High Level|
+YOL||Yola|
+YON||Yongphulla|
+YOO||Oshawa|
+YOP||Rainbow Lake|
+YOS||Owen Sound|
+YOW||Ottawa|渥太华
+YPA||Prince Albert|
+YPB||Port Alberni|
+YPC||Paulatuk|
+YPD||Parry Sound|
+YPE||Peace River|
+YPG||Portage la Prairie|
+YPH||Inukjuak|
+YPJ||Aupaluk|
+YPL||Pickle Lake|
+YPM||Pikangikum|
+YPN||Port-Menier|
+YPO||Peawanuck|
+YPQ||Peterborough|
+YPR||Prince Rupert|
+YPS||Port Hawkesbury|
+YPT||Sunshine Coast|
+YPW||Powell River|
+YPX||Puvirnituq|
+YPY||Fort Chipewyan|
+YPZ||Burns Lake|
+YQA||Gravenhurst|
+YQB||Quebec|
+YQC||Quaqtaq|
+YQD||The Pas|
+YQF||Springbrook|
+YQG||Windsor|
+YQH||Watson Lake|
+YQI||Yarmouth|
+YQJ||Quadra Island|
+YQK||Kenora|
+YQL||Lethbridge|
+YQM||Moncton|
+YQN||Nakina|
+YQQ||Comox|
+YQR||Regina|
+YQS||St Thomas|
+YQT||Thunder Bay|
+YQU||Grande Prairie|
+YQV||Yorkton|
+YQW||North Battleford|
+YQX||Gander|
+YQY||Sydney|悉尼
+YQZ||Quesnel|
+YRA||Gamètì|
+YRB||Resolute Bay|
+YRC||Desolation Sound|
+YRD||Kimsquit Valley|
+YRF||Cartwright|
+YRG||Rigolet|
+YRI||Rivière-du-Loup|
+YRJ||Roberval|
+YRL||Red Lake|
+YRM||Rocky Mountain House|
+YRN||Rivers Inlet|
+YRO||Ottawa|渥太华
+YRQ||Trois-Rivières|
+YRR||Big Bay|
+YRS||Red Sucker Lake|
+YRT||Rankin Inlet|
+YRV||Revelstoke|
+YSA||Sable Island|
+YSB||Sudbury|
+YSC||Sherbrooke|
+YSE||Squamish|
+YSF||Stony Rapids|
+YSG||Lutselk'e|
+YSH||Smiths Falls|
+YSI||Frying Pan Island|
+YSJ||Saint John|
+YSK||Sanikiluaq|
+YSL||Saint-Léonard|
+YSM||Fort Smith|
+YSN||Salmon Arm|
+YSO||Postville|
+YSP||Marathon|
+YSQ||Qian Gorlos Mongol Autonomous County|松原查干湖
+YST||St. Theresa Point|
+YSU||Slemon Park|
+YSV||Saglek|
+YSX||Bella Bella|
+YSY||Sachs Harbour|
+YTA||Pembroke|
+YTB||Hartley Bay|
+YTD||Thicket Portage|
+YTE||Kinngait|
+YTF||Alma|
+YTG||Sullivan Bay|
+YTH||Thompson|
+YTL||Big Trout Lake|
+YTM||La Macaza|
+YTP||Tofino|
+YTQ||Tasiujaq|
+YTR||Trenton|
+YTS||Timmins|
+YTT||Tisdale|
+YTW||Hotan|
+YTY|扬州|Yangzhou|扬州泰州
+YTZ||Toronto|多伦多
+YUA||Chuxiong|
+YUB||Tuktoyaktuk|
+YUD||Umiujaq|
+YUK||Kapan|
+YUL|蒙特利尔|Montréal|蒙特利尔
+YUM||Yuma|
+YUS||Yushu|玉树巴塘
+YUT||Repulse Bay|
+YUX||Sanirajak|
+YUY||Rouyn-Noranda|
+YVB||Bonaventure|
+YVC||La Ronge|
+YVD||Yeva|
+YVE||Vernon|
+YVG||Vermilion|
+YVM||Qikiqtarjuaq|
+YVO||Val-d'Or|
+YVP||Kuujjuaq|
+YVQ||Norman Wells|
+YVR|温哥华|Vancouver|温哥华
+YVT||Buffalo Narrows|
+YVV||Wiarton|
+YVZ||Deer Lake|
+YWB||Kangiqsujuaq|
+YWG||Winnipeg|
+YWH||Victoria|
+YWJ||Déline|
+YWK||Wabush|
+YWL||Williams Lake|
+YWM||Williams Harbour|
+YWP||Webequie|
+YWQ||Chutes-des-Passes|
+YWR||White River|
+YWS||Whistler|
+YWY||Wrigley|
+YXC||Cranbrook|
+YXE||Saskatoon|
+YXH||Medicine Hat|
+YXJ||Fort Saint John|
+YXK||Rimouski|
+YXL||Sioux Lookout|
+YXN||Whale Cove|
+YXP||Pangnirtung|
+YXQ||Beaver Creek|
+YXR||Earlton|
+YXS||Prince George|
+YXT||Terrace|
+YXU||London|伦敦
+YXX||Abbotsford|
+YXY||Whitehorse|
+YXZ||Wawa|
+YYA||Yueyang|
+YYB||North Bay|
+YYC||Calgary|卡尔加里
+YYD||Smithers|
+YYE||Fort Nelson|
+YYF||Penticton|
+YYG||Charlottetown|
+YYH||Taloyoak|
+YYJ||Victoria|
+YYL||Lynn Lake|
+YYM||Cowley|
+YYN||Swift Current|
+YYQ||Churchill|
+YYR||Goose Bay|
+YYT||St. John's|
+YYU||Kapuskasing|
+YYW||Armstrong|
+YYY||Mont-Joli|
+YYZ|多伦多|Toronto|多伦多
+YZA||Cache Creek|
+YZE||Gore Bay|
+YZF||Yellowknife|
+YZG||Salluit|
+YZH||Slave Lake|
+YZP||Sandspit|
+YZR||Sarnia|
+YZS||Coral Harbour|
+YZT||Port Hardy|
+YZU||Whitecourt|
+YZV||Sept-Îles|
+YZW||Teslin|
+YZX||Greenwood|
+YZY||Zhangye|张掖甘州
+YZZ||Trail|
+ZAC||York Landing|
+ZAD||Zadar|
+ZAG||Velika Gorica|
+ZAH||Zahedan|
+ZAL||Valdivia|
+ZAM||Zamboanga|
+ZAO||Cahors|
+ZAR||Zaria|
+ZAT|昭通|Zhaotong|
+ZAZ||Zaragoza|
+ZBE||Dolní Benešov|
+ZBF||South Tetagouche|
+ZBL||Biloela|
+ZBM||Bromont|
+ZBO||Bowen|
+ZBR||Konarak|
+ZBY||Sainyabuli|
+ZCL||Zacatecas|
+ZCO||Temuco|
+ZDY||Delma Island|
+ZEC||Secunda|
+ZEG||Senggo-Papua Island|
+ZEL||Bella Bella|
+ZEM||Eastmain River|
+ZEN||Zenag|
+ZER||Ziro|
+ZFA||Faro|
+ZFD||Fond-du-Lac|
+ZFL||Zhaosu|
+ZFM||Fort Mcpherson|
+ZFN||Tulita|
+ZFW||Fairview|
+ZGF||Grand Forks|
+ZGI||Gods River|
+ZGM||Ngoma|
+ZGN||Zhongshan|
+ZGR||Little Grand Rapids|
+ZGS||Le Golfe-du-Saint-Laurent|
+ZGU||Gaua Island|
+ZHA||Zhanjiang|湛江吴川
+ZHM||Shamshernagar|
+ZHP||High Prairie|
+ZHY||Zhongwei|中卫沙坡头
+ZIA||Moscow|
+ZIC||Victoria|
+ZIG||Ziguinchor|
+ZIH||Ixtapa|
+ZIS||Zintan|
+ZIX||Zhigansk|
+ZJG||Jenpeg|
+ZJN||Swan River|
+ZKB||Kasaba Bay|
+ZKE||Kashechewan|
+ZKG||Côte-Nord-du-Golfe-du-Saint-Laurent|
+ZKL||Zigong|
+ZKP||Zyryanka|
+ZLO||Manzanillo|
+ZLR||Linares|
+ZLT||La Tabatière|
+ZLX||Zalingei|
+ZMD||Sena Madureira|
+ZMH||108 Mile|
+ZMM||Zamora|
+ZMT||Masset|
+ZNA||Nanaimo|
+ZNC||Nyac|
+ZND||Zinder|
+ZNE||Newman|
+ZNU||Namu|
+ZNZ||Zanzibar|
+ZOF||Ocean Falls|
+ZOS||Osorno|
+ZPB||Sachigo Lake|
+ZPC||Pucon|
+ZPH||Zephyrhills|
+ZPO||Pinehouse Lake|
+ZQN||Queenstown|
+ZQS||Queen Charlotte|
+ZQW||Zweibrücken|
+ZQZ||Zhangjiakou|张家口宁远
+ZRH|苏黎世|Zurich|苏黎世
+ZRI||Serui|
+ZRJ||Round Lake|
+ZRM||Sarmi|
+ZSA||San Salvador|
+ZSE||Saint-Pierre|
+ZSJ||Sandy Lake|
+ZSS||Sassandra|
+ZST||Stewart|
+ZSW||Prince Rupert|
+ZTA||Tureia|
+ZTB||Tête-à-la-Baleine|
+ZTH||Zakynthos|
+ZTM||Shamattawa|
+ZTR||Zhytomyr|
+ZTS||Tahsis|
+ZTU||Zaqatala|
+ZUC||Ignace|
+ZUD||Ancud|
+ZUH|珠海|Zhuhai|珠海金湾
+ZUL||Zilfi|
+ZUM||Churchill Falls|
+ZVA||Miandrivazo|
+ZVG||Springvale|
+ZWL||Wollaston Lake|
+ZXT||Zabrat|
+ZYI||Zunyi|遵义新舟
+ZYL||Sylhet|
+ZZE||Zangilan|
+ZZO||Tymovskoye|
+ZZU||Mzuzu|
+ZZV||Zanesville|
