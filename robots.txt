@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /app/*.apk
+
+# 站点地图
+Sitemap: https://jidiandian.top/sitemap.xml
