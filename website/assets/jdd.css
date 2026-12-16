@@ -1008,6 +1008,79 @@ h1,h2,h3,h4,p{margin:0;text-wrap:pretty}
 .plat .st.beta{background:var(--orange-soft);color:var(--orange-ink)}
 .plat p{font-size:11.5px;line-height:1.7;color:var(--ink3)}
 
+/* ── 精简版式：放大正文、放松留白、减少小字 ───────────────── */
+.sec{padding:96px 0}
+.h2{font-size:clamp(26px,3.2vw,40px);line-height:1.24}
+.lead{margin-top:14px;max-width:38em;font-size:15px;line-height:1.8}
+.hero h1{font-size:clamp(34px,4.8vw,56px)}
+.hero-lead{margin-top:18px;max-width:32em;font-size:clamp(14px,1.25vw,16px);line-height:1.8}
+.eyebrow{font-size:11.5px;letter-spacing:.02em;font-weight:500}
+.eyebrow .light{letter-spacing:.02em}
+.hero-assure{gap:24px;margin-top:22px;font-size:12.5px;letter-spacing:.01em;color:var(--ink2)}
+.hero-assure svg{width:13px;height:13px}
+.node-in{padding:7px 15px 7px 7px}
+.node-in b{font-size:13px}
+.stats-grid{padding:52px 0}
+.stat i{margin-top:12px;font-size:12px;letter-spacing:.01em;color:var(--ink2)}
+.sec-link{font-size:13px}
+.studio{padding:28px 24px 24px;min-height:0}
+.st-ico{margin:0 0 16px}
+.studio h3{font-size:17px}
+.studio p{margin-top:9px;font-size:13.5px;line-height:1.75;flex:none}
+.tchips{margin-top:16px}
+.tchip{font-size:11px;padding:4px 10px}
+.mods{margin-top:44px}
+.mods.three{grid-template-columns:repeat(3,1fr);gap:16px}
+.mod{padding:26px 24px;min-height:0}
+.mod-ico{margin:0 0 16px}
+.mod h3{font-size:17px}
+.mod p{margin-top:9px;font-size:13.5px;line-height:1.75;flex:none}
+.stack-item{padding:26px 0}
+.stack-item .s-no{font-size:12px}
+.stack-item b{font-size:15px}
+.stack-item p{margin-top:7px;font-size:13.5px;line-height:1.8}
+.leave-box{padding:20px 22px}
+.leave-box h4{font-size:12.5px;letter-spacing:.01em}
+.leave-box li{font-size:12.5px;line-height:1.75}
+.fine{font-size:12px;line-height:1.7}
+.mech{padding:24px 26px}
+.mech b{font-size:15px}
+.mech p{margin-top:7px;font-size:13px;line-height:1.75}
+.dl-panel{padding:56px}
+.dl-badge{font-size:11.5px}
+.dl-line{font-size:11.5px}
+.dl-groups{margin-top:34px;gap:16px}
+.dl-group{padding:22px}
+.dl-group h3{font-size:12.5px;letter-spacing:.02em;color:var(--ink2);margin-bottom:12px}
+.dl-group h3 svg{width:16px;height:16px}
+.dl-item{padding:12px}
+.dl-item .di-ico{width:32px;height:32px}
+.dl-item .di-txt b{font-size:14px}
+.dl-item .di-txt i{font-size:12px;margin-top:2px}
+.dl-item .di-act{font-size:11.5px}
+.dl-ios-note{padding:20px 22px}
+.dl-ios-note b{font-size:14px}
+.dl-ios-note p{font-size:13px;line-height:1.8}
+.dl-note{padding-top:24px;margin-top:28px}
+.dl-note h4{font-size:12.5px;letter-spacing:.02em;margin-bottom:12px}
+.dl-note li{font-size:13px;line-height:1.75}
+.credit-group summary{font-size:13.5px}
+.credit-group summary .cg-count{font-size:11px}
+.credit-list .cl-h b{font-size:13px}
+.credit-list .cl-h i{font-size:10.5px}
+.credit-list span{font-size:12.5px;line-height:1.75}
+.license-note{font-size:12.5px;line-height:1.8}
+.creator .lead{max-width:36em}
+.creator-card .cc-role{font-size:12px;letter-spacing:.01em}
+.creator-card .cc-quote{font-size:13px}
+.socials a{font-size:13px;height:38px}
+.foot-brand b{font-size:15px}
+.foot-brand i{font-size:12px}
+.foot-col b{font-size:11.5px;letter-spacing:.02em;color:var(--ink2)}
+.foot-col a{font-size:13px;padding:5px 0}
+.foot-note{font-size:12px;line-height:1.8}
+.foot-base{font-size:11.5px;letter-spacing:.01em}
+
 /* ── 响应式 ───────────────────────────────────────────────── */
 @media (max-width:1180px){
   .mods{grid-template-columns:repeat(2,1fr)}
@@ -1045,7 +1118,7 @@ h1,h2,h3,h4,p{margin:0;text-wrap:pretty}
   .dl-note{grid-template-columns:1fr;gap:18px}
   .dl-ios-note{padding:16px;gap:12px}
   .credits{grid-template-columns:1fr}
-  .mods{grid-template-columns:1fr;gap:10px}
+  .mods,.mods.three{grid-template-columns:1fr;gap:10px}
   .mod{min-height:0}
   .studios{grid-template-columns:1fr;gap:10px}
   .studio{min-height:0;padding:20px 18px}
@@ -1069,7 +1142,7 @@ h1,h2,h3,h4,p{margin:0;text-wrap:pretty}
   .node-in svg{width:17px;height:17px;padding:3px;border-radius:6px}
   .node-in .n-sub{display:none}
   .core-badge b{font-size:9px}
-  .hero-lead{font-size:12.5px}
+  .hero-lead{font-size:14px}
   .site-foot{margin-top:60px}
   .foot-cols{gap:34px}
 }
