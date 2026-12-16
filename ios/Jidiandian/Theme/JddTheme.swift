@@ -38,9 +38,9 @@ struct JddPalette {
     let line2: Color
     let line3: Color
 
-    let blue: Color
-    let blueDeep: Color
-    let blueSoft: Color
+    var blue: Color
+    var blueDeep: Color
+    var blueSoft: Color
 
     let orange: Color
     let orangeDeep: Color
@@ -133,7 +133,48 @@ struct JddPalette {
     )
 
     static func of(_ scheme: ColorScheme) -> JddPalette {
-        scheme == .dark ? .dark : .light
+        let base: JddPalette = scheme == .dark ? .dark : .light
+        guard let seed = JddColorSeed.seed(for: JddRuntime.colorMode) else { return base }
+        var p = base
+        let dark = scheme == .dark
+        // 与安卓 jddSeedScheme 同口径推导主色槽：浅色 primary = seed，深色抬亮 42%
+        let primary = dark ? JddColorSeed.mix(seed, 0xFFFFFF, 0.42) : seed
+        p.blue = Color(hex: primary)
+        p.blueDeep = Color(hex: dark ? JddColorSeed.mix(seed, 0xFFFFFF, 0.30) : JddColorSeed.mix(seed, 0x000000, 0.16))
+        p.blueSoft = Color(hex: dark ? JddColorSeed.mix(seed, 0x000000, 0.55) : JddColorSeed.mix(seed, 0xFFFFFF, 0.80))
+        return p
+    }
+}
+
+/// 运行时外观状态：由 AppSettings 写入，供调色板与字号即时读取。
+enum JddRuntime {
+    static var colorMode: String = "dynamic"
+    static var fontScale: Double = 1.0
+}
+
+/// 主题色种子（与安卓 `JddColorOptions` 一一对应）。
+enum JddColorSeed {
+    static let options: [(key: String, label: String, seed: UInt32?)] = [
+        ("dynamic", "系统", nil),
+        ("blue", "蓝", 0x2E6FD6),
+        ("teal", "青", 0x1F9AA8),
+        ("green", "绿", 0x2E9E6B),
+        ("purple", "紫", 0x7A5AF8),
+        ("pink", "粉", 0xD6456F),
+        ("orange", "橙", 0xE07A2F)
+    ]
+
+    static func seed(for key: String) -> UInt32? {
+        options.first { $0.key == key }?.seed
+    }
+
+    static func mix(_ a: UInt32, _ b: UInt32, _ t: Double) -> UInt32 {
+        let ar = Double((a >> 16) & 0xFF), ag = Double((a >> 8) & 0xFF), ab = Double(a & 0xFF)
+        let br = Double((b >> 16) & 0xFF), bg = Double((b >> 8) & 0xFF), bb = Double(b & 0xFF)
+        let r = UInt32((ar + (br - ar) * t).rounded())
+        let g = UInt32((ag + (bg - ag) * t).rounded())
+        let bl = UInt32((ab + (bb - ab) * t).rounded())
+        return (r << 16) | (g << 8) | bl
     }
 }
 
@@ -141,33 +182,36 @@ struct JddPalette {
 
 /// 与安卓 `JddType` 同一套语义：标题一律 600，正文与辅助一律 400。
 enum JddFont {
+    /// 全局字号倍率（由「界面与显示 → 字体大小」90/100/112/124% 写入）。
+    static var scale: CGFloat { CGFloat(JddRuntime.fontScale) }
+
     /// 一级页标题：24 / Medium（M3 headlineSmall 尺度）。
-    static let pageTitle = Font.system(size: 24, weight: .medium)
+    static var pageTitle: Font { .system(size: 24 * scale, weight: .medium) }
     /// 二级页标题 / 分区标题：17 / 600。
-    static let sectionTitle = Font.system(size: 17, weight: .semibold)
-    static let detailTitle = Font.system(size: 17, weight: .semibold)
+    static var sectionTitle: Font { .system(size: 17 * scale, weight: .semibold) }
+    static var detailTitle: Font { .system(size: 17 * scale, weight: .semibold) }
     /// 卡标题 / 行标题：14 / 600。
-    static let cardTitle = Font.system(size: 14, weight: .semibold)
+    static var cardTitle: Font { .system(size: 14 * scale, weight: .semibold) }
     /// 分组小标题：12 / 600，字距 .06em。
-    static let groupTitle = Font.system(size: 12, weight: .semibold)
+    static var groupTitle: Font { .system(size: 12 * scale, weight: .semibold) }
     /// 分组右侧小注：10 / 600，字距 .16em。
-    static let eyebrow = Font.system(size: 10, weight: .semibold)
+    static var eyebrow: Font { .system(size: 10 * scale, weight: .semibold) }
     /// 正文：14 / 400；小正文：12 / 400；辅助：10 / 400。
-    static let body = Font.system(size: 14)
-    static let bodySm = Font.system(size: 12)
-    static let caption = Font.system(size: 10)
+    static var body: Font { .system(size: 14 * scale) }
+    static var bodySm: Font { .system(size: 12 * scale) }
+    static var caption: Font { .system(size: 10 * scale) }
     /// 数值：17 / 600。
-    static let value = Font.system(size: 17, weight: .semibold)
+    static var value: Font { .system(size: 17 * scale, weight: .semibold) }
     /// 按钮文字：12 / 600，字距 .08em。
-    static let button = Font.system(size: 12, weight: .semibold)
+    static var button: Font { .system(size: 12 * scale, weight: .semibold) }
 
     // 旧名保留，供早期文件直接引用
-    static let display = Font.system(size: 26, weight: .semibold)
-    static let title = Font.system(size: 17, weight: .semibold)
-    static let row = Font.system(size: 14, weight: .semibold)
-    static let bodySemi = Font.system(size: 14, weight: .semibold)
-    static let micro = Font.system(size: 10, weight: .semibold)
-    static let statNumber = Font.system(size: 26, weight: .semibold)
+    static var display: Font { .system(size: 26 * scale, weight: .semibold) }
+    static var title: Font { .system(size: 17 * scale, weight: .semibold) }
+    static var row: Font { .system(size: 14 * scale, weight: .semibold) }
+    static var bodySemi: Font { .system(size: 14 * scale, weight: .semibold) }
+    static var micro: Font { .system(size: 10 * scale, weight: .semibold) }
+    static var statNumber: Font { .system(size: 26 * scale, weight: .semibold) }
 }
 
 // MARK: - 尺度

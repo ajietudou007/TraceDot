@@ -31,7 +31,7 @@ Write-Host ("同步：{0}" -f $Source)
 Write-Host ("    → {0}" -f $Target)
 
 # /MIR 镜像：删掉仓库里多出来的旧文件，避免已删代码留在 CI 里继续编译
-$null = robocopy $Source $Target /MIR /NFL /NDL /NJH /NJS /NP /XD build build-release artifacts .git
+$null = robocopy $Source $Target /MIR /NFL /NDL /NJH /NJS /NP /XD build build-release artifacts .git 发布产物 /XF *.zip
 if ($LASTEXITCODE -ge 8) {
     Write-Host "robocopy 失败（exit $LASTEXITCODE）" -ForegroundColor Red
     exit 1

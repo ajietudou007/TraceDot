@@ -588,6 +588,25 @@ h1,h2,h3,h4,p{margin:0;text-wrap:pretty}
   font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;
   background:var(--surface2);padding:1px 5px;border-radius:4px;color:var(--ink);
 }
+.dl-group.ios{
+  background:linear-gradient(180deg,#F7FAFF,#fff 72%);
+  border-color:rgba(46,127,242,.24);
+}
+.dl-ios-note{
+  position:relative;margin-top:22px;padding:18px 20px;border-radius:var(--r4);
+  display:flex;align-items:flex-start;gap:14px;
+  background:linear-gradient(180deg,#FFF8F2,#fff);border:1px solid rgba(255,122,26,.30);
+  box-shadow:0 10px 26px -22px rgba(200,90,16,.55);
+}
+.dl-ios-note .din-ico{
+  width:36px;height:36px;border-radius:10px;flex:none;display:grid;place-items:center;
+  background:var(--orange-soft);color:var(--orange-ink);
+}
+.dl-ios-note .din-ico svg{width:17px;height:17px}
+.dl-ios-note b{display:block;font-size:13px;font-weight:600;color:var(--ink);margin-bottom:5px}
+.dl-ios-note p{margin:0;font-size:12px;line-height:1.8;color:var(--ink2)}
+.dl-ios-note a{color:var(--blue-deep);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.dl-ios-note a:hover{color:var(--orange-deep)}
 
 /* 致谢 */
 .credits{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:40px}
@@ -978,7 +997,7 @@ h1,h2,h3,h4,p{margin:0;text-wrap:pretty}
 }
 
 /* ── 平台矩阵 ─────────────────────────────────────────────── */
-.plat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}
+.plat-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:40px}
 .plat{
   background:#fff;border:1px solid var(--line2);border-radius:var(--r3);
   padding:18px;display:flex;flex-direction:column;gap:6px;box-shadow:var(--e1);
@@ -1024,6 +1043,7 @@ h1,h2,h3,h4,p{margin:0;text-wrap:pretty}
   .dl-groups{grid-template-columns:1fr}
   .dl-group.span2{grid-column:auto;display:flex}
   .dl-note{grid-template-columns:1fr;gap:18px}
+  .dl-ios-note{padding:16px;gap:12px}
   .credits{grid-template-columns:1fr}
   .mods{grid-template-columns:1fr;gap:10px}
   .mod{min-height:0}

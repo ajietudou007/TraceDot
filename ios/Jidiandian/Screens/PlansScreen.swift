@@ -1,12 +1,13 @@
 import SwiftUI
 
 /// 旅行计划（原型 S04）：页头 + 计划卡列表 + 空态示范需求。
-/// AI 规划与详情编辑在下一批次接入（供应商配置、流式返回、行程落库）。
+/// 「开始规划」直接进入已实现的 AI 规划页（AiPlanView），生成后落库并跳到计划详情。
 struct PlansScreen: View {
 
     @EnvironmentObject private var app: AppState
     @Environment(\.colorScheme) private var scheme
-    @State private var pendingNote = false
+    @State private var showAiPlan = false
+    @State private var aiInitialNeed = ""
 
     /// 原型 AI_EXAMPLES：空态里可直接点开的示范需求。
     private let examples = [
@@ -22,7 +23,10 @@ struct PlansScreen: View {
                 HStack(alignment: .top, spacing: 12) {
                     JddPageHeader(title: "旅行计划", subtitle: "\(app.plans.plans.count) 份计划 · 智能协助排程")
                     if !app.plans.plans.isEmpty {
-                        Button { pendingNote = true } label: {
+                        Button {
+                            aiInitialNeed = ""
+                            showAiPlan = true
+                        } label: {
                             Image(systemName: JddIcon.plus)
                                 .font(.system(size: 18, weight: .semibold))
                                 .foregroundColor(.white)
@@ -57,10 +61,16 @@ struct PlansScreen: View {
         }
         .scrollIndicators(.hidden)
         .background(JddPageBackground(scheme: scheme))
-        .alert("AI 规划行程", isPresented: $pendingNote) {
-            Button("好", role: .cancel) {}
-        } message: {
-            Text("AI 供应商配置与流式排程在下一批次接入，接入后这里直接生成可改的草稿。")
+        .fullScreenCover(isPresented: $showAiPlan) {
+            AiPlanView(
+                onBack: { showAiPlan = false },
+                initialNeed: aiInitialNeed,
+                onSaved: { id in
+                    showAiPlan = false
+                    app.push(.planDetail(id))
+                }
+            )
+            .environmentObject(app)
         }
     }
 
@@ -88,7 +98,10 @@ struct PlansScreen: View {
                 .foregroundColor(c.text2)
                 .padding(.top, 8)
 
-            Button { pendingNote = true } label: {
+            Button {
+                aiInitialNeed = ""
+                showAiPlan = true
+            } label: {
                 HStack(spacing: 6) {
                     Image(systemName: JddIcon.plus).font(.system(size: 13, weight: .semibold))
                     Text("用 AI 规划行程").font(JddFont.button).kerning(0.96)
@@ -108,8 +121,12 @@ struct PlansScreen: View {
                 .padding(.top, 28)
                 .padding(.bottom, 6)
 
-            ForEach(Array(examples.enumerated()), id: \.offset) { index, text in
-                Button { pendingNote = true } label: {
+            ForEach(examples.indices, id: \.self) { index in
+                let text = examples[index]
+                Button {
+                    aiInitialNeed = text
+                    showAiPlan = true
+                } label: {
                     HStack(spacing: 10) {
                         Text(text)
                             .font(JddFont.bodySm)

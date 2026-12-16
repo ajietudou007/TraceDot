@@ -32,10 +32,11 @@ function Add-Warn([string]$msg) { $script:warns.Add($msg) }
 # ---------- 1. 括号 / 引号配平 ----------
 # 粗暴但有效：先去掉块注释、行注释与字符串字面量，再数括号。
 function Strip-Swift([string]$text) {
-    $text = [regex]::Replace($text, '(?s)/\*.*?\*/', ' ')
-    $text = [regex]::Replace($text, '(?m)//.*$', ' ')
+    # 先剥字符串再剥注释：URL 里的 // 会把行注释规则带偏，必须先让字符串消失
     $text = [regex]::Replace($text, '(?s)"""(?:.|\n)*?"""', '""')
     $text = [regex]::Replace($text, '"(?:\\.|[^"\\])*"', '""')
+    $text = [regex]::Replace($text, '(?s)/\*.*?\*/', ' ')
+    $text = [regex]::Replace($text, '(?m)//.*$', ' ')
     return $text
 }
 
@@ -84,7 +85,7 @@ foreach ($name in $decls.Keys) {
 }
 
 # ---------- 3. 资源引用是否有对应文件 ----------
-$resDir = Join-Path $Root "Jidiandian\Resources"
+$resDir = Join-Path $Root "Jidiandian\AppResources"
 $resFiles = @{}
 if (Test-Path $resDir) {
     Get-ChildItem -Path $resDir -File | ForEach-Object { $resFiles[$_.Name] = $true }
@@ -102,9 +103,9 @@ foreach ($f in $swiftFiles) {
     }
 }
 
-foreach ($required in @("map-land.svg", "map-nanhai.svg", "coords.json", "airports.txt", "scenic.txt")) {
+foreach ($required in @("map-land.svg", "map-nanhai.svg", "coords.json", "airports.txt", "scenic.txt", "map-prov.svg", "map-land-light.png", "map-land-dark.png")) {
     if (-not $resFiles.ContainsKey($required)) {
-        Add-Error "Resources 缺少必需资源：$required"
+        Add-Error "AppResources 缺少必需资源：$required"
     }
 }
 
@@ -120,7 +121,7 @@ if (-not (Test-Path $yml)) {
     if ($y -notmatch 'IPHONEOS_DEPLOYMENT_TARGET:\s*"?16') {
         Add-Warn "project.yml 的最低 iOS 版本不是 16.x，请确认是否有意调整"
     }
-    foreach ($anchor in @("sources:", "resources:", "info:")) {
+    foreach ($anchor in @("sources:", "info:")) {
         if ($y -notmatch [regex]::Escape($anchor)) { Add-Error "project.yml 缺少 $anchor 段" }
     }
 }

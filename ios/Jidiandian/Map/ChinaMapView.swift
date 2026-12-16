@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 /// 底图墨色：浅色冷蓝渐变 + 海岸线；深色压到低饱和冷灰蓝。
 /// 与安卓 `MapBaseRenderer` 的取值一致。
@@ -26,74 +27,153 @@ struct ChinaMapView: View {
     let stats: MapStats
     @Binding var selected: String
     var full: Bool = false
+    /// 全屏横屏用：按可用高度等比放大（对齐安卓 `JddMapPlane(fillHeight = true)`）。
+    var fillHeight: Bool = false
+    /// 导出图片用：不做钉点入场动画，直接定格绘制。
+    var skipIntro: Bool = false
 
     @Environment(\.colorScheme) private var scheme
+    @State private var entered = false
+    @State private var animatePins = false
 
     /// 底部留 12% 给最南端钉点的光晕与选中胶囊。
     private static let spare: CGFloat = 1.12
     static var aspect: CGFloat { ChinaMap.mapW / (ChinaMap.mapH * spare) }
 
-    var body: some View {
-        GeometryReader { geo in
-            let w = geo.size.width
-            let h = geo.size.height / Self.spare
-            let planeH = min(h, w * ChinaMap.mapH / ChinaMap.mapW)
-            ZStack(alignment: .topLeading) {
-                ChinaLandCanvas(full: full)
-                    .frame(width: w, height: planeH)
-
-                ForEach(Array(stats.pins.enumerated()), id: \.element.id) { index, pin in
-                    MapPinView(
-                        pin: pin,
-                        selected: pin.name == selected,
-                        home: pin.name == stats.pins.max(by: { $0.count < $1.count })?.name,
-                        full: full,
-                        index: index,
-                        onTap: { selected = pin.name }
-                    )
-                    .position(
-                        x: w * (pin.x - ChinaMap.mapX) / ChinaMap.mapW,
-                        y: planeH * (pin.y - ChinaMap.mapY) / ChinaMap.mapH
-                    )
-                }
-            }
-            .frame(width: w, height: planeH, alignment: .topLeading)
+    private var introKey: Int {
+        stats.pins.reduce(into: 17) { acc, pin in
+            acc = acc &* 31 &+ pin.name.hashValue &+ pin.count &* 7
         }
-        .aspectRatio(Self.aspect, contentMode: .fit)
+    }
+
+    var body: some View {
+        let homeName = stats.pins.max(by: { $0.count < $1.count })?.name
+        Group {
+            if fillHeight {
+                GeometryReader { geo in
+                    // 高度优先：容器宽度 = 可用高度 × 地图宽高比（含底部 12% 余量）
+                    let targetW = geo.size.height / Self.spare * (ChinaMap.mapW / ChinaMap.mapH)
+                    let w = min(geo.size.width, targetW)
+                    let planeH = w * ChinaMap.mapH / ChinaMap.mapW
+                    plane(w: w, planeH: planeH, homeName: homeName)
+                        .frame(width: w, height: planeH, alignment: .topLeading)
+                        .frame(width: geo.size.width, height: geo.size.height, alignment: .top)
+                }
+            } else {
+                GeometryReader { geo in
+                    let w = geo.size.width
+                    let h = geo.size.height / Self.spare
+                    let planeH = min(h, w * ChinaMap.mapH / ChinaMap.mapW)
+                    plane(w: w, planeH: planeH, homeName: homeName)
+                }
+                .aspectRatio(Self.aspect, contentMode: .fit)
+            }
+        }
+        .onAppear {
+            guard !entered else { return }
+            if MapIntroMemory.played && MapIntroMemory.key == introKey {
+                // 切回地图页不重播钉点入场动画（与安卓 MapIntroMemory 一致），避免切换卡顿
+                var t = Transaction()
+                t.disablesAnimations = true
+                withTransaction(t) { entered = true }
+            } else {
+                MapIntroMemory.played = true
+                MapIntroMemory.key = introKey
+                animatePins = true
+                entered = true
+            }
+        }
+    }
+
+    private func plane(w: CGFloat, planeH: CGFloat, homeName: String?) -> some View {
+        ZStack(alignment: .topLeading) {
+            ChinaLandCanvas(full: full)
+                .frame(width: w, height: planeH)
+
+            ForEach(stats.pins.indices, id: \.self) { index in
+                let pin = stats.pins[index]
+                // 用 offset 定位而不是 position：钉点的出现动画只缩放/淡入自身，
+                // 不会被布局变化带偏（之前 position 参与动画时钉点会从左上角飞下来）
+                MapPinView(
+                    pin: pin,
+                    selected: pin.name == selected,
+                    home: pin.name == homeName,
+                    full: full,
+                    index: index,
+                    entered: skipIntro || entered,
+                    animate: animatePins && !skipIntro,
+                    onTap: { selected = pin.name }
+                )
+                .offset(
+                    x: w * (pin.x - ChinaMap.mapX) / ChinaMap.mapW - 17,
+                    y: planeH * (pin.y - ChinaMap.mapY) / ChinaMap.mapH - 17
+                )
+            }
+        }
+        .frame(width: w, height: planeH, alignment: .topLeading)
     }
 }
 
-/// 只画陆地的画布：轮廓投影 → 渐变填充 → 海岸线描边。
+private enum MapIntroMemory {
+    static var played = false
+    static var key = 0
+}
+
+/// 陆地底图：随包预渲染好的 PNG（由 1 万多顶点的 map-land.svg 离线烘焙而来，已消除省界回描毛刺）。
+/// 运行时只解码位图，不再解析 50 万字符 SVG，也不再重画复杂路径（对齐安卓 `MapBaseRenderer.baseImage`）。
+enum ChinaLandImage {
+    private static let cache = NSCache<NSString, UIImage>()
+
+    static func image(dark: Bool, full: Bool) -> UIImage? {
+        let key = dark ? "dark" : "light"
+        if let hit = cache.object(forKey: key as NSString) { return hit }
+        let name = dark ? "map-land-dark" : "map-land-light"
+        var candidates: [URL] = []
+        if let res = Bundle.main.resourceURL {
+            candidates.append(res.appendingPathComponent("AppResources/\(name).png"))
+            candidates.append(res.appendingPathComponent("\(name).png"))
+        }
+        if let url = Bundle.main.url(forResource: name, withExtension: "png") {
+            candidates.append(url)
+        }
+        for url in candidates {
+            if let img = UIImage(contentsOfFile: url.path) {
+                cache.setObject(img, forKey: key as NSString)
+                return img
+            }
+        }
+        return nil
+    }
+
+    static func warmUp() {
+        DispatchQueue.global(qos: .utility).async {
+            _ = image(dark: false, full: false)
+            _ = image(dark: true, full: false)
+        }
+    }
+}
+
+/// 只画陆地的底图：直接复用预渲染位图，外侧加一圈柔和投影。
 private struct ChinaLandCanvas: View {
     let full: Bool
     @Environment(\.colorScheme) private var scheme
 
     var body: some View {
-        let land = ChinaMap.paths.land
         let dark = scheme == .dark
-        Canvas { ctx, size in
-            guard size.width > 1, size.height > 1 else { return }
-            var c = ctx
-            c.scaleBy(x: size.width / ChinaMap.mapW, y: size.height / ChinaMap.mapH)
-
-            // 沿轮廓外侧的投影：陆地不透明，投影只会从图形外侧透出来
-            c.drawLayer { layer in
-                layer.addFilter(.blur(radius: 9))
-                layer.translateBy(x: 0, y: 6)
-                layer.fill(land, with: .color(dark
-                    ? Color(hex: 0x6E93C4, alpha: 0.18)
-                    : Color(hex: 0x2E7FF2, alpha: 0.20)))
+        Group {
+            if let img = ChinaLandImage.image(dark: dark, full: full) {
+                Image(uiImage: img)
+                    .resizable()
+                    .interpolation(.high)
+                    .shadow(
+                        color: dark ? Color(hex: 0x6E93C4, alpha: 0.18) : Color(hex: 0x2E7FF2, alpha: 0.20),
+                        radius: 3.2,
+                        x: 0,
+                        y: 2.2
+                    )
+            } else {
+                Color.clear
             }
-
-            c.fill(land, with: .linearGradient(
-                Gradient(colors: dark
-                    ? [MapInk.darkTop, MapInk.darkMid, MapInk.darkBottom]
-                    : [MapInk.landTop, MapInk.landMid, MapInk.landBottom]),
-                startPoint: CGPoint(x: 0, y: 0),
-                endPoint: CGPoint(x: 0, y: ChinaMap.mapH)
-            ))
-            c.stroke(land, with: .color(dark ? MapInk.darkStroke : MapInk.landStroke),
-                     lineWidth: full ? 1.9 : 2.1)
         }
         .allowsHitTesting(false)
     }
@@ -106,10 +186,13 @@ private struct MapPinView: View {
     let home: Bool
     let full: Bool
     let index: Int
+    let entered: Bool
+    let animate: Bool
     let onTap: () -> Void
 
     @Environment(\.colorScheme) private var scheme
-    @State private var appeared = false
+    /// 0 → 1 的入场进度：从自身位置由小到大冒出来，不涉及位移。
+    @State private var progress: CGFloat = 0
 
     private var accent: Color { home ? Color(hex: 0xF26A21) : JddPalette.of(scheme).blue }
 
@@ -161,15 +244,42 @@ private struct MapPinView: View {
         }
         // 命中区固定 34×34，与安卓一致：钉点本身很小，点按区域不能跟着缩
         .frame(width: 34, height: 34)
+        // 只对自身做缩放 + 淡入（Animatable modifier 不触碰外部定位）
+        .modifier(PinPopIn(progress: progress))
         .contentShape(Rectangle())
         .onTapGesture(perform: onTap)
-        .scaleEffect(appeared ? 1 : 0.6)
-        .opacity(appeared ? 1 : 0)
         .onAppear {
-            guard !appeared else { return }
-            let delay = Double(index) * 0.055
-            withAnimation(.easeOut(duration: 0.5).delay(delay)) { appeared = true }
+            if entered {
+                progress = 1
+            }
         }
+        .onChange(of: entered) { value in
+            guard value else { return }
+            if animate {
+                // 就从各自在地图上的位置一个一个弹出来
+                withAnimation(.spring(response: 0.42, dampingFraction: 0.62).delay(Double(index) * 0.045)) {
+                    progress = 1
+                }
+            } else {
+                progress = 1
+            }
+        }
+    }
+}
+
+/// 钉点「冒出来」动画：从中心由小到大弹出 + 快速淡入。
+private struct PinPopIn: ViewModifier, Animatable {
+    var progress: CGFloat
+
+    var animatableData: CGFloat {
+        get { progress }
+        set { progress = newValue }
+    }
+
+    func body(content: Content) -> some View {
+        content
+            .scaleEffect(0.25 + 0.75 * progress)
+            .opacity(Double(min(1, progress * 1.6)))
     }
 }
 
@@ -181,16 +291,17 @@ struct NanhaiInset: View {
     var body: some View {
         let c = JddPalette.of(scheme)
         let dark = scheme == .dark
-        let isl = ChinaMap.paths.nanhaiIsl
-        let jd = ChinaMap.paths.nanhaiJd
+        let isl = Path(ChinaMap.paths.nanhaiIsl)
+        let jd = Path(ChinaMap.paths.nanhaiJd)
 
         VStack(spacing: 0) {
             Canvas { ctx, size in
                 guard size.width > 1 else { return }
                 var g = ctx
                 g.scaleBy(x: size.width / ChinaMap.nanhaiW, y: size.height / ChinaMap.nanhaiH)
+                g.stroke(isl, with: .color(dark ? MapInk.darkIslStroke : MapInk.islStroke),
+                         style: StrokeStyle(lineWidth: 2.4, lineCap: .round, lineJoin: .round))
                 g.fill(isl, with: .color(dark ? MapInk.darkIslFill : MapInk.islFill))
-                g.stroke(isl, with: .color(dark ? MapInk.darkIslStroke : MapInk.islStroke), lineWidth: 1.2)
                 g.stroke(jd, with: .color(dark ? MapInk.darkJdStroke : MapInk.jdStroke), lineWidth: 2.4)
             }
             .aspectRatio(ChinaMap.nanhaiW / ChinaMap.nanhaiH, contentMode: .fit)

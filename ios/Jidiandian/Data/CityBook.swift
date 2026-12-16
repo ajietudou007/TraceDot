@@ -224,13 +224,13 @@ final class CityBook {
     }
 }
 
-/// 资源读取：XcodeGen 把 `Resources` 目录整体放进 bundle，这里同时兼容带子目录与扁平两种布局。
+/// 资源读取：XcodeGen 把 `AppResources` 目录整体放进 bundle，这里同时兼容带子目录与扁平两种布局。
 enum BundleResource {
 
     static func url(_ name: String, _ ext: String) -> URL? {
         if let u = Bundle.main.url(forResource: name, withExtension: ext) { return u }
-        if let u = Bundle.main.url(forResource: name, withExtension: ext, subdirectory: "Resources") { return u }
-        let dir = Bundle.main.bundleURL.appendingPathComponent("Resources")
+        if let u = Bundle.main.url(forResource: name, withExtension: ext, subdirectory: "AppResources") { return u }
+        let dir = Bundle.main.bundleURL.appendingPathComponent("AppResources")
         let u = dir.appendingPathComponent("\(name).\(ext)")
         return FileManager.default.fileExists(atPath: u.path) ? u : nil
     }

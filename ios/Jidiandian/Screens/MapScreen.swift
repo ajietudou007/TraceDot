@@ -23,7 +23,8 @@ struct MapScreen: View {
     }
 
     private var stats: MapStats {
-        MapStatsBuilder.build(scoped)
+        let records = scoped
+        return app.cachedStats(key: "map-\(range.rawValue)") { MapStatsBuilder.build(records) }
     }
 
     private var recent: [RecentLeg] {
@@ -33,54 +34,66 @@ struct MapScreen: View {
     var body: some View {
         let c = JddPalette.of(scheme)
         let s = stats
-        ScrollView {
-            VStack(alignment: .leading, spacing: 0) {
-                header(s)
-                    .padding(.horizontal, 22)
-                    .padding(.top, 10)
+        ScrollViewReader { proxy in
+            ScrollView {
+                VStack(alignment: .leading, spacing: 0) {
+                    header(s)
+                        .padding(.horizontal, 22)
+                        .padding(.top, 10)
 
-                rangeSwitcher
-                    .padding(.horizontal, 22)
-                    .padding(.top, 12)
+                    rangeSwitcher
+                        .padding(.horizontal, 22)
+                        .padding(.top, 12)
 
-                mapBlock(s)
-                    .padding(.top, 12)
+                    mapBlock(s)
+                        .padding(.top, 12)
 
-                statCards(s)
-                    .padding(.horizontal, 22)
-                    .padding(.top, 14)
-
-                heatBlock(s)
-                    .padding(.horizontal, 22)
-                    .padding(.top, 18)
-
-                recentHeader
-                    .padding(.horizontal, 22)
-                    .padding(.top, 20)
-                    .padding(.bottom, 4)
-
-                recentList
-
-                kindBlock(s)
-                    .padding(.horizontal, 22)
-                    .padding(.top, 16)
-
-                moreButton
-                    .padding(.horizontal, 22)
-                    .padding(.top, 16)
-
-                if moreOpen {
-                    morePanel(s)
+                    statCards(s)
+                        .padding(.horizontal, 22)
                         .padding(.top, 14)
+
+                    heatBlock(s)
+                        .padding(.horizontal, 22)
+                        .padding(.top, 18)
+
+                    recentHeader
+                        .padding(.horizontal, 22)
+                        .padding(.top, 20)
+                        .padding(.bottom, 4)
+
+                    recentList
+
+                    kindBlock(s)
+                        .padding(.horizontal, 22)
+                        .padding(.top, 16)
+
+                    moreButton
+                        .padding(.horizontal, 22)
+                        .padding(.top, 16)
+
+                    if moreOpen {
+                        morePanel(s)
+                            .padding(.top, 14)
+                            .id("map-more")
+                    }
+                }
+                .padding(.bottom, JddSpace.contentBottom)
+            }
+            .background(JddPageBackground(scheme: scheme))
+            .scrollIndicators(.hidden)
+            .onChange(of: moreOpen) { open in
+                // 展开时把「首程 / 最近 / 平均间隔」这一行滚到页面顶部
+                guard open else { return }
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.05) {
+                    withAnimation(.easeOut(duration: JddMotion.move)) {
+                        proxy.scrollTo("map-more", anchor: .top)
+                    }
                 }
             }
-            .padding(.bottom, JddSpace.contentBottom)
-        }
-        .background(JddPageBackground(scheme: scheme))
-        .scrollIndicators(.hidden)
-        .onAppear {
-            if selected.isEmpty {
-                selected = s.pins.max(by: { $0.count < $1.count })?.name ?? ""
+            .onAppear {
+                if selected.isEmpty {
+                    selected = s.pins.max(by: { $0.count < $1.count })?.name ?? ""
+                }
             }
         }
     }
@@ -105,7 +118,8 @@ struct MapScreen: View {
     private var rangeSwitcher: some View {
         let c = JddPalette.of(scheme)
         return HStack(spacing: 0) {
-            ForEach(Array(MapRange.allCases.enumerated()), id: \.offset) { _, r in
+            ForEach(MapRange.allCases.indices, id: \.self) { index in
+                let r = MapRange.allCases[index]
                 let on = r == range
                 Button {
                     withAnimation(.easeOut(duration: JddMotion.state)) { range = r }
@@ -328,7 +342,8 @@ struct MapScreen: View {
                 .padding(.vertical, 14)
         } else {
             VStack(spacing: 0) {
-                ForEach(Array(list.enumerated()), id: \.element.id) { index, leg in
+                ForEach(list.indices, id: \.self) { index in
+                    let leg = list[index]
                     let last = index == list.count - 1
                     HStack(alignment: .top, spacing: 0) {
                         Text(shortDate(leg.date))
@@ -484,7 +499,8 @@ struct MapScreen: View {
 
             if !s.cityRank.isEmpty {
                 section("到访城市排行") {
-                    ForEach(Array(s.cityRank.enumerated()), id: \.offset) { i, pair in
+                    ForEach(s.cityRank.indices, id: \.self) { i in
+                        let pair = s.cityRank[i]
                         rankRow(index: i + 1, name: pair.0, value: "\(pair.1) 张",
                                 ratio: Double(pair.1) / Double(s.cityRank.first?.1 ?? 1))
                     }

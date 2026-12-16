@@ -1,16 +1,30 @@
 import SwiftUI
 
 /// 我的（原型 S13）：页头统计（真实账本）+ 身份卡 + 消息 + 智能与规划 + 查询与播报 + 数据与设置。
+/// 十个入口全部接入真实页面：站内消息 / 账号 / 云备份 / AI / 成就 / 年度回顾 / 铁路查询 / 语音广播。
 struct ProfileScreen: View {
 
     @EnvironmentObject private var app: AppState
     @Environment(\.colorScheme) private var scheme
 
+    @ObservedObject private var account = CloudAccountStore.shared
+    @ObservedObject private var activation = ActivationStore.shared
+    @StateObject private var inbox = MessageCenter.shared
+
     @State private var showData = false
     @State private var showSettings = false
-    @State private var showPending: String?
+    @State private var showAccount = false
+    @State private var showMessages = false
+    @State private var showReport = false
+    @State private var showAchievements = false
+    @State private var showVoice = false
+    @State private var showQuery = false
+    @State private var showAiSettings = false
+    @State private var showAiPlan = false
 
-    private var stats: MapStats { MapStatsBuilder.build(app.records) }
+    private var stats: MapStats {
+        app.cachedStats(key: "all") { MapStatsBuilder.build(app.records) }
+    }
 
     private var year: String {
         app.records.compactMap { DateText.year($0.date) }.max()
@@ -22,7 +36,11 @@ struct ProfileScreen: View {
     }
 
     private var level: Int {
-        max(1, min(9, 1 + app.records.count / 12))
+        max(account.level, max(CloudMeta.level, CloudMeta.levelForRecords(app.records.count)))
+    }
+
+    private var badges: [String] {
+        account.badges.isEmpty ? CloudMeta.badges : account.badges
     }
 
     var body: some View {
@@ -34,38 +52,38 @@ struct ProfileScreen: View {
 
                 JddGroup(title: "消息与通知", en: "MESSAGES") {
                     JddGroupRow(icon: JddIcon.mail, title: "站内消息",
-                                subtitle: "登录或激活后接收系统通知", divider: false) {
-                        showPending = "站内消息"
+                                subtitle: messageSub, badge: inbox.state.unread, divider: false) {
+                        showMessages = true
                     }
                 }
 
                 JddGroup(title: "智能与规划", en: "AI · PLAN") {
                     JddGroupRow(icon: JddIcon.sparkles, title: "AI 设置",
-                                subtitle: "供应商 · 模型 · 连接测试") { showPending = "AI 设置" }
+                                subtitle: "供应商 · 模型 · 连接测试") { showAiSettings = true }
                     JddGroupRow(icon: JddIcon.trophy, title: "我的成就",
-                                subtitle: "徽章墙 · 进度与隐藏成就") { showPending = "我的成就" }
+                                subtitle: "徽章墙 · 进度与隐藏成就") { showAchievements = true }
                     JddGroupRow(icon: JddIcon.distance, title: "行程规划",
-                                subtitle: "按收藏偏好生成路线") { app.select(.plans) }
+                                subtitle: "按收藏偏好生成路线") { showAiPlan = true }
                     JddGroupRow(icon: JddIcon.chart, title: "年度回顾",
                                 subtitle: "\(year) 年，\(yearCount) 张票根", divider: false) {
-                        showPending = "年度回顾"
+                        showReport = true
                     }
                 }
 
                 JddGroup(title: "查询与播报", en: "QUERY · VOICE") {
                     JddGroupRow(icon: JddIcon.train, title: "铁路查询",
-                                subtitle: "按车次号查时刻表与正晚点 · 可存成票根") { showPending = "铁路查询" }
+                                subtitle: "按车次号查时刻表与正晚点 · 可存成票根") { showQuery = true }
                     JddGroupRow(icon: JddIcon.megaphone, title: "语音广播",
                                 subtitle: "车站播报 · 车次 · 模板 · 音色", divider: false) {
-                        showPending = "语音广播"
+                        showVoice = true
                     }
                 }
 
                 JddGroup(title: "数据与设置", en: "DATA · SETTINGS") {
                     JddGroupRow(icon: JddIcon.cloud, title: "数据与备份",
-                                subtitle: "导出 · 清除全部") { showData = true }
+                                subtitle: "导出 · 导入 · 云端备份 · 清除") { showData = true }
                     JddGroupRow(icon: JddIcon.settings, title: "设置与关于",
-                                subtitle: "外观 · 版本 · 隐私", divider: false) { showSettings = true }
+                                subtitle: "账号 · 外观字号 · 版本 · 隐私", divider: false) { showSettings = true }
                 }
 
                 VStack(spacing: 4) {
@@ -88,15 +106,65 @@ struct ProfileScreen: View {
         .scrollIndicators(.hidden)
         .background(JddPageBackground(scheme: scheme))
         .sheet(isPresented: $showData) { DataSheet() }
-        .sheet(isPresented: $showSettings) { SettingsSheet() }
-        .alert("功能接入中", isPresented: Binding(
-            get: { showPending != nil },
-            set: { if !$0 { showPending = nil } }
-        )) {
-            Button("好", role: .cancel) { showPending = nil }
-        } message: {
-            Text("「\(showPending ?? "")」在下一批次接入：需要云端账号、AI 供应商配置与内容接口。")
+        .fullScreenCover(isPresented: $showSettings) {
+            SettingsHubView(onBack: { showSettings = false }, onOpenData: {
+                showSettings = false
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { showData = true }
+            })
+            .environmentObject(app)
         }
+        .fullScreenCover(isPresented: $showAccount) {
+            AccountView(onBack: { showAccount = false }, onOpenData: {
+                showAccount = false
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { showData = true }
+            })
+            .environmentObject(app)
+        }
+        .fullScreenCover(isPresented: $showMessages) {
+            MessageCenterView(onBack: { showMessages = false })
+        }
+        .fullScreenCover(isPresented: $showReport) {
+            ReportView(records: app.records, onClose: { showReport = false }, onGoStudios: {
+                showReport = false
+                app.select(.studios)
+            })
+        }
+        .fullScreenCover(isPresented: $showAchievements) {
+            AchievementSheetView(records: app.records, onClose: { showAchievements = false })
+        }
+        .fullScreenCover(isPresented: $showVoice) {
+            VoiceBroadcastView(onBack: { showVoice = false })
+        }
+        .fullScreenCover(isPresented: $showQuery) {
+            RailQueryView(onBack: { showQuery = false })
+        }
+        .fullScreenCover(isPresented: $showAiSettings) {
+            AiSettingsView(onBack: { showAiSettings = false })
+        }
+        .fullScreenCover(isPresented: $showAiPlan) {
+            AiPlanView(onBack: { showAiPlan = false }, onSaved: { id in
+                showAiPlan = false
+                app.select(.plans)
+                app.push(.planDetail(id))
+            })
+            .environmentObject(app)
+        }
+        .onAppear {
+            inbox.loadCache(account.session)
+            Task { await inbox.refresh(account.session) }
+            Task { await account.refreshProfile() }
+        }
+        .onChange(of: account.session?.token) { _ in
+            Task { await inbox.refresh(account.session) }
+            Task { await account.refreshProfile() }
+        }
+    }
+
+    private var messageSub: String {
+        if inbox.state.unread > 0 { return "\(inbox.state.unread) 条未读 · 系统通知" }
+        if inbox.state.signedOut { return "登录或激活后接收系统通知" }
+        if inbox.state.messages.isEmpty { return "暂无消息" }
+        return "系统通知"
     }
 
     // MARK: - 页头
@@ -116,15 +184,10 @@ struct ProfileScreen: View {
     private var identityCard: some View {
         let c = JddPalette.of(scheme)
         let name = app.settings.profileName
+        let shownBadges = badges
+        let logged = account.session != nil
         return HStack(spacing: 13) {
-            ZStack {
-                Circle().fill(LinearGradient(colors: [c.blue, c.blueDeep],
-                                             startPoint: .topLeading, endPoint: .bottomTrailing))
-                Text(String(name.prefix(1)))
-                    .font(.system(size: 22, weight: .semibold))
-                    .foregroundColor(.white)
-            }
-            .frame(width: 54, height: 54)
+            AccAvatar(name: name, avatar: app.settings.profileAvatar, size: 54, fontSize: 22)
 
             VStack(alignment: .leading, spacing: 6) {
                 HStack(spacing: 5) {
@@ -139,16 +202,22 @@ struct ProfileScreen: View {
                         .padding(.horizontal, 5)
                         .padding(.vertical, 2)
                         .background(Capsule().fill(c.blueSoft))
+                    ForEach(shownBadges, id: \.self) { badge in
+                        JddTitleBadge(badge: badge, height: 22)
+                    }
                     Spacer(minLength: 0)
                 }
-                Text("本机档案 · 未登录")
+                Text(logged
+                     ? "已登录 · \(account.session?.user.email ?? "")"
+                     : (activation.token != nil ? "已激活 · 本机档案" : "本机档案 · 未登录"))
                     .font(JddFont.caption)
                     .kerning(0.6)
                     .foregroundColor(c.text2)
+                    .lineLimit(1)
             }
 
             JddIconButton(icon: JddIcon.edit, desc: "账号与资料") {
-                showPending = "账号与资料"
+                showAccount = true
             }
         }
         .padding(14)
@@ -165,6 +234,7 @@ struct ProfileScreen: View {
 
 // MARK: - 数据与备份
 
+@MainActor
 private struct DataSheet: View {
     @EnvironmentObject private var app: AppState
     @Environment(\.dismiss) private var dismiss
@@ -172,6 +242,8 @@ private struct DataSheet: View {
 
     @State private var exportURL: URL?
     @State private var showClear = false
+    @State private var showImporter = false
+    @State private var note: String?
 
     var body: some View {
         let c = JddPalette.of(scheme)
@@ -182,27 +254,45 @@ private struct DataSheet: View {
                         .font(JddFont.caption)
                         .foregroundColor(c.text3)
 
-                    if let exportURL {
-                        ShareLink(item: exportURL) {
-                            HStack(spacing: 6) {
-                                Image(systemName: JddIcon.download).font(.system(size: 13, weight: .semibold))
-                                Text("导出票根 JSON").font(JddFont.button).kerning(0.96)
+                    CloudBackupPanel()
+
+                    JddGroup(title: "本机导出与导入", en: "LOCAL") {
+                        VStack(alignment: .leading, spacing: 12) {
+                            if let exportURL {
+                                ShareLink(item: exportURL) {
+                                    HStack(spacing: 6) {
+                                        Image(systemName: JddIcon.download).font(.system(size: 13, weight: .semibold))
+                                        Text("分享导出文件").font(JddFont.button).kerning(0.96)
+                                    }
+                                    .foregroundColor(.white)
+                                    .frame(maxWidth: .infinity)
+                                    .frame(height: 48)
+                                    .background(RoundedRectangle(cornerRadius: JddRadius.r3).fill(c.blue))
+                                }
+                            } else {
+                                JddButton(title: "生成导出文件") { exportURL = DataPort.writeExport(records: app.records) }
                             }
-                            .foregroundColor(.white)
-                            .frame(maxWidth: .infinity)
-                            .frame(height: 48)
-                            .background(RoundedRectangle(cornerRadius: JddRadius.r3).fill(c.blue))
+
+                            Text("导出文件是 `trip-ledger.records.v1` 快照，与安卓端备份同一套字段，可互相导入。")
+                                .font(JddFont.caption)
+                                .foregroundColor(c.text3)
+
+                            JddButton(title: "导入票根备份", icon: JddIcon.download, kind: .secondary) {
+                                showImporter = true
+                            }
+
+                            JddButton(title: "导入 40 张示例票根", icon: JddIcon.sparkles, kind: .secondary) {
+                                Task {
+                                    let added = await DataPort.importSamples(into: app.tickets)
+                                    note = added > 0 ? "已导入 \(added) 张示例票根。" : "示例票根已经在珍藏册里了。"
+                                }
+                            }
+
+                            JddButton(title: "清除全部票根", kind: .danger, enabled: !app.records.isEmpty) {
+                                showClear = true
+                            }
                         }
-                    } else {
-                        JddButton(title: "生成导出文件") { exportURL = writeExport() }
-                    }
-
-                    Text("导出文件是 `trip-ledger.records.v1` 快照，与安卓端备份同一套字段，可互相导入。")
-                        .font(JddFont.caption)
-                        .foregroundColor(c.text3)
-
-                    JddButton(title: "清除全部票根", kind: .danger, enabled: !app.records.isEmpty) {
-                        showClear = true
+                        .padding(12)
                     }
 
                     JddButton(title: "关闭", kind: .secondary) { dismiss() }
@@ -212,101 +302,37 @@ private struct DataSheet: View {
             .navigationTitle("数据与备份")
             .navigationBarTitleDisplayMode(.inline)
         }
+        .fileImporter(
+            isPresented: $showImporter,
+            allowedContentTypes: DataPort.importTypes,
+            allowsMultipleSelection: false
+        ) { result in
+            switch result {
+            case let .success(urls):
+                guard let url = urls.first else { return }
+                if let records = DataPort.readRecords(from: url) {
+                    app.tickets.save(records)
+                    note = "已导入 \(records.count) 条票根。"
+                } else {
+                    note = "这个文件不是迹点点能识别的备份格式。"
+                }
+            case .failure:
+                note = "读取文件失败。"
+            }
+        }
+        .alert("数据与备份", isPresented: Binding(
+            get: { note != nil },
+            set: { if !$0 { note = nil } }
+        )) {
+            Button("好", role: .cancel) { note = nil }
+        } message: {
+            Text(note ?? "")
+        }
         .confirmationDialog("清除全部票根？", isPresented: $showClear, titleVisibility: .visible) {
             Button("清除", role: .destructive) { app.tickets.clear() }
             Button("取消", role: .cancel) {}
         }
     }
-
-    private func writeExport() -> URL? {
-        let encoder = JSONEncoder()
-        encoder.outputFormatting = [.sortedKeys]
-        guard let data = try? encoder.encode(app.records) else { return nil }
-        let url = FileManager.default.temporaryDirectory
-            .appendingPathComponent("迹点点票根-\(AlbumModel.todayText).json")
-        do {
-            try data.write(to: url, options: .atomic)
-            return url
-        } catch {
-            return nil
-        }
-    }
 }
 
-// MARK: - 设置与关于
 
-private struct SettingsSheet: View {
-    @EnvironmentObject private var app: AppState
-    @Environment(\.dismiss) private var dismiss
-    @Environment(\.colorScheme) private var scheme
-
-    private let themes = [("auto", "跟随系统"), ("light", "浅色"), ("dark", "深色")]
-
-    var body: some View {
-        let c = JddPalette.of(scheme)
-        NavigationStack {
-            ScrollView {
-                VStack(alignment: .leading, spacing: 16) {
-                    Text("外观")
-                        .font(JddFont.groupTitle)
-                        .kerning(0.72)
-                        .foregroundColor(c.text2)
-
-                    HStack(spacing: 8) {
-                        ForEach(themes, id: \.0) { key, label in
-                            JddChip(text: label, active: app.settings.theme == key) {
-                                app.settings.theme = key
-                            }
-                        }
-                        Spacer(minLength: 0)
-                    }
-
-                    Text("名称")
-                        .font(JddFont.groupTitle)
-                        .kerning(0.72)
-                        .foregroundColor(c.text2)
-                        .padding(.top, 8)
-
-                    TextField("昵称", text: Binding(
-                        get: { app.settings.profileName },
-                        set: { app.settings.profileName = $0 }
-                    ))
-                    .font(JddFont.body)
-                    .padding(.horizontal, 12)
-                    .frame(height: 44)
-                    .background(RoundedRectangle(cornerRadius: 10).fill(c.surface))
-                    .overlay(RoundedRectangle(cornerRadius: 10).stroke(c.line, lineWidth: 1))
-
-                    Divider().overlay(c.line2).padding(.vertical, 4)
-
-                    HStack {
-                        Text("版本").font(JddFont.body).foregroundColor(c.text)
-                        Spacer()
-                        Text(versionText).font(JddFont.caption).foregroundColor(c.text3)
-                    }
-                    HStack {
-                        Text("数据").font(JddFont.body).foregroundColor(c.text)
-                        Spacer()
-                        Text("本地优先 · 不上传").font(JddFont.caption).foregroundColor(c.text3)
-                    }
-                    Text("迹点点把每一张票根留在本机：没有账号也能用，导出即完整快照。")
-                        .font(JddFont.caption)
-                        .foregroundColor(c.text3)
-                        .padding(.top, 4)
-
-                    JddButton(title: "关闭", kind: .secondary) { dismiss() }
-                        .padding(.top, 8)
-                }
-                .padding(20)
-            }
-            .navigationTitle("设置与关于")
-            .navigationBarTitleDisplayMode(.inline)
-        }
-    }
-
-    private var versionText: String {
-        let v = (Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String) ?? "6.2.4"
-        let b = (Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String) ?? "1"
-        return "V\(v) (\(b))"
-    }
-}

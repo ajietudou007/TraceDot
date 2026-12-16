@@ -10,30 +10,28 @@ struct AlbumScreen: View {
     @State private var showClear = false
     @State private var coverIndex = 1
     @State private var kmInfo: KmInfo?
-    @State private var exportingNote = false
+    @State private var showImages = false
+    @State private var sampleNote: String?
+    @State private var importProgress: (Int, Int)?
+    @StateObject private var derived = AlbumDerived()
 
     private var records: [TicketRecord] { app.records }
 
-    private var filtered: [TicketRecord] { AlbumModel.filter(records, filter) }
-
-    private var scoped: [TicketRecord] {
-        records.filter { r in
-            (filter.year.isEmpty || AlbumModel.yearOf(r) == filter.year) &&
-                (filter.city.isEmpty || AlbumModel.cityOf(r) == filter.city)
-        }
+    private var snapshot: AlbumDerived.Snapshot {
+        derived.snapshot(records: records, filter: filter, rev: app.tickets.revision)
     }
 
-    private var ledger: AlbumLedger { AlbumModel.ledger(scoped) }
+    private var filtered: [TicketRecord] { snapshot.filtered }
 
-    private var month: [TicketRecord] { AlbumModel.latestMonthRecords(records) }
+    private var scoped: [TicketRecord] { snapshot.scoped }
 
-    private var groups: [MonthGroup] { AlbumModel.groupByMonth(filtered) }
+    private var ledger: AlbumLedger { snapshot.ledger }
 
-    private var yearLabel: String {
-        if !filter.year.isEmpty { return filter.year }
-        if let first = AlbumModel.years(records).first { return first }
-        return String(Calendar.current.component(.year, from: Date()))
-    }
+    private var month: [TicketRecord] { snapshot.month }
+
+    private var groups: [MonthGroup] { snapshot.groups }
+
+    private var yearLabel: String { snapshot.yearLabel }
 
     var body: some View {
         let c = JddPalette.of(scheme)
@@ -63,10 +61,16 @@ struct AlbumScreen: View {
             KmSheetView(info: info)
                 .presentationDetents([.medium, .large])
         }
-        .alert("一键导出全部票面", isPresented: $exportingNote) {
-            Button("好", role: .cancel) {}
+        .sheet(isPresented: $showImages) {
+            TicketImagesSheet()
+        }
+        .alert("导入示例票根", isPresented: Binding(
+            get: { sampleNote != nil },
+            set: { if !$0 { sampleNote = nil } }
+        )) {
+            Button("好", role: .cancel) { sampleNote = nil }
         } message: {
-            Text("票面由 5.5 的 canvas 渲染器出图，将在工坊批次用 WKWebView 接入后开放。")
+            Text(sampleNote ?? "")
         }
     }
 
@@ -81,7 +85,7 @@ struct AlbumScreen: View {
             )
             HStack(spacing: 7) {
                 JddIconButton(icon: JddIcon.download, desc: "一键导出全部票根图片", tint: c.blue) {
-                    exportingNote = true
+                    if !records.isEmpty { showImages = true }
                 }
                 JddIconButton(icon: JddIcon.distance, desc: "一键计算里程", tint: c.blue) {
                     let info = buildKm(records)
@@ -123,6 +127,8 @@ struct AlbumScreen: View {
             .padding(.bottom, 14)
         }
         .background(RoundedRectangle(cornerRadius: JddRadius.r4, style: .continuous).fill(c.bg))
+        // 顶部 2pt 彩色线要裁进圆角卡片内，不能溢出圆角矩形范围
+        .clipShape(RoundedRectangle(cornerRadius: JddRadius.r4, style: .continuous))
         .overlay(
             RoundedRectangle(cornerRadius: JddRadius.r4, style: .continuous).stroke(c.line, lineWidth: 1)
         )
@@ -167,10 +173,19 @@ struct AlbumScreen: View {
                 JddSectionHead(title: "本月新入册")
                 Spacer()
                 if feat.isEmpty {
-                    Text("导入示例")
-                        .font(JddFont.eyebrow)
-                        .kerning(1.6)
-                        .foregroundColor(c.text3)
+                    JddChip(text: importProgress == nil ? "导入示例" : "导入中…") {
+                        guard importProgress == nil else { return }
+                        Task { @MainActor in
+                            importProgress = (0, 1)
+                            let added = await DataPort.importSamples(into: app.tickets) { done, total in
+                                importProgress = (done, total)
+                            }
+                            importProgress = nil
+                            sampleNote = added > 0
+                                ? "已导入 \(added) 张示例票根，票面已生成。"
+                                : "示例票根已经在珍藏册里了，未重复导入。"
+                        }
+                    }
                 } else {
                     Text("全部 \(records.count) 张")
                         .font(JddFont.eyebrow)
@@ -183,14 +198,21 @@ struct AlbumScreen: View {
 
             if feat.isEmpty {
                 VStack(spacing: 7) {
-                    Text("本月还没有新票根入册")
-                        .font(JddFont.cardTitle)
-                        .kerning(0.5)
-                        .foregroundColor(c.text)
-                    Text("把最近的一张车票或登机牌归档进来，这里会像书架一样立起来。")
-                        .font(JddFont.bodySm)
-                        .multilineTextAlignment(.center)
-                        .foregroundColor(c.text3)
+                    if let importProgress {
+                        ProgressView().tint(c.blue)
+                        Text("正在生成票面 \(importProgress.0)/\(importProgress.1)…")
+                            .font(JddFont.cardTitle)
+                            .foregroundColor(c.text)
+                    } else {
+                        Text("本月还没有新票根入册")
+                            .font(JddFont.cardTitle)
+                            .kerning(0.5)
+                            .foregroundColor(c.text)
+                        Text("把最近的一张车票或登机牌归档进来，这里会像书架一样立起来。")
+                            .font(JddFont.bodySm)
+                            .multilineTextAlignment(.center)
+                            .foregroundColor(c.text3)
+                    }
                 }
                 .frame(maxWidth: .infinity)
                 .padding(.horizontal, 18)
@@ -260,7 +282,8 @@ struct AlbumScreen: View {
             .padding(.top, 16)
             .padding(.bottom, 9)
 
-            ForEach(Array(group.items.enumerated()), id: \.element.id) { index, r in
+            ForEach(group.items.indices, id: \.self) { index in
+                let r = group.items[index]
                 TicketRow(record: r) { app.push(.ticketDetail(r.id)) }
                     .padding(.horizontal, 22)
                     .padding(.bottom, index == group.items.count - 1 ? 0 : 8)
@@ -317,7 +340,8 @@ private struct CoverFlow: View {
 
         VStack(spacing: 0) {
             ZStack(alignment: .bottom) {
-                ForEach(Array(items.enumerated()), id: \.element.id) { i, r in
+                ForEach(items.indices, id: \.self) { i in
+                    let r = items[i]
                     let off = max(-3, min(3, i - index))
                     if abs(off) <= 2 {
                         CoverItem(
@@ -385,8 +409,8 @@ private struct CoverFlow: View {
     }
 }
 
-/// 单张封面卡：位移 / 旋转 / 缩放连续动画，形成层叠推进的纵深。
-/// 票面本身（5.5 canvas 渲染器）在工坊批次接入，这里先用纸面摘要占位。
+/// 单张封面卡：真实 5.5 票面（thumb 优先，未生成时实时渲染），
+/// 位移 / 旋转 / 缩放连续动画，底边对齐并铺票面主色弥散投影（对齐安卓 CoverItem + TicketFace）。
 private struct CoverItem: View {
     let record: TicketRecord
     let off: Int
@@ -395,60 +419,289 @@ private struct CoverItem: View {
     let onTap: () -> Void
 
     @Environment(\.colorScheme) private var scheme
+    @State private var image: UIImage?
+    @State private var tint: Color?
+    @State private var failed = false
+
+    private var loadKey: String {
+        "\(record.id)|\(record.updatedAt ?? 0)|\(record.thumb?.count ?? 0)"
+    }
 
     var body: some View {
         let d = abs(off)
-        let dark = scheme == .dark
-        VStack(alignment: .leading, spacing: 0) {
-            HStack {
-                Text(AlbumModel.kindLabel(record.kindValue))
-                    .font(.system(size: 10, weight: .semibold))
-                    .foregroundColor(dark ? schemePalette.text3 : Color(hex: 0x4E5F7A))
-                Spacer()
-                Text(record.date ?? "—")
-                    .font(.system(size: 10).monospacedDigit())
-                    .foregroundColor(dark ? schemePalette.text3 : Color(hex: 0x66748A))
-            }
-            .padding(.bottom, 10)
-
-            Text(AlbumModel.titleOf(record))
-                .font(.system(size: 15, weight: .semibold))
-                .foregroundColor(dark ? schemePalette.text : Color(hex: 0x132F58))
-                .lineLimit(2)
-                .frame(maxWidth: .infinity, alignment: .leading)
-
-            Spacer(minLength: 0)
-
-            HStack(alignment: .bottom) {
-                Text(AlbumModel.priceText(record.price))
-                    .font(.system(size: 17, weight: .semibold).monospacedDigit())
-                    .foregroundColor(dark ? schemePalette.text : Color(hex: 0x132F58))
-                Spacer()
-                Text(AlbumModel.subtitle(record))
-                    .font(.system(size: 9))
-                    .foregroundColor(dark ? schemePalette.text3 : Color(hex: 0x66748A))
-                    .lineLimit(1)
+        let c = JddPalette.of(scheme)
+        ZStack(alignment: .bottom) {
+            if let img = image {
+                let ratio = max(img.size.width, 1) / max(img.size.height, 1)
+                let h = min(width / ratio, maxHeight)
+                if let tint {
+                    RoundedRectangle(cornerRadius: 9)
+                        .fill(
+                            LinearGradient(
+                                stops: [
+                                    .init(color: tint.opacity(0.20), location: 0),
+                                    .init(color: tint.opacity(0.10), location: 0.45),
+                                    .init(color: tint.opacity(0), location: 1)
+                                ],
+                                startPoint: .top,
+                                endPoint: .bottom
+                            )
+                        )
+                        .frame(width: width * 0.96, height: 18)
+                        .offset(y: 7)
+                }
+                Image(uiImage: img)
+                    .resizable()
+                    .interpolation(.high)
+                    .scaledToFit()
+                    .frame(width: width, height: h)
+                    .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+            } else {
+                let ratio = CoverFaceMetrics.defaultAspect(record)
+                let h = min(width / ratio, maxHeight)
+                RoundedRectangle(cornerRadius: 10, style: .continuous)
+                    .fill(scheme == .dark ? c.surface2 : Color.white)
+                    .overlay(RoundedRectangle(cornerRadius: 10, style: .continuous).stroke(c.line2, lineWidth: 1))
+                    .overlay {
+                        if failed {
+                            Text("票面渲染失败")
+                                .font(JddFont.caption)
+                                .foregroundColor(c.text3)
+                        } else {
+                            ProgressView().tint(c.blue).scaleEffect(0.8)
+                        }
+                    }
+                    .frame(width: width, height: h)
             }
         }
-        .padding(16)
-        .frame(width: width, height: maxHeight, alignment: .topLeading)
-        .background(
-            RoundedRectangle(cornerRadius: 12, style: .continuous)
-                .fill(dark ? schemePalette.surface2 : .white)
+        .frame(width: width, height: maxHeight, alignment: .bottom)
+        .contentShape(Rectangle())
+        .onTapGesture(perform: onTap)
+        .rotation3DEffect(
+            .degrees(Double(-off) * 33),
+            axis: (x: 0, y: 1, z: 0),
+            anchor: .bottom,
+            anchorZ: 0,
+            perspective: 0.5
         )
-        .overlay(
-            RoundedRectangle(cornerRadius: 12, style: .continuous)
-                .stroke(dark ? schemePalette.line2 : Color(hex: 0x132F58, alpha: 0.16), lineWidth: 1)
-        )
-        .jddShadow(16, scheme: scheme)
-        .rotation3DEffect(.degrees(Double(-off) * 33), axis: (x: 0, y: 1, z: 0), perspective: 0.5)
         .offset(x: CGFloat(off) * 70)
         .scaleEffect(1 - CGFloat(min(d, 3)) * 0.12, anchor: .bottom)
         .zIndex(Double(30 - d))
-        .onTapGesture(perform: onTap)
+        .animation(.timingCurve(0.22, 0.61, 0.36, 1, duration: 0.46), value: off)
+        .task(id: loadKey) {
+            await load()
+        }
     }
 
-    private var schemePalette: JddPalette { JddPalette.of(scheme) }
+    @MainActor
+    private func load() async {
+        failed = false
+        if record.thumb != nil {
+            let key = loadKey
+            let thumb = record.thumb
+            let prepared = await Task.detached(priority: .userInitiated) {
+                CoverFaceMetrics.cachedThumb(thumb, key: key)
+            }.value
+            if let prepared {
+                image = prepared.image
+                tint = prepared.tint
+                return
+            }
+        }
+        // 没有 thumb 的旧记录 / 备份记录：走 5.5 渲染器（内存 + 磁盘缓存），首帧出图后同样裁掉透明底
+        if let rendered = await TicketFaceRenderer.shared.image(for: record, mode: "thumb") {
+            let prepared = await Task.detached(priority: .userInitiated) {
+                CoverFaceMetrics.prepare(rendered)
+            }.value
+            image = prepared.image
+            tint = prepared.tint
+        } else {
+            failed = true
+        }
+    }
+}
+
+/// 封面流派生数据缓存：一次 body 求值 / 每次切页都不重复筛选、分组与聚合。
+@MainActor
+private final class AlbumDerived: ObservableObject {
+
+    struct Snapshot {
+        let filtered: [TicketRecord]
+        let scoped: [TicketRecord]
+        let ledger: AlbumLedger
+        let month: [TicketRecord]
+        let groups: [MonthGroup]
+        let yearLabel: String
+    }
+
+    private var key = ""
+    private var cached: Snapshot?
+
+    func snapshot(records: [TicketRecord], filter: AlbumFilter, rev: Int) -> Snapshot {
+        let k = "\(rev)|\(filter.kind)|\(filter.year)|\(filter.city)"
+        if k == key, let cached { return cached }
+        let filtered = AlbumModel.filter(records, filter)
+        let scoped = records.filter { r in
+            (filter.year.isEmpty || AlbumModel.yearOf(r) == filter.year) &&
+                (filter.city.isEmpty || AlbumModel.cityOf(r) == filter.city)
+        }
+        let ledger = AlbumModel.ledger(scoped)
+        let month = AlbumModel.latestMonthRecords(records)
+        let groups = AlbumModel.groupByMonth(filtered)
+        let yearLabel: String
+        if !filter.year.isEmpty {
+            yearLabel = filter.year
+        } else if let first = AlbumModel.years(records).first {
+            yearLabel = first
+        } else {
+            yearLabel = String(Calendar.current.component(.year, from: Date()))
+        }
+        let snap = Snapshot(
+            filtered: filtered,
+            scoped: scoped,
+            ledger: ledger,
+            month: month,
+            groups: groups,
+            yearLabel: yearLabel
+        )
+        key = k
+        cached = snap
+        return snap
+    }
+}
+
+/// 封面流票面工具：解码 dataURL、裁透明上下边、按票面主色做弥散光。
+private enum CoverFaceMetrics {
+
+    struct Prepared {
+        let image: UIImage
+        let tint: Color?
+    }
+
+    private final class PreparedBox: NSObject {
+        let value: Prepared
+        init(_ value: Prepared) {
+            self.value = value
+        }
+    }
+
+    private static let cache = NSCache<NSString, PreparedBox>()
+
+    static func cachedThumb(_ url: String?, key: String) -> Prepared? {
+        if let hit = cache.object(forKey: key as NSString) { return hit.value }
+        guard let prepared = prepareThumb(url) else { return nil }
+        cache.setObject(PreparedBox(prepared), forKey: key as NSString)
+        return prepared
+    }
+
+    static func prepareThumb(_ url: String?) -> Prepared? {
+        guard let url, !url.isEmpty else { return nil }
+        let base64 = url.components(separatedBy: "base64,").last ?? url
+        guard let data = Data(base64Encoded: base64, options: .ignoreUnknownCharacters),
+              let raw = UIImage(data: data) else { return nil }
+        return prepare(raw)
+    }
+
+    static func prepare(_ raw: UIImage) -> Prepared {
+        let trimmed = trimTransparentRows(raw)
+        return Prepared(image: trimmed, tint: dominantColor(trimmed))
+    }
+
+    /// 裁掉缩略图上下透明留白（对齐安卓 `trimTransparentRows`）。
+    static func trimTransparentRows(_ src: UIImage) -> UIImage {
+        guard let cg = src.cgImage else { return src }
+        let w = cg.width
+        let h = cg.height
+        guard w > 0, h > 0 else { return src }
+        let bytesPerPixel = 4
+        let bytesPerRow = w * bytesPerPixel
+        var buffer = [UInt8](repeating: 0, count: h * bytesPerRow)
+        guard let ctx = CGContext(
+            data: &buffer,
+            width: w,
+            height: h,
+            bitsPerComponent: 8,
+            bytesPerRow: bytesPerRow,
+            space: CGColorSpaceCreateDeviceRGB(),
+            bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue
+        ) else { return src }
+        ctx.draw(cg, in: CGRect(x: 0, y: 0, width: w, height: h))
+        func rowOpaque(_ y: Int) -> Bool {
+            let start = y * bytesPerRow
+            var x = 0
+            while x < w {
+                if buffer[start + x * bytesPerPixel + 3] > 8 { return true }
+                x += 1
+            }
+            return false
+        }
+        var top = 0
+        var bottom = h - 1
+        while top < bottom && !rowOpaque(top) { top += 1 }
+        while bottom > top && !rowOpaque(bottom) { bottom -= 1 }
+        if top == 0 && bottom == h - 1 { return src }
+        guard let cropped = cg.cropping(to: CGRect(x: 0, y: top, width: w, height: bottom - top + 1)) else {
+            return src
+        }
+        return UIImage(cgImage: cropped, scale: src.scale, orientation: src.imageOrientation)
+    }
+
+    /// 跳过纯白/纯黑与低饱和灰，取票面真正的主色（对齐安卓 `dominantColor`）。
+    static func dominantColor(_ bmp: UIImage) -> Color? {
+        guard let cg = bmp.cgImage else { return nil }
+        let w = cg.width
+        let h = cg.height
+        guard w > 0, h > 0 else { return nil }
+        let sw = 40
+        let sh = 30
+        var buffer = [UInt8](repeating: 0, count: sw * sh * 4)
+        guard let ctx = CGContext(
+            data: &buffer,
+            width: sw,
+            height: sh,
+            bitsPerComponent: 8,
+            bytesPerRow: sw * 4,
+            space: CGColorSpaceCreateDeviceRGB(),
+            bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue
+        ) else { return nil }
+        ctx.interpolationQuality = .low
+        ctx.draw(cg, in: CGRect(x: 0, y: 0, width: sw, height: sh))
+        var bestScore: Float = 0
+        var bestR = 0, bestG = 0, bestB = 0
+        for y in 0..<sh {
+            for x in 0..<sw {
+                let i = (y * sw + x) * 4
+                let r = Int(buffer[i]), g = Int(buffer[i + 1]), b = Int(buffer[i + 2])
+                let mx = max(r, g, b), mn = min(r, g, b)
+                guard mx >= 40, mx <= 246 else { continue }
+                let sat = Float(mx - mn) / Float(mx)
+                let score = sat * sat * (Float(mx) / 255)
+                if score > bestScore {
+                    bestScore = score
+                    bestR = r; bestG = g; bestB = b
+                }
+            }
+        }
+        guard bestScore >= 0.015 else { return nil }
+        return Color(.sRGB, red: Double(bestR) / 255, green: Double(bestG) / 255, blue: Double(bestB) / 255)
+    }
+
+    /// 未渲染前按 5.5 模板宽高比占位（对齐安卓 `defaultAspect`）。
+    static func defaultAspect(_ r: TicketRecord) -> CGFloat {
+        switch r.kind ?? "" {
+        case "火车": return 809.0 / 509.0
+        case "航班": return 1120.0 / 470.0
+        case "公交": return 760.0 / 620.0
+        case "地铁": return 1080.0 / 430.0
+        case "出租车": return 620.0 / 720.0
+        case "客运": return 1040.0 / 460.0
+        case "船", "船票": return 1040.0 / 520.0
+        case "电影": return 620.0 / 372.0
+        case "景区": return 620.0 / 352.0
+        case "演唱会": return 620.0 / 372.0
+        default: return 809.0 / 509.0
+        }
+    }
 }
 
 // MARK: - 票根行
@@ -696,7 +949,8 @@ private struct KmSheetView: View {
                 .background(RoundedRectangle(cornerRadius: JddRadius.r3).fill(c.surface))
                 .overlay(RoundedRectangle(cornerRadius: JddRadius.r3).stroke(c.line, lineWidth: 1))
 
-                ForEach(Array(info.rows.enumerated()), id: \.offset) { _, row in
+                ForEach(info.rows.indices, id: \.self) { index in
+                    let row = info.rows[index]
                     HStack {
                         Text(row.0)
                             .font(.system(size: 12, weight: .semibold))

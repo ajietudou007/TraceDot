@@ -10,6 +10,8 @@ final class TicketStore: ObservableObject {
     static let schema = "trip-ledger.records.v1"
 
     @Published private(set) var records: [TicketRecord] = []
+    /// 每次记录集合变更自增：供统计结果等派生数据做轻量缓存键。
+    private(set) var revision: Int = 0
 
     private let fileURL: URL
     private let queue = DispatchQueue(label: "com.jidiandian.tickets", qos: .utility)
@@ -31,6 +33,7 @@ final class TicketStore: ObservableObject {
         } else {
             records = []
         }
+        revision &+= 1
     }
 
     func all() -> [TicketRecord] { records }
@@ -49,6 +52,7 @@ final class TicketStore: ObservableObject {
             list.append(record)
         }
         records = list
+        revision &+= 1
         persist(list)
     }
 
@@ -62,17 +66,20 @@ final class TicketStore: ObservableObject {
             }
         }
         records = merged
+        revision &+= 1
         persist(merged)
     }
 
     func delete(_ id: String) {
         let list = records.filter { $0.id != id }
         records = list
+        revision &+= 1
         persist(list)
     }
 
     func clear() {
         records = []
+        revision &+= 1
         persist([])
     }
 

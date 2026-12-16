@@ -1,7 +1,6 @@
-import SwiftUI
+﻿import SwiftUI
 
-/// 票根详情：5.5 的只读信息分组 + 删除。
-/// 票面出图（canvas 渲染器）在工坊批次接入，这里先给一张纸面摘要。
+/// 票根详情：5.5 渲染器出的真实票面 + 只读信息分组 + 编辑 / 删除。
 struct TicketDetailView: View {
 
     let recordId: String
@@ -13,16 +12,22 @@ struct TicketDetailView: View {
 
     private var record: TicketRecord? { app.tickets.record(id: recordId) }
 
+    private var detailRows: [(String, String)] {
+        guard let record else { return [] }
+        return AlbumModel.detailRows(record)
+    }
+
     var body: some View {
         let c = JddPalette.of(scheme)
         Group {
             if let record {
                 ScrollView {
                     VStack(alignment: .leading, spacing: 14) {
-                        paperSummary(record)
+                        TicketFaceView(record: record)
 
                         VStack(alignment: .leading, spacing: 0) {
-                            ForEach(Array(AlbumModel.detailRows(record).enumerated()), id: \.offset) { index, row in
+                            ForEach(detailRows.indices, id: \.self) { index in
+                                let row = detailRows[index]
                                 HStack(alignment: .top, spacing: 12) {
                                     Text(row.0)
                                         .font(JddFont.caption)
@@ -35,7 +40,7 @@ struct TicketDetailView: View {
                                 }
                                 .padding(.vertical, 11)
                                 .padding(.horizontal, 14)
-                                if index != AlbumModel.detailRows(record).count - 1 {
+                                if index != detailRows.count - 1 {
                                     Rectangle().fill(c.line2).frame(height: 1).padding(.leading, 14)
                                 }
                             }
@@ -44,9 +49,13 @@ struct TicketDetailView: View {
                         .overlay(RoundedRectangle(cornerRadius: JddRadius.r4, style: .continuous)
                             .stroke(c.line2, lineWidth: 1))
 
-                        Text("票面重绘与编辑在工坊批次接入（复用 5.5 的 canvas 渲染器）。")
+                        Text("票面由 5.5 的 canvas 渲染器现场出图；编辑后回到这里会重绘。")
                             .font(JddFont.caption)
                             .foregroundColor(c.text3)
+
+                        JddButton(title: "编辑这张票根", icon: JddIcon.edit, kind: .secondary) {
+                            app.push(.workshop(WorkshopKind.of(record), record.id))
+                        }
 
                         JddButton(title: "删除这张票根", kind: .danger) { showDelete = true }
                             .padding(.top, 4)
@@ -79,51 +88,4 @@ struct TicketDetailView: View {
         }
     }
 
-    /// 纸面摘要：与票根行同一套纸墨，只是放大成一张卡。
-    private func paperSummary(_ record: TicketRecord) -> some View {
-        let dark = scheme == .dark
-        let c = JddPalette.of(scheme)
-        let ink = dark ? c.text : Color(hex: 0x132F58)
-        let weak = dark ? c.text3 : Color(hex: 0x66748A)
-        return VStack(alignment: .leading, spacing: 0) {
-            HStack {
-                Text(AlbumModel.kindLabel(record.kindValue))
-                    .font(.system(size: 10, weight: .semibold))
-                    .kerning(1.2)
-                    .foregroundColor(skinColor(record.kindValue))
-                Spacer()
-                Text(record.date ?? "日期未知")
-                    .font(.system(size: 10).monospacedDigit())
-                    .foregroundColor(weak)
-            }
-            .padding(.bottom, 12)
-
-            Text(AlbumModel.titleOf(record))
-                .font(.system(size: 20, weight: .semibold))
-                .foregroundColor(ink)
-                .frame(maxWidth: .infinity, alignment: .leading)
-
-            Text(AlbumModel.subtitle(record))
-                .font(JddFont.caption)
-                .foregroundColor(weak)
-                .padding(.top, 6)
-
-            HStack(alignment: .bottom) {
-                Text(AlbumModel.priceText(record.price))
-                    .font(.system(size: 24, weight: .semibold).monospacedDigit())
-                    .foregroundColor(ink)
-                Spacer()
-                Text(record.km.map { "\(Int($0)) km" } ?? "—")
-                    .font(.system(size: 12, weight: .semibold).monospacedDigit())
-                    .foregroundColor(weak)
-            }
-            .padding(.top, 16)
-        }
-        .padding(18)
-        .background(RoundedRectangle(cornerRadius: 14, style: .continuous)
-            .fill(dark ? c.surface2 : Color.white))
-        .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous)
-            .stroke(dark ? c.line2 : Color(hex: 0x132F58, alpha: 0.16), lineWidth: 1))
-        .jddShadow(6, scheme: scheme)
-    }
 }

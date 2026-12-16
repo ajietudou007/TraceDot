@@ -18,13 +18,11 @@ enum ChinaMap {
     static let nanhaiH: CGFloat = 283
 
     final class Paths {
-        /// 已平移到 `0…1071 × 0…786`，绘制时只需按容器缩放。
-        let land: CGPath
+        /// 南海附图岛礁与九段线（小文件，运行时解析）。
         let nanhaiIsl: CGPath
         let nanhaiJd: CGPath
 
-        init(land: CGPath, nanhaiIsl: CGPath, nanhaiJd: CGPath) {
-            self.land = land
+        init(nanhaiIsl: CGPath, nanhaiJd: CGPath) {
             self.nanhaiIsl = nanhaiIsl
             self.nanhaiJd = nanhaiJd
         }
@@ -45,18 +43,15 @@ enum ChinaMap {
 
     static func preload() {
         _ = paths
+        // 启动时后台解码预烘焙底图，首屏地图无需再解析 SVG / 现场栅格化
+        ChinaLandImage.warmUp()
     }
 
     private static func load() -> Paths {
-        let landText = BundleResource.text("map-land", "svg") ?? ""
-        let raw = SVGPathParser.mergedPath(from: landText)
-        // 平移到包围盒原点
-        var shift = CGAffineTransform(translationX: -mapX, y: -mapY)
-        let land = raw.copy(using: &shift) ?? raw
-
+        // 陆地底图已离线烘焙为 map-land-light/dark.png；这里只解析很小的南海附图
         let nanhaiText = BundleResource.text("map-nanhai", "svg") ?? ""
         let isl = SVGPathParser.mergedPath(from: nanhaiText, className: "isl")
         let jd = SVGPathParser.mergedPath(from: nanhaiText, className: "jd")
-        return Paths(land: land, nanhaiIsl: isl, nanhaiJd: jd)
+        return Paths(nanhaiIsl: isl, nanhaiJd: jd)
     }
 }

@@ -1,0 +1,608 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01F995D10F437510E4CE3405 /* MapFullScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98311BF37A4AD6CFCC944564 /* MapFullScreen.swift */; };
+		0288EB44471F56AB19C62C53 /* SettingsHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33C188BCEDCCD3493520F246 /* SettingsHubView.swift */; };
+		037D53405915BD16FE30FC4E /* DataPort.swift in Sources */ = {isa = PBXBuildFile; fileRef = 693612604C03E692B4EDC19A /* DataPort.swift */; };
+		03A2DF305FDD33A0294AEE7F /* ChinaMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58C540D582C5EE250C394859 /* ChinaMapView.swift */; };
+		08D6659596F70258061A23CF /* MoviePoster.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6DDB77B5AACB412314F86AE /* MoviePoster.swift */; };
+		0D68532E05D7814B52647985 /* SVGPath.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E945E7B7177748DD2E4FFA7 /* SVGPath.swift */; };
+		0E9117BD1AA7AC00AC4491A3 /* AiSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FABD06C08544B864F72DB882 /* AiSettingsView.swift */; };
+		1475051403ED197B681F19A4 /* ActivationScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0602E6C7E6E8C24BE0DB90F /* ActivationScreen.swift */; };
+		1A4800564290A0FA5CC85872 /* RailGo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A75A2BDB48EF3BE8B5FCDD5 /* RailGo.swift */; };
+		1BF8ECE44D43C59D3052D884 /* DateText.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA5EA96F2C4978B4B88FE0BC /* DateText.swift */; };
+		20D1A94ECFA8841182E952ED /* JddExtras.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75D56ACEE7F2CF510BC3FA00 /* JddExtras.swift */; };
+		230ABAB4FE8CCE3172E01777 /* TicketFaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0AED6AE3BC0E30BD6DF7AC8 /* TicketFaceView.swift */; };
+		280A0C238721647B133B8614 /* Gzip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F0DED62AD1CAC1B044DB439 /* Gzip.swift */; };
+		2C48B6425318D240CC0C341C /* MapStats.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26C99E834D64768C9B21B231 /* MapStats.swift */; };
+		2D5931A01987576E79C527A1 /* SampleTickets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 196E25FA47134F2EC2E8683F /* SampleTickets.swift */; };
+		359560F3026F949A0D1D6C05 /* CityBook.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A737A80D0DC84B27CDC1CC7 /* CityBook.swift */; };
+		473BFA5064BC4E389648EA6E /* MessageCenterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3CE16CFAD310F9126128F4F /* MessageCenterView.swift */; };
+		4D61AD1757E8A80DE79C7BFB /* AlbumModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1E1D68BA9E572E630216E2D /* AlbumModel.swift */; };
+		5C430B961962CB86B8751B6D /* JidiandianApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF1BB9F8909F2C927A97D1C3 /* JidiandianApp.swift */; };
+		5EA153E0F067F118D02E4594 /* TicketFaceRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3763FDF780DD64C98D7B754B /* TicketFaceRenderer.swift */; };
+		6410FBB987C2FD09A25F7470 /* StudiosScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BA4476482F2AC922E9AB364 /* StudiosScreen.swift */; };
+		6614C77C1804D1FBB5AFDC7D /* PlanStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2D239F8D55FAC38B7876BBC /* PlanStore.swift */; };
+		6E5CE56ECEC1F2FADD40B8CB /* JddTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AC191EBCA14C4905BA8CB21 /* JddTheme.swift */; };
+		731C734999239A770B53409F /* ProfileScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECBD58F94538F40385E1686A /* ProfileScreen.swift */; };
+		73CE6775C5A354FB706DF8DD /* PlanDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 375DA956E0299D54C44DBBAE /* PlanDetailView.swift */; };
+		76059358A4A1C99975F22AD8 /* TicketStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70B835BE6E81EA0E9CF9D06F /* TicketStore.swift */; };
+		77EB7BBC9F45767E176DE75A /* TicketTextParse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17B7866E3E34C4EC392BDC40 /* TicketTextParse.swift */; };
+		77ECA0E7DBFE0A1D62755BF5 /* UpdateStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 263DC3BF7E0BBC36930830A8 /* UpdateStore.swift */; };
+		7AC4CA717F39B17947C74B7A /* TicketOcr.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F3C5C61409E8D9D2FCE7A5B /* TicketOcr.swift */; };
+		8068BF2659FAEB00F6A3247F /* CloudAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E85B9522194369068BBDDCA /* CloudAccount.swift */; };
+		83921BE21B0ECE320A4D9561 /* AppResources in Resources */ = {isa = PBXBuildFile; fileRef = 01A2A6302E009F608333737C /* AppResources */; };
+		86E6B85637964EEE978D1077 /* TicketRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34ED73750AB8A2065284DB52 /* TicketRecord.swift */; };
+		8DC3866D4F7F0723C6A0B138 /* VoiceBroadcast.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04F9147DE2F7F7CDA735D13A /* VoiceBroadcast.swift */; };
+		94EFBB2D3999F975708FE24B /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 853CE5469B34B9CC8BAEFA1F /* AppState.swift */; };
+		95671202FBC16C57FC5B74E9 /* RailQueryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A25911E76B2C35BB52076F52 /* RailQueryView.swift */; };
+		985237173CB451D5356188D8 /* MapScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE0A730215B40330A5E5DC57 /* MapScreen.swift */; };
+		9B9067B59FEE34A1DE6E50FB /* VenueWorkshopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D08BAD3E943CFC2D53B7662 /* VenueWorkshopView.swift */; };
+		A2234010C26263A1175A2AF8 /* JddComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = A641CA389AB89068A627D68D /* JddComponents.swift */; };
+		A3C83C62234FD91540E0529D /* Achievement.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5934C2AF6294C6BFFE50714 /* Achievement.swift */; };
+		AE873E1303E613CBD2B06215 /* RailAtlasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8098D3AC210A644C02702442 /* RailAtlasView.swift */; };
+		AEDBA64B168340A1C32C23CA /* MessageCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 674F10D3592AFAD2BE097961 /* MessageCenter.swift */; };
+		B62162E6982C7AB2623AF18F /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9625204E08A065FDABC79E8 /* RootView.swift */; };
+		BD5F672F3FA57DA2B363631D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 559F5BEB3B593E8C42A1E485 /* Assets.xcassets */; };
+		C71ADA6A91FA9A91756F3B98 /* ForceUpdateGateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B36476D3823170BE391C55C /* ForceUpdateGateView.swift */; };
+		CB3F2E6336932A16ABAC8754 /* PlansScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65C8646B6EC1552A8CDF9977 /* PlansScreen.swift */; };
+		D2A15B944D3BD0525464D465 /* TicketDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CE0983AF8342DDB03C92BFB /* TicketDetailView.swift */; };
+		D5CED2ACE640717905DE8532 /* AiPlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2496E601D276FDFCBB73F252 /* AiPlanView.swift */; };
+		D67CDD9B3E6C1D284AB1A890 /* AiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = F54E9F279E440E0B51BECB23 /* AiClient.swift */; };
+		D763C6BDABA565330D5E3D37 /* TransitWorkshopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1844DDA6E9BB8B0E823F15C /* TransitWorkshopView.swift */; };
+		D8B788C4A645AA739049A025 /* VoiceBroadcastView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8638AF9D6FF33AADA2B0620B /* VoiceBroadcastView.swift */; };
+		D8F42D541F6D09D5C42AEADE /* ActivationStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 634FF4C70C93CFE9B2AC87B0 /* ActivationStore.swift */; };
+		DAB5A158246FE68E7380E2F0 /* RailWorkshopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 339F1E866713658828437A07 /* RailWorkshopView.swift */; };
+		DB1DEFD10D41809595B89FC3 /* CloudBackupPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F82405804BFDF2D00085BD4 /* CloudBackupPanel.swift */; };
+		DC0ED7E6634A73EED7E120BA /* WorkshopKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8833BA6A3305B5D89AC59CA7 /* WorkshopKit.swift */; };
+		E42B3552AD79D379092CD349 /* ReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEEA014765CB20C3B5FE38CF /* ReportView.swift */; };
+		ED1ACAC858FFFF2471CB65B2 /* ChinaMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = C95A4F3DCBCD41ACF6BFD2A9 /* ChinaMap.swift */; };
+		EE02BCDE6DF13FC70962C6E3 /* AccountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8FAE15BD8A3B23AE932D095 /* AccountView.swift */; };
+		F0595A506620F3C80D1DD362 /* FlightWorkshopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E4106602E286C840990857 /* FlightWorkshopView.swift */; };
+		F7C63B920C11088D2B8EAA4B /* AchievementSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 261AB50CFFBAF77ADF072BCA /* AchievementSheetView.swift */; };
+		FDE3FF07CD006CFA0F3BE203 /* AlbumScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = F28C3218A6F2860DB98121E1 /* AlbumScreen.swift */; };
+		FF2EFE34F0D61DC542A3DD5B /* TicketImagesSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7036418DCB093978BE88BC8D /* TicketImagesSheet.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		01A2A6302E009F608333737C /* AppResources */ = {isa = PBXFileReference; lastKnownFileType = folder; name = AppResources; path = Jidiandian/AppResources; sourceTree = SOURCE_ROOT; };
+		04F9147DE2F7F7CDA735D13A /* VoiceBroadcast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceBroadcast.swift; sourceTree = "<group>"; };
+		17B7866E3E34C4EC392BDC40 /* TicketTextParse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketTextParse.swift; sourceTree = "<group>"; };
+		196E25FA47134F2EC2E8683F /* SampleTickets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleTickets.swift; sourceTree = "<group>"; };
+		2496E601D276FDFCBB73F252 /* AiPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AiPlanView.swift; sourceTree = "<group>"; };
+		261AB50CFFBAF77ADF072BCA /* AchievementSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementSheetView.swift; sourceTree = "<group>"; };
+		263DC3BF7E0BBC36930830A8 /* UpdateStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpdateStore.swift; sourceTree = "<group>"; };
+		26C99E834D64768C9B21B231 /* MapStats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapStats.swift; sourceTree = "<group>"; };
+		2CE0983AF8342DDB03C92BFB /* TicketDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketDetailView.swift; sourceTree = "<group>"; };
+		2F0DED62AD1CAC1B044DB439 /* Gzip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Gzip.swift; sourceTree = "<group>"; };
+		339F1E866713658828437A07 /* RailWorkshopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RailWorkshopView.swift; sourceTree = "<group>"; };
+		33C188BCEDCCD3493520F246 /* SettingsHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsHubView.swift; sourceTree = "<group>"; };
+		34ED73750AB8A2065284DB52 /* TicketRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketRecord.swift; sourceTree = "<group>"; };
+		375DA956E0299D54C44DBBAE /* PlanDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanDetailView.swift; sourceTree = "<group>"; };
+		3763FDF780DD64C98D7B754B /* TicketFaceRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketFaceRenderer.swift; sourceTree = "<group>"; };
+		3BA4476482F2AC922E9AB364 /* StudiosScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudiosScreen.swift; sourceTree = "<group>"; };
+		3E85B9522194369068BBDDCA /* CloudAccount.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudAccount.swift; sourceTree = "<group>"; };
+		47F12D014CF47F19E5E84B95 /* Jidiandian.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Jidiandian.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4B36476D3823170BE391C55C /* ForceUpdateGateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForceUpdateGateView.swift; sourceTree = "<group>"; };
+		559F5BEB3B593E8C42A1E485 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		58C540D582C5EE250C394859 /* ChinaMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChinaMapView.swift; sourceTree = "<group>"; };
+		5A75A2BDB48EF3BE8B5FCDD5 /* RailGo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RailGo.swift; sourceTree = "<group>"; };
+		634FF4C70C93CFE9B2AC87B0 /* ActivationStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivationStore.swift; sourceTree = "<group>"; };
+		65C8646B6EC1552A8CDF9977 /* PlansScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlansScreen.swift; sourceTree = "<group>"; };
+		674F10D3592AFAD2BE097961 /* MessageCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageCenter.swift; sourceTree = "<group>"; };
+		693612604C03E692B4EDC19A /* DataPort.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataPort.swift; sourceTree = "<group>"; };
+		6E945E7B7177748DD2E4FFA7 /* SVGPath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SVGPath.swift; sourceTree = "<group>"; };
+		6F82405804BFDF2D00085BD4 /* CloudBackupPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudBackupPanel.swift; sourceTree = "<group>"; };
+		7036418DCB093978BE88BC8D /* TicketImagesSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketImagesSheet.swift; sourceTree = "<group>"; };
+		70B835BE6E81EA0E9CF9D06F /* TicketStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketStore.swift; sourceTree = "<group>"; };
+		74E4106602E286C840990857 /* FlightWorkshopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightWorkshopView.swift; sourceTree = "<group>"; };
+		75D56ACEE7F2CF510BC3FA00 /* JddExtras.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JddExtras.swift; sourceTree = "<group>"; };
+		7F3C5C61409E8D9D2FCE7A5B /* TicketOcr.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketOcr.swift; sourceTree = "<group>"; };
+		8098D3AC210A644C02702442 /* RailAtlasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RailAtlasView.swift; sourceTree = "<group>"; };
+		821AABB1722B3CB32BC7E5D0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		853CE5469B34B9CC8BAEFA1F /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		8638AF9D6FF33AADA2B0620B /* VoiceBroadcastView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceBroadcastView.swift; sourceTree = "<group>"; };
+		8833BA6A3305B5D89AC59CA7 /* WorkshopKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkshopKit.swift; sourceTree = "<group>"; };
+		8A737A80D0DC84B27CDC1CC7 /* CityBook.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityBook.swift; sourceTree = "<group>"; };
+		8D08BAD3E943CFC2D53B7662 /* VenueWorkshopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VenueWorkshopView.swift; sourceTree = "<group>"; };
+		98311BF37A4AD6CFCC944564 /* MapFullScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapFullScreen.swift; sourceTree = "<group>"; };
+		9AC191EBCA14C4905BA8CB21 /* JddTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JddTheme.swift; sourceTree = "<group>"; };
+		A0AED6AE3BC0E30BD6DF7AC8 /* TicketFaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketFaceView.swift; sourceTree = "<group>"; };
+		A25911E76B2C35BB52076F52 /* RailQueryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RailQueryView.swift; sourceTree = "<group>"; };
+		A2D239F8D55FAC38B7876BBC /* PlanStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanStore.swift; sourceTree = "<group>"; };
+		A641CA389AB89068A627D68D /* JddComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JddComponents.swift; sourceTree = "<group>"; };
+		AEEA014765CB20C3B5FE38CF /* ReportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportView.swift; sourceTree = "<group>"; };
+		B1E1D68BA9E572E630216E2D /* AlbumModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlbumModel.swift; sourceTree = "<group>"; };
+		B6DDB77B5AACB412314F86AE /* MoviePoster.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviePoster.swift; sourceTree = "<group>"; };
+		B8FAE15BD8A3B23AE932D095 /* AccountView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountView.swift; sourceTree = "<group>"; };
+		BE0A730215B40330A5E5DC57 /* MapScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapScreen.swift; sourceTree = "<group>"; };
+		C1844DDA6E9BB8B0E823F15C /* TransitWorkshopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransitWorkshopView.swift; sourceTree = "<group>"; };
+		C95A4F3DCBCD41ACF6BFD2A9 /* ChinaMap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChinaMap.swift; sourceTree = "<group>"; };
+		D0602E6C7E6E8C24BE0DB90F /* ActivationScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivationScreen.swift; sourceTree = "<group>"; };
+		DF1BB9F8909F2C927A97D1C3 /* JidiandianApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JidiandianApp.swift; sourceTree = "<group>"; };
+		E9625204E08A065FDABC79E8 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		EA5EA96F2C4978B4B88FE0BC /* DateText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateText.swift; sourceTree = "<group>"; };
+		ECBD58F94538F40385E1686A /* ProfileScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileScreen.swift; sourceTree = "<group>"; };
+		F28C3218A6F2860DB98121E1 /* AlbumScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlbumScreen.swift; sourceTree = "<group>"; };
+		F3CE16CFAD310F9126128F4F /* MessageCenterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageCenterView.swift; sourceTree = "<group>"; };
+		F54E9F279E440E0B51BECB23 /* AiClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AiClient.swift; sourceTree = "<group>"; };
+		F5934C2AF6294C6BFFE50714 /* Achievement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Achievement.swift; sourceTree = "<group>"; };
+		FABD06C08544B864F72DB882 /* AiSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AiSettingsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		07F62C5B64F54358AACEE0E6 /* Ticket */ = {
+			isa = PBXGroup;
+			children = (
+				3763FDF780DD64C98D7B754B /* TicketFaceRenderer.swift */,
+				A0AED6AE3BC0E30BD6DF7AC8 /* TicketFaceView.swift */,
+				7036418DCB093978BE88BC8D /* TicketImagesSheet.swift */,
+			);
+			path = Ticket;
+			sourceTree = "<group>";
+		};
+		21ED10C36B7EEE0EFA21E1CF /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				B8FAE15BD8A3B23AE932D095 /* AccountView.swift */,
+				261AB50CFFBAF77ADF072BCA /* AchievementSheetView.swift */,
+				D0602E6C7E6E8C24BE0DB90F /* ActivationScreen.swift */,
+				2496E601D276FDFCBB73F252 /* AiPlanView.swift */,
+				FABD06C08544B864F72DB882 /* AiSettingsView.swift */,
+				F28C3218A6F2860DB98121E1 /* AlbumScreen.swift */,
+				6F82405804BFDF2D00085BD4 /* CloudBackupPanel.swift */,
+				4B36476D3823170BE391C55C /* ForceUpdateGateView.swift */,
+				98311BF37A4AD6CFCC944564 /* MapFullScreen.swift */,
+				BE0A730215B40330A5E5DC57 /* MapScreen.swift */,
+				F3CE16CFAD310F9126128F4F /* MessageCenterView.swift */,
+				375DA956E0299D54C44DBBAE /* PlanDetailView.swift */,
+				65C8646B6EC1552A8CDF9977 /* PlansScreen.swift */,
+				ECBD58F94538F40385E1686A /* ProfileScreen.swift */,
+				8098D3AC210A644C02702442 /* RailAtlasView.swift */,
+				A25911E76B2C35BB52076F52 /* RailQueryView.swift */,
+				AEEA014765CB20C3B5FE38CF /* ReportView.swift */,
+				33C188BCEDCCD3493520F246 /* SettingsHubView.swift */,
+				3BA4476482F2AC922E9AB364 /* StudiosScreen.swift */,
+				2CE0983AF8342DDB03C92BFB /* TicketDetailView.swift */,
+				8638AF9D6FF33AADA2B0620B /* VoiceBroadcastView.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		28A1C8BF55E37FB13220AF7A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				634FF4C70C93CFE9B2AC87B0 /* ActivationStore.swift */,
+				853CE5469B34B9CC8BAEFA1F /* AppState.swift */,
+				DF1BB9F8909F2C927A97D1C3 /* JidiandianApp.swift */,
+				E9625204E08A065FDABC79E8 /* RootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		8CB3E48D4353E805AE1ECE20 /* Jidiandian */ = {
+			isa = PBXGroup;
+			children = (
+				01A2A6302E009F608333737C /* AppResources */,
+				559F5BEB3B593E8C42A1E485 /* Assets.xcassets */,
+				821AABB1722B3CB32BC7E5D0 /* Info.plist */,
+				28A1C8BF55E37FB13220AF7A /* App */,
+				B63AAEA16DDC8AB06D0EC289 /* Data */,
+				BA34FC3A4C492EF7721E7CAE /* Map */,
+				21ED10C36B7EEE0EFA21E1CF /* Screens */,
+				C85B02BC72D36D41163D0304 /* Theme */,
+				07F62C5B64F54358AACEE0E6 /* Ticket */,
+				DC8C3451BF286B2D1F5E939C /* Workshop */,
+			);
+			path = Jidiandian;
+			sourceTree = "<group>";
+		};
+		B63AAEA16DDC8AB06D0EC289 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				F5934C2AF6294C6BFFE50714 /* Achievement.swift */,
+				F54E9F279E440E0B51BECB23 /* AiClient.swift */,
+				B1E1D68BA9E572E630216E2D /* AlbumModel.swift */,
+				8A737A80D0DC84B27CDC1CC7 /* CityBook.swift */,
+				3E85B9522194369068BBDDCA /* CloudAccount.swift */,
+				693612604C03E692B4EDC19A /* DataPort.swift */,
+				EA5EA96F2C4978B4B88FE0BC /* DateText.swift */,
+				2F0DED62AD1CAC1B044DB439 /* Gzip.swift */,
+				26C99E834D64768C9B21B231 /* MapStats.swift */,
+				674F10D3592AFAD2BE097961 /* MessageCenter.swift */,
+				B6DDB77B5AACB412314F86AE /* MoviePoster.swift */,
+				A2D239F8D55FAC38B7876BBC /* PlanStore.swift */,
+				5A75A2BDB48EF3BE8B5FCDD5 /* RailGo.swift */,
+				196E25FA47134F2EC2E8683F /* SampleTickets.swift */,
+				7F3C5C61409E8D9D2FCE7A5B /* TicketOcr.swift */,
+				34ED73750AB8A2065284DB52 /* TicketRecord.swift */,
+				70B835BE6E81EA0E9CF9D06F /* TicketStore.swift */,
+				17B7866E3E34C4EC392BDC40 /* TicketTextParse.swift */,
+				263DC3BF7E0BBC36930830A8 /* UpdateStore.swift */,
+				04F9147DE2F7F7CDA735D13A /* VoiceBroadcast.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		BA34FC3A4C492EF7721E7CAE /* Map */ = {
+			isa = PBXGroup;
+			children = (
+				C95A4F3DCBCD41ACF6BFD2A9 /* ChinaMap.swift */,
+				58C540D582C5EE250C394859 /* ChinaMapView.swift */,
+				6E945E7B7177748DD2E4FFA7 /* SVGPath.swift */,
+			);
+			path = Map;
+			sourceTree = "<group>";
+		};
+		C85B02BC72D36D41163D0304 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				A641CA389AB89068A627D68D /* JddComponents.swift */,
+				75D56ACEE7F2CF510BC3FA00 /* JddExtras.swift */,
+				9AC191EBCA14C4905BA8CB21 /* JddTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		D1BEFD523EC1D98D512F6514 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				47F12D014CF47F19E5E84B95 /* Jidiandian.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D57FADBA57AA47C7602D5DCD = {
+			isa = PBXGroup;
+			children = (
+				8CB3E48D4353E805AE1ECE20 /* Jidiandian */,
+				D1BEFD523EC1D98D512F6514 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DC8C3451BF286B2D1F5E939C /* Workshop */ = {
+			isa = PBXGroup;
+			children = (
+				74E4106602E286C840990857 /* FlightWorkshopView.swift */,
+				339F1E866713658828437A07 /* RailWorkshopView.swift */,
+				C1844DDA6E9BB8B0E823F15C /* TransitWorkshopView.swift */,
+				8D08BAD3E943CFC2D53B7662 /* VenueWorkshopView.swift */,
+				8833BA6A3305B5D89AC59CA7 /* WorkshopKit.swift */,
+			);
+			path = Workshop;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8657405A275C63B4A7373985 /* Jidiandian */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6B0378E2FBB6B27CD5C8D350 /* Build configuration list for PBXNativeTarget "Jidiandian" */;
+			buildPhases = (
+				94C330722804A4F4AB09A7F2 /* Sources */,
+				A8026965984E840939CE9D87 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Jidiandian;
+			productName = Jidiandian;
+			productReference = 47F12D014CF47F19E5E84B95 /* Jidiandian.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1F52E3A355A1FD12A9059D1E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					8657405A275C63B4A7373985 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = A96C5FD1FB3FAD50C60E4695 /* Build configuration list for PBXProject "Jidiandian" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = D57FADBA57AA47C7602D5DCD;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8657405A275C63B4A7373985 /* Jidiandian */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A8026965984E840939CE9D87 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83921BE21B0ECE320A4D9561 /* AppResources in Resources */,
+				BD5F672F3FA57DA2B363631D /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		94C330722804A4F4AB09A7F2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EE02BCDE6DF13FC70962C6E3 /* AccountView.swift in Sources */,
+				A3C83C62234FD91540E0529D /* Achievement.swift in Sources */,
+				F7C63B920C11088D2B8EAA4B /* AchievementSheetView.swift in Sources */,
+				1475051403ED197B681F19A4 /* ActivationScreen.swift in Sources */,
+				D8F42D541F6D09D5C42AEADE /* ActivationStore.swift in Sources */,
+				D67CDD9B3E6C1D284AB1A890 /* AiClient.swift in Sources */,
+				D5CED2ACE640717905DE8532 /* AiPlanView.swift in Sources */,
+				0E9117BD1AA7AC00AC4491A3 /* AiSettingsView.swift in Sources */,
+				4D61AD1757E8A80DE79C7BFB /* AlbumModel.swift in Sources */,
+				FDE3FF07CD006CFA0F3BE203 /* AlbumScreen.swift in Sources */,
+				94EFBB2D3999F975708FE24B /* AppState.swift in Sources */,
+				ED1ACAC858FFFF2471CB65B2 /* ChinaMap.swift in Sources */,
+				03A2DF305FDD33A0294AEE7F /* ChinaMapView.swift in Sources */,
+				359560F3026F949A0D1D6C05 /* CityBook.swift in Sources */,
+				8068BF2659FAEB00F6A3247F /* CloudAccount.swift in Sources */,
+				DB1DEFD10D41809595B89FC3 /* CloudBackupPanel.swift in Sources */,
+				037D53405915BD16FE30FC4E /* DataPort.swift in Sources */,
+				1BF8ECE44D43C59D3052D884 /* DateText.swift in Sources */,
+				F0595A506620F3C80D1DD362 /* FlightWorkshopView.swift in Sources */,
+				C71ADA6A91FA9A91756F3B98 /* ForceUpdateGateView.swift in Sources */,
+				280A0C238721647B133B8614 /* Gzip.swift in Sources */,
+				A2234010C26263A1175A2AF8 /* JddComponents.swift in Sources */,
+				20D1A94ECFA8841182E952ED /* JddExtras.swift in Sources */,
+				6E5CE56ECEC1F2FADD40B8CB /* JddTheme.swift in Sources */,
+				5C430B961962CB86B8751B6D /* JidiandianApp.swift in Sources */,
+				01F995D10F437510E4CE3405 /* MapFullScreen.swift in Sources */,
+				985237173CB451D5356188D8 /* MapScreen.swift in Sources */,
+				2C48B6425318D240CC0C341C /* MapStats.swift in Sources */,
+				AEDBA64B168340A1C32C23CA /* MessageCenter.swift in Sources */,
+				473BFA5064BC4E389648EA6E /* MessageCenterView.swift in Sources */,
+				08D6659596F70258061A23CF /* MoviePoster.swift in Sources */,
+				73CE6775C5A354FB706DF8DD /* PlanDetailView.swift in Sources */,
+				6614C77C1804D1FBB5AFDC7D /* PlanStore.swift in Sources */,
+				CB3F2E6336932A16ABAC8754 /* PlansScreen.swift in Sources */,
+				731C734999239A770B53409F /* ProfileScreen.swift in Sources */,
+				AE873E1303E613CBD2B06215 /* RailAtlasView.swift in Sources */,
+				1A4800564290A0FA5CC85872 /* RailGo.swift in Sources */,
+				95671202FBC16C57FC5B74E9 /* RailQueryView.swift in Sources */,
+				DAB5A158246FE68E7380E2F0 /* RailWorkshopView.swift in Sources */,
+				E42B3552AD79D379092CD349 /* ReportView.swift in Sources */,
+				B62162E6982C7AB2623AF18F /* RootView.swift in Sources */,
+				0D68532E05D7814B52647985 /* SVGPath.swift in Sources */,
+				2D5931A01987576E79C527A1 /* SampleTickets.swift in Sources */,
+				0288EB44471F56AB19C62C53 /* SettingsHubView.swift in Sources */,
+				6410FBB987C2FD09A25F7470 /* StudiosScreen.swift in Sources */,
+				D2A15B944D3BD0525464D465 /* TicketDetailView.swift in Sources */,
+				5EA153E0F067F118D02E4594 /* TicketFaceRenderer.swift in Sources */,
+				230ABAB4FE8CCE3172E01777 /* TicketFaceView.swift in Sources */,
+				FF2EFE34F0D61DC542A3DD5B /* TicketImagesSheet.swift in Sources */,
+				7AC4CA717F39B17947C74B7A /* TicketOcr.swift in Sources */,
+				86E6B85637964EEE978D1077 /* TicketRecord.swift in Sources */,
+				76059358A4A1C99975F22AD8 /* TicketStore.swift in Sources */,
+				77EB7BBC9F45767E176DE75A /* TicketTextParse.swift in Sources */,
+				D763C6BDABA565330D5E3D37 /* TransitWorkshopView.swift in Sources */,
+				77ECA0E7DBFE0A1D62755BF5 /* UpdateStore.swift in Sources */,
+				9B9067B59FEE34A1DE6E50FB /* VenueWorkshopView.swift in Sources */,
+				8DC3866D4F7F0723C6A0B138 /* VoiceBroadcast.swift in Sources */,
+				D8B788C4A645AA739049A025 /* VoiceBroadcastView.swift in Sources */,
+				DC0ED7E6634A73EED7E120BA /* WorkshopKit.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2F26C74532986CDCE8FB263C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Jidiandian/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = top.jidiandian.app;
+				PRODUCT_NAME = Jidiandian;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7DAFA55A6AFAB94B12D19EA1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Jidiandian/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = top.jidiandian.app;
+				PRODUCT_NAME = Jidiandian;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8343B289CCB4188937047521 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 625;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 6.2.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		BC20D50270379F90E548C082 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 625;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 6.2.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6B0378E2FBB6B27CD5C8D350 /* Build configuration list for PBXNativeTarget "Jidiandian" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2F26C74532986CDCE8FB263C /* Debug */,
+				7DAFA55A6AFAB94B12D19EA1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A96C5FD1FB3FAD50C60E4695 /* Build configuration list for PBXProject "Jidiandian" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8343B289CCB4188937047521 /* Debug */,
+				BC20D50270379F90E548C082 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1F52E3A355A1FD12A9059D1E /* Project object */;
+}

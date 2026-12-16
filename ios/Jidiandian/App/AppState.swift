@@ -33,7 +33,8 @@ enum JddRoute: Hashable {
     case mapFull
     case ticketDetail(String)
     case planDetail(String)
-    case workshop(WorkshopKind)
+    /// 工坊：`editing` 有值时为「编辑既有票根」。
+    case workshop(WorkshopKind, String?)
 }
 
 enum WorkshopKind: String, Hashable, CaseIterable {
@@ -47,13 +48,43 @@ enum WorkshopKind: String, Hashable, CaseIterable {
         case .venue: return "影演票据工坊"
         }
     }
+
+    /// 按票种的 kind / mode 反查工坊（编辑入口用）。
+    static func of(_ record: TicketRecord) -> WorkshopKind {
+        switch record.kindValue {
+        case "火车": return .rail
+        case "航班": return .flight
+        case "电影", "景区", "演唱会": return .venue
+        default: break
+        }
+        switch record.mode ?? "" {
+        case "train": return .rail
+        case "flight": return .flight
+        case "movie", "scenic", "concert": return .venue
+        default: return .transit
+        }
+    }
+}
+
+/// 导航状态独立出来：切换 tab / 压栈只刷新根容器，不惊动各页面的数据视图重算。
+final class AppNavigation: ObservableObject {
+    @Published var tab: JddTab = .map
+    @Published var path: [JddRoute] = []
 }
 
 /// 全站状态：tab、二级页栈、两份本地存储。
 final class AppState: ObservableObject {
 
-    @Published var tab: JddTab = .map
-    @Published var path: [JddRoute] = []
+    let nav = AppNavigation()
+
+    var tab: JddTab {
+        get { nav.tab }
+        set { nav.tab = newValue }
+    }
+    var path: [JddRoute] {
+        get { nav.path }
+        set { nav.path = newValue }
+    }
 
     let tickets: TicketStore
     let plans: PlanStore
@@ -84,22 +115,41 @@ final class AppState: ObservableObject {
     func select(_ tab: JddTab) {
         if tab == .studios {
             // 工坊是加号入口：直接进工坊页（它本身也是一级 tab）
-            self.tab = .studios
-            path.removeAll()
+            nav.tab = .studios
+            nav.path.removeAll()
             return
         }
-        if self.tab != tab {
-            path.removeAll()
+        if nav.tab != tab {
+            nav.path.removeAll()
         }
-        self.tab = tab
+        nav.tab = tab
     }
 
     func push(_ route: JddRoute) {
-        path.append(route)
+        nav.path.append(route)
     }
 
     func popToRoot() {
-        path.removeAll()
+        nav.path.removeAll()
+    }
+
+    /// 外观偏好（主题色 / 字号 / 界面大小）变更后触发全页重绘。
+    func notifyAppearance() {
+        objectWillChange.send()
+    }
+
+    // MARK: - 派生统计缓存
+
+    private var statsCache: [String: (revision: Int, stats: MapStats)] = [:]
+
+    /// 按记录版本号缓存 MapStats：「我的」「地图」「全屏地图」反复重建时不再重复解析城市与聚合。
+    func cachedStats(key: String = "all", _ build: () -> MapStats) -> MapStats {
+        let rev = tickets.revision
+        if let hit = statsCache[key], hit.revision == rev { return hit.stats }
+        let value = build()
+        if statsCache.count >= 8 { statsCache.removeAll(keepingCapacity: true) }
+        statsCache[key] = (rev, value)
+        return value
     }
 
     /// 「预估里程」写回：只补 km 为空的记录。
@@ -131,6 +181,8 @@ final class AppSettings: ObservableObject {
         static let profileName = "jdd-profile-name.v1"
         static let profileAvatar = "jdd-profile-avatar.v1"
         static let fontScale = "jdd-font-scale.v1"
+        static let colorMode = "jdd-color-mode.v1"
+        static let uiScale = "jdd-ui-scale.v1"
     }
 
     @Published var theme: String {
@@ -143,7 +195,19 @@ final class AppSettings: ObservableObject {
         didSet { defaults.set(profileAvatar, forKey: Key.profileAvatar) }
     }
     @Published var fontScale: Int {
-        didSet { defaults.set(fontScale, forKey: Key.fontScale) }
+        didSet {
+            defaults.set(fontScale, forKey: Key.fontScale)
+            JddRuntime.fontScale = Double(fontScale) / 100.0
+        }
+    }
+    @Published var colorMode: String {
+        didSet {
+            defaults.set(colorMode, forKey: Key.colorMode)
+            JddRuntime.colorMode = colorMode
+        }
+    }
+    @Published var uiScale: Int {
+        didSet { defaults.set(uiScale, forKey: Key.uiScale) }
     }
 
     private let defaults: UserDefaults
@@ -155,7 +219,15 @@ final class AppSettings: ObservableObject {
         let name = defaults.string(forKey: Key.profileName) ?? ""
         profileName = name.isEmpty ? "TraceDot用户" : name
         profileAvatar = defaults.string(forKey: Key.profileAvatar) ?? "0"
-        fontScale = defaults.object(forKey: Key.fontScale) as? Int ?? 100
+        let storedFont = defaults.object(forKey: Key.fontScale) as? Int ?? 100
+        fontScale = [90, 100, 112, 124].contains(storedFont) ? storedFont : 100
+        let storedColor = defaults.string(forKey: Key.colorMode) ?? "dynamic"
+        colorMode = JddColorSeed.seed(for: storedColor) != nil || storedColor == "dynamic" ? storedColor : "dynamic"
+        let storedUi = defaults.object(forKey: Key.uiScale) as? Int ?? 100
+        uiScale = min(110, max(80, storedUi))
+        // 在首个视图求值前写入运行时外观，避免首帧用默认色板/字号
+        JddRuntime.colorMode = colorMode
+        JddRuntime.fontScale = Double(fontScale) / 100.0
     }
 
     var colorScheme: ColorScheme? {

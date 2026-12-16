@@ -75,7 +75,8 @@ struct PlanDetailView: View {
                                     Spacer(minLength: 0)
                                 }
 
-                                ForEach(Array(day.items.enumerated()), id: \.offset) { _, item in
+                                ForEach(day.items.indices, id: \.self) { index in
+                                    let item = day.items[index]
                                     HStack(alignment: .top, spacing: 10) {
                                         Text(item.time.isEmpty ? "—" : item.time)
                                             .font(.system(size: 11, weight: .semibold).monospacedDigit())
@@ -101,7 +102,8 @@ struct PlanDetailView: View {
 
                         if !plan.tips.isEmpty {
                             block("提示") {
-                                ForEach(Array(plan.tips.enumerated()), id: \.offset) { _, tip in
+                                ForEach(plan.tips.indices, id: \.self) { index in
+                                    let tip = plan.tips[index]
                                     HStack(alignment: .top, spacing: 6) {
                                         Text("·").foregroundColor(c.orange)
                                         Text(tip).font(JddFont.bodySm).foregroundColor(c.text2)
@@ -113,7 +115,8 @@ struct PlanDetailView: View {
 
                         if !plan.packingGroups.isEmpty {
                             block("行李") {
-                                ForEach(Array(plan.packingGroups.enumerated()), id: \.offset) { _, group in
+                                ForEach(plan.packingGroups.indices, id: \.self) { index in
+                                    let group = plan.packingGroups[index]
                                     VStack(alignment: .leading, spacing: 4) {
                                         Text(group.0)
                                             .font(.system(size: 11, weight: .semibold))

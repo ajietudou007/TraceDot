@@ -28,13 +28,20 @@ targets:
     sources:
       - path: Jidiandian
         excludes:
-          - "Resources"
-    resources:
-      - path: Jidiandian/Resources
+          - "AppResources"
+      # 整个资源目录按「文件夹引用」打包，保留票面渲染器的相对路径
+      # （AppResources/ticket/www/... 与 AppResources/ticket/data/...）
+      # 注意：不能叫 Resources —— 扁平 .app 根目录出现 Resources 目录会让 codesign 报
+      # “bundle format unrecognized, invalid, or unsuitable”。
+      - path: Jidiandian/AppResources
+        type: folder
+        buildPhase: resources
     settings:
       base:
         PRODUCT_NAME: Jidiandian
         PRODUCT_BUNDLE_IDENTIFIER: top.jidiandian.app
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: ""
     info:
       path: Jidiandian/Info.plist
       properties:
@@ -42,14 +49,18 @@ targets:
         CFBundleShortVersionString: "$(MARKETING_VERSION)"
         CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
         UILaunchScreen:
-          UIColorName: ""
-        # 仅竖屏：iPhone 直板机
+          UIColorName: LaunchBackground
+          UIImageName: LaunchLogo
+        # 默认仅竖屏；全屏地图页由 AppDelegate 临时放开横屏（需在 plist 声明以获系统允许）
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
         UIRequiresFullScreen: true
         UIStatusBarStyle: UIStatusBarStyleDefault
         UIFileSharingEnabled: true
         LSSupportsOpeningDocumentsInPlace: true
+        NSPhotoLibraryAddUsageDescription: 把生成的票面图片存进照片
         ITSAppUsesNonExemptEncryption: false
         UIApplicationSceneManifest:
           UIApplicationSupportsMultipleScenes: false
