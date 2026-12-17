@@ -35,6 +35,8 @@ enum JddRoute: Hashable {
     case planDetail(String)
     /// 工坊：`editing` 有值时为「编辑既有票根」。
     case workshop(WorkshopKind, String?)
+    /// 列车水牌制作工坊（V6.3.0）
+    case plate
 }
 
 enum WorkshopKind: String, Hashable, CaseIterable {

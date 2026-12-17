@@ -124,23 +124,22 @@ struct VenueWorkshopView: View {
                 WsStyleChips(title: "票面模板", options: kind.styles, selection: $style)
             },
             form: {
-                WsSegmented(labels: Self.kinds.map { $0.label }, selected: $kindLabel)
-                    .padding(.horizontal, 16)
-                    .onChange(of: kindLabel) { _ in
-                        style = kind.defaultStyle
-                        error = nil
-                    }
-
-                card("01", "票面内容", fields: kind.fields, c: c) {
-                    Text("电影要填影片名 / 影院 / 城市；景区要填名称 / 城市 / 区县；演出要填名称 / 场馆 / 城市。")
-                        .font(JddFont.caption)
-                        .foregroundColor(c.text3)
+                WsGroupBox("票种") {
+                    WsSegmented(labels: Self.kinds.map { $0.label }, selected: $kindLabel)
+                        .padding(.horizontal, 12)
+                        .padding(.vertical, 10)
+                }
+                .onChange(of: kindLabel) { _ in
+                    style = kind.defaultStyle
+                    error = nil
                 }
 
-                card("02", "票据细节", fields: kind.details, c: c) {
-                    Text("这些字段只上票面细节，不参与筛选；备注会追加到记录备注。")
-                        .font(JddFont.caption)
-                        .foregroundColor(c.text3)
+                WsGroupBox("01 · 票面内容", footer: "电影要填影片名 / 影院 / 城市；景区要填名称 / 城市 / 区县；演出要填名称 / 场馆 / 城市。") {
+                    WsFieldRows(fields: kind.fields, values: $values)
+                }
+
+                WsGroupBox("02 · 票据细节", footer: "这些字段只上票面细节，不参与筛选；备注会追加到记录备注。") {
+                    WsFieldRows(fields: kind.details, values: $values)
                 }
 
                 posterBox(c)
@@ -163,76 +162,75 @@ struct VenueWorkshopView: View {
     private func posterBox(_ c: JddPalette) -> some View {
         let isMovie = kindLabel == "电影"
         let hasTitle = values.text("title") != nil
-        VStack(alignment: .leading, spacing: 10) {
-            HStack(alignment: .center, spacing: 12) {
-                ZStack {
-                    RoundedRectangle(cornerRadius: JddRadius.r3).fill(c.line2.opacity(0.45))
-                    if let poster {
-                        Image(uiImage: poster)
-                            .resizable()
-                            .scaledToFill()
-                            .frame(width: 62, height: 84)
-                            .clipShape(RoundedRectangle(cornerRadius: JddRadius.r3))
-                    } else if posterBusy {
-                        ProgressView()
-                            .tint(c.blue)
-                    } else {
-                        Text("暂无图片")
+        WsGroupBox(
+            "票面海报",
+            footer: posterNote ?? (isMovie
+                 ? "填写影片名后联网匹配海报（OMDb，中文片名会先转英文），也可上传本地图片。"
+                 : "暂不支持联网获取，请上传本地图片。")
+        ) {
+            VStack(alignment: .leading, spacing: 12) {
+                HStack(spacing: 12) {
+                    ZStack {
+                        RoundedRectangle(cornerRadius: 8, style: .continuous).fill(c.surface2)
+                        if let poster {
+                            Image(uiImage: poster)
+                                .resizable()
+                                .scaledToFill()
+                                .frame(width: 54, height: 72)
+                                .clipShape(RoundedRectangle(cornerRadius: 8, style: .continuous))
+                        } else if posterBusy {
+                            ProgressView()
+                                .tint(c.blue)
+                        } else {
+                            Image(systemName: "photo")
+                                .font(.system(size: 16))
+                                .foregroundColor(c.text3)
+                        }
+                    }
+                    .frame(width: 54, height: 72)
+                    .clipShape(RoundedRectangle(cornerRadius: 8, style: .continuous))
+
+                    VStack(alignment: .leading, spacing: 3) {
+                        Text("海报图片")
+                            .font(.system(size: 15 * JddFont.scale))
+                            .foregroundColor(c.text)
+                        Text(poster != nil ? "已设置，随票面一起保存" : "未设置")
                             .font(JddFont.caption)
                             .foregroundColor(c.text3)
                     }
+                    Spacer(minLength: 0)
                 }
-                .frame(width: 62, height: 84)
-                .clipShape(RoundedRectangle(cornerRadius: JddRadius.r3))
-
-                VStack(alignment: .leading, spacing: 4) {
-                    Text("票面海报")
-                        .font(JddFont.cardTitle)
-                        .foregroundColor(c.text)
-                    Text(posterNote ?? (isMovie
-                         ? "填写影片名后联网匹配海报（OMDb，中文片名会先转英文），也可上传本地图片。"
-                         : "暂不支持联网获取，请上传本地图片。"))
-                        .font(JddFont.bodySm)
-                        .foregroundColor(posterNote != nil ? c.blue : c.text3)
-                        .lineSpacing(3)
-                        .fixedSize(horizontal: false, vertical: true)
-                }
-                .frame(maxWidth: .infinity, alignment: .leading)
-            }
-            HStack(spacing: 8) {
-                if isMovie && hasTitle {
-                    posterButton(posterBusy ? "匹配中…" : "自动填充海报", primary: true, c: c) {
-                        if !posterBusy { fetchPoster() }
+                HStack(spacing: 8) {
+                    if isMovie && hasTitle {
+                        posterButton(posterBusy ? "匹配中…" : "自动填充海报", primary: true, c: c) {
+                            if !posterBusy { fetchPoster() }
+                        }
+                    }
+                    PhotosPicker(selection: $posterItem, matching: .images) {
+                        posterLabel("上传本地图片", primary: false, c: c)
+                    }
+                    .buttonStyle(.plain)
+                    posterButton("清除", primary: false, c: c) {
+                        posterGen += 1
+                        posterBusy = false
+                        poster = nil
+                        posterUrl = nil
+                        posterNote = "已清除海报"
                     }
                 }
-                PhotosPicker(selection: $posterItem, matching: .images) {
-                    posterLabel("上传本地图片", primary: false, c: c)
-                }
-                .buttonStyle(.plain)
-                posterButton("清除", primary: false, c: c) {
-                    posterGen += 1
-                    posterBusy = false
-                    poster = nil
-                    posterUrl = nil
-                    posterNote = "已清除海报"
-                }
             }
+            .padding(.horizontal, 16)
+            .padding(.vertical, 12)
         }
-        .padding(14)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .background(RoundedRectangle(cornerRadius: JddRadius.r4, style: .continuous).fill(c.card))
-        .overlay(RoundedRectangle(cornerRadius: JddRadius.r4, style: .continuous).stroke(c.line2, lineWidth: 1))
-        .padding(.horizontal, 16)
     }
 
     private func posterLabel(_ title: String, primary: Bool, c: JddPalette) -> some View {
         Text(title)
-            .font(.system(size: 11, weight: .semibold))
-            .foregroundColor(primary ? .white : c.text)
-            .padding(.horizontal, 10)
-            .frame(height: 32)
-            .background(RoundedRectangle(cornerRadius: 9).fill(primary ? c.blueDeep : c.bg))
-            .overlay(RoundedRectangle(cornerRadius: 9).stroke(primary ? c.blue : c.line, lineWidth: 1))
+            .font(.system(size: 12 * JddFont.scale, weight: .semibold))
+            .foregroundColor(primary ? .white : c.blueDeep)
+            .padding(.horizontal, 12)
+            .frame(height: 34)
+            .background(RoundedRectangle(cornerRadius: 10, style: .continuous).fill(primary ? c.blue : c.blueSoft))
     }
 
     private func posterButton(_ title: String, primary: Bool, c: JddPalette, action: @escaping () -> Void) -> some View {
@@ -302,31 +300,6 @@ struct VenueWorkshopView: View {
         return UIGraphicsImageRenderer(size: target, format: format).image { _ in
             image.draw(in: CGRect(origin: .zero, size: target))
         }
-    }
-
-    private func card<Footer: View>(
-        _ index: String,
-        _ title: String,
-        fields: [WsField],
-        c: JddPalette,
-        @ViewBuilder footer: () -> Footer
-    ) -> some View {
-        VStack(alignment: .leading, spacing: 10) {
-            HStack(spacing: 8) {
-                JddSectionHead(title: index)
-                Text(title)
-                    .font(JddFont.caption)
-                    .kerning(1.2)
-                    .foregroundColor(c.text3)
-                Spacer(minLength: 0)
-            }
-            WsFieldGrid(fields: fields, values: $values)
-            footer()
-        }
-        .padding(14)
-        .background(RoundedRectangle(cornerRadius: JddRadius.r4, style: .continuous).fill(c.card))
-        .overlay(RoundedRectangle(cornerRadius: JddRadius.r4, style: .continuous).stroke(c.line2, lineWidth: 1))
-        .padding(.horizontal, 16)
     }
 
     // MARK: - 回填 / 提交

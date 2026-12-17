@@ -39,8 +39,11 @@ private struct RootBody: View {
                         ProfileScreen().tabLayer(nav.tab == .profile)
                     }
                     if visited.contains(.studios) {
-                        StudiosScreen { kind in app.push(.workshop(kind, nil)) }
-                            .tabLayer(nav.tab == .studios)
+                        StudiosScreen(
+                            onOpen: { kind in app.push(.workshop(kind, nil)) },
+                            onOpenPlate: { app.push(.plate) }
+                        )
+                        .tabLayer(nav.tab == .studios)
                     }
                 }
                 // 各页自带页头，一级页不占用系统导航栏
@@ -80,6 +83,8 @@ private struct RootBody: View {
             PlanDetailView(planId: id)
         case let .workshop(kind, editingId):
             workshop(kind, editingId: editingId)
+        case .plate:
+            PlateWorkshopView()
         }
     }
 

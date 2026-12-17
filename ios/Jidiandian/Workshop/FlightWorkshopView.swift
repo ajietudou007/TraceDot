@@ -133,39 +133,25 @@ struct FlightWorkshopView: View {
             onSave: { Task { await save() } },
             params: {
                 WsStyleChips(title: "票面样式", options: Self.styles, selection: $style)
+                WsDivider()
                 WsStyleChips(title: "主题色", options: Self.tones, selection: $tone)
+                WsDivider()
                 HStack(spacing: 8) {
                     JddChip(text: "二维码", active: showQr) { showQr.toggle() }
                     JddChip(text: "条形码", active: showBar) { showBar.toggle() }
                     Spacer(minLength: 0)
-                    if !tone.isEmpty {
-                        Text("已指定主题色")
-                            .font(JddFont.caption)
-                            .foregroundColor(c.text3)
-                    } else {
-                        Text("跟随航司配色")
-                            .font(JddFont.caption)
-                            .foregroundColor(c.text3)
-                    }
+                    Text(tone.isEmpty ? "跟随航司配色" : "已指定主题色")
+                        .font(JddFont.caption)
+                        .foregroundColor(c.text3)
                 }
+                .padding(.horizontal, 16)
+                .padding(.vertical, 12)
             },
             form: {
                 ForEach(sections) { section in
-                    VStack(alignment: .leading, spacing: 10) {
-                        HStack(spacing: 8) {
-                            JddSectionHead(title: section.title)
-                            Text(section.en)
-                                .font(JddFont.caption)
-                                .kerning(1.2)
-                                .foregroundColor(c.text3)
-                            Spacer(minLength: 0)
-                        }
-                        WsFieldGrid(fields: section.fields, values: $values)
+                    WsGroupBox("\(section.title) · \(section.en)") {
+                        WsFieldRows(fields: section.fields, values: $values)
                     }
-                    .padding(14)
-                    .background(RoundedRectangle(cornerRadius: JddRadius.r4, style: .continuous).fill(c.card))
-                    .overlay(RoundedRectangle(cornerRadius: JddRadius.r4, style: .continuous).stroke(c.line2, lineWidth: 1))
-                    .padding(.horizontal, 16)
                 }
 
                 ocrCard(c)
@@ -189,42 +175,30 @@ struct FlightWorkshopView: View {
 
     @ViewBuilder
     private func ocrCard(_ c: JddPalette) -> some View {
-        VStack(alignment: .leading, spacing: 10) {
-            HStack(spacing: 8) {
-                JddSectionHead(title: "F")
-                Text("登机牌照片识别")
-                    .font(JddFont.caption)
-                    .kerning(1.2)
-                    .foregroundColor(c.text3)
-                Spacer(minLength: 0)
-            }
-            Text("上传登机牌照片，离线识别航班号、机场、航站楼、登机口、座位与姓名，结果填入上方表单。")
-                .font(JddFont.caption)
-                .foregroundColor(c.text3)
-                .lineSpacing(5)
+        WsGroupBox(
+            "F · 登机牌照片识别",
+            footer: "上传登机牌照片，离线识别航班号、机场、航站楼、登机口、座位与姓名，结果填入上方表单。"
+        ) {
             HStack(spacing: 8) {
                 PhotosPicker(selection: $photoItem, matching: .images) {
                     HStack(spacing: 5) {
                         if recognizing { ProgressView().scaleEffect(0.7) }
                         Image(systemName: "camera.viewfinder")
-                            .font(.system(size: 11, weight: .semibold))
+                            .font(.system(size: 12, weight: .semibold))
                         Text(recognizing ? "正在识别…" : "上传登机牌照片")
-                            .font(.system(size: 11, weight: .semibold))
+                            .font(.system(size: 12 * JddFont.scale, weight: .semibold))
                     }
                     .foregroundColor(recognizing ? c.text3 : c.blueDeep)
                     .frame(maxWidth: .infinity)
                     .frame(height: 36)
-                    .background(RoundedRectangle(cornerRadius: 9).fill(c.bg))
-                    .overlay(RoundedRectangle(cornerRadius: 9).stroke(c.line, lineWidth: 1))
+                    .background(RoundedRectangle(cornerRadius: 10, style: .continuous).fill(c.blueSoft))
                 }
                 .buttonStyle(.plain)
                 .disabled(recognizing)
             }
+            .padding(.horizontal, 16)
+            .padding(.vertical, 12)
         }
-        .padding(14)
-        .background(RoundedRectangle(cornerRadius: JddRadius.r4, style: .continuous).fill(c.card))
-        .overlay(RoundedRectangle(cornerRadius: JddRadius.r4, style: .continuous).stroke(c.line2, lineWidth: 1))
-        .padding(.horizontal, 16)
     }
 
     private func showNote(_ msg: String) {

@@ -97,9 +97,152 @@ enum WsDate {
     static func today() -> String { string(Date()) }
 }
 
-// MARK: - 工坊骨架
+// MARK: - iOS 设置风格基础件
 
-/// 原型 S09 的通用骨架：顶栏（返回 / 居中标题 / 实时状态）+ 吸顶票面 + 票面参数 + 分节字段卡 + 吸底保存。
+/// 分组列表页底色：浅色用系统分组灰、深色回落深底，保留极淡品牌氛围。
+struct WsGroupedBackground: View {
+    let scheme: ColorScheme
+
+    var body: some View {
+        ZStack {
+            (scheme == .dark ? Color(hex: 0x0B1017) : Color(hex: 0xF2F4F8)).ignoresSafeArea()
+            if scheme == .dark {
+                RadialGradient(
+                    colors: [Color(hex: 0x5E9EFF, alpha: 0.14), .clear],
+                    center: UnitPoint(x: 0.85, y: 0.03),
+                    startRadius: 8,
+                    endRadius: 340
+                )
+                .ignoresSafeArea()
+            } else {
+                RadialGradient(
+                    colors: [Color(hex: 0x5E9EFF, alpha: 0.10), .clear],
+                    center: UnitPoint(x: 0.85, y: 0.03),
+                    startRadius: 8,
+                    endRadius: 360
+                )
+                .ignoresSafeArea()
+            }
+        }
+    }
+}
+
+/// 设置风格分组：小标题在上、圆角卡片居中、说明脚注在下（对应系统「设置」的分组列表）。
+struct WsGroupBox<Content: View>: View {
+    let title: String
+    var footer: String = ""
+    @ViewBuilder var content: () -> Content
+    @Environment(\.colorScheme) private var scheme
+
+    init(_ title: String, footer: String = "", @ViewBuilder content: @escaping () -> Content) {
+        self.title = title
+        self.footer = footer
+        self.content = content
+    }
+
+    var body: some View {
+        let c = JddPalette.of(scheme)
+        VStack(alignment: .leading, spacing: 8) {
+            Text(title)
+                .font(JddFont.groupTitle)
+                .kerning(0.72)
+                .foregroundColor(c.text2)
+                .padding(.horizontal, 14)
+
+            VStack(spacing: 0) {
+                content()
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(c.card))
+            .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).stroke(c.line2, lineWidth: 0.8))
+            .jddShadow(1.5, scheme: scheme)
+
+            if !footer.isEmpty {
+                Text(footer)
+                    .font(.system(size: 11 * JddFont.scale))
+                    .foregroundColor(c.text3)
+                    .lineSpacing(3)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.horizontal, 14)
+                    .padding(.top, 1)
+            }
+        }
+        .padding(.horizontal, 16)
+    }
+}
+
+/// 行间细分隔线：左侧缩进 16，和系统设置列表一致。
+struct WsDivider: View {
+    var inset: CGFloat = 16
+    @Environment(\.colorScheme) private var scheme
+
+    var body: some View {
+        let c = JddPalette.of(scheme)
+        Rectangle()
+            .fill(c.line2)
+            .frame(height: 0.6)
+            .padding(.leading, inset)
+    }
+}
+
+/// 预览限位框：固定高度的预览区，内部等比缩放并居中，
+/// 避免长票面占半屏、短水牌只露一条。
+struct WsPreviewBox<Content: View>: View {
+    var height: CGFloat = 210
+    @ViewBuilder var content: () -> Content
+    @Environment(\.colorScheme) private var scheme
+
+    var body: some View {
+        let c = JddPalette.of(scheme)
+        content()
+            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .center)
+            .frame(height: height)
+            .padding(.horizontal, 12)
+            .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(c.card))
+            .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).stroke(c.line2, lineWidth: 0.8))
+            .jddShadow(1.5, scheme: scheme)
+            .padding(.horizontal, 16)
+            .padding(.top, 10)
+    }
+}
+
+/// 设置风格行：左侧标题、右侧内容（值 / 输入 / 选择），最小高 46。
+struct WsRow<Content: View>: View {
+    let label: String
+    var required: Bool = false
+    var minHeight: CGFloat = 46
+    @ViewBuilder var content: () -> Content
+    @Environment(\.colorScheme) private var scheme
+
+    var body: some View {
+        let c = JddPalette.of(scheme)
+        HStack(spacing: 10) {
+            HStack(spacing: 2) {
+                Text(label)
+                    .font(.system(size: 15 * JddFont.scale))
+                    .foregroundColor(c.text)
+                if required {
+                    Text("*")
+                        .font(.system(size: 15 * JddFont.scale))
+                        .foregroundColor(c.orange)
+                }
+            }
+            .lineLimit(1)
+            .minimumScaleFactor(0.8)
+            .layoutPriority(1)
+
+            Spacer(minLength: 8)
+
+            content()
+        }
+        .padding(.horizontal, 16)
+        .frame(minHeight: minHeight)
+    }
+}
+
+// MARK: - 工坊骨架（iOS 设置风格）
+
+/// 工坊通用骨架：顶栏 + 票面预览 + 票面参数分组 + 分节设置卡 + 吸底保存。
 struct WorkshopScaffold<Params: View, Form: View>: View {
 
     let title: String
@@ -121,20 +264,22 @@ struct WorkshopScaffold<Params: View, Form: View>: View {
             topBar
 
             ScrollView {
-                VStack(alignment: .leading, spacing: 14) {
-                    // 吸顶票面：与安卓一致，票面在滚动区最上方，顶栏吸顶不随页面滚走
-                    TicketFaceView(record: preview, mode: "preview", corner: 12)
-                        .padding(.horizontal, 16)
-                        .padding(.top, 4)
+                VStack(alignment: .leading, spacing: 20) {
+                    WsPreviewBox {
+                        TicketFaceView(record: preview, mode: "preview", corner: 14)
+                    }
 
-                    paramsCard
+                    WsGroupBox("票面参数") {
+                        params()
+                    }
+
                     form()
 
                     if let error {
                         Text(error)
-                            .font(JddFont.caption)
+                            .font(JddFont.bodySm)
                             .foregroundColor(c.danger)
-                            .padding(.horizontal, 4)
+                            .padding(.horizontal, 16)
                     }
 
                     Text("票根编号 \(serial) · 存入后进入珍藏册与账本")
@@ -144,33 +289,32 @@ struct WorkshopScaffold<Params: View, Form: View>: View {
                         .frame(maxWidth: .infinity)
                         .padding(.top, 2)
                 }
-                .padding(.bottom, 24)
+                .padding(.bottom, 26)
             }
             .scrollIndicators(.hidden)
 
             saveBar
         }
-        .background(JddPageBackground(scheme: scheme))
+        .background(WsGroupedBackground(scheme: scheme))
         .navigationBarBackButtonHidden(true)
         .toolbar(.hidden, for: .navigationBar)
     }
 
     private var topBar: some View {
         let c = JddPalette.of(scheme)
-        return HStack(spacing: 10) {
+        return HStack(spacing: 8) {
             JddIconButton(icon: JddIcon.chevronLeft, desc: "返回") { onBack() }
-            Spacer(minLength: 0)
-            VStack(spacing: 1) {
+            VStack(alignment: .leading, spacing: 2) {
                 Text(title)
                     .font(JddFont.sectionTitle)
-                    .kerning(0.7)
-                    .foregroundColor(c.text)
-                Text(editing ? "编辑既有票根" : "新建票根")
+                    .kerning(0.8)
+                    .foregroundColor(c.navy)
+                Text(editing ? "编辑既有票根" : "新建票根 · 实时渲染")
                     .font(JddFont.caption)
-                    .kerning(1.2)
+                    .kerning(0.8)
                     .foregroundColor(c.text3)
             }
-            Spacer(minLength: 0)
+            Spacer(minLength: 4)
             if let onExport {
                 JddIconButton(icon: JddIcon.download, desc: "导出票面到相册", tint: c.blue) {
                     onExport()
@@ -179,28 +323,9 @@ struct WorkshopScaffold<Params: View, Form: View>: View {
                 Color.clear.frame(width: 38, height: 38)
             }
         }
-        .padding(.horizontal, 16)
-        .padding(.top, 8)
-        .padding(.bottom, 10)
-    }
-
-    private var paramsCard: some View {
-        let c = JddPalette.of(scheme)
-        return VStack(alignment: .leading, spacing: 10) {
-            HStack(spacing: 8) {
-                JddSectionHead(title: "票面参数")
-                Spacer(minLength: 0)
-                Text("实时渲染")
-                    .font(JddFont.eyebrow)
-                    .kerning(1.6)
-                    .foregroundColor(c.text3)
-            }
-            params()
-        }
-        .padding(14)
-        .background(RoundedRectangle(cornerRadius: JddRadius.r4, style: .continuous).fill(c.card))
-        .overlay(RoundedRectangle(cornerRadius: JddRadius.r4, style: .continuous).stroke(c.line2, lineWidth: 1))
-        .padding(.horizontal, 16)
+        .padding(.horizontal, 8)
+        .padding(.top, 6)
+        .padding(.bottom, 8)
     }
 
     private var saveBar: some View {
@@ -216,54 +341,31 @@ struct WorkshopScaffold<Params: View, Form: View>: View {
     }
 }
 
-// MARK: - 表单字段
+// MARK: - 表单字段（设置风格单列行）
 
-struct WsFieldGrid: View {
+/// 字段分组：每行一条设置项，行间细分隔线。
+struct WsFieldRows: View {
 
     let fields: [WsField]
     @Binding var values: WsValues
-    @Environment(\.colorScheme) private var scheme
-
-    /// 按原型分行：`full` 独占一行，其余两两成行。
-    private var rows: [[WsField]] {
-        var out: [[WsField]] = []
-        var buffer: [WsField] = []
-        for f in fields {
-            if f.full {
-                if !buffer.isEmpty { out.append(buffer); buffer = [] }
-                out.append([f])
-            } else {
-                buffer.append(f)
-                if buffer.count == 2 { out.append(buffer); buffer = [] }
-            }
-        }
-        if !buffer.isEmpty { out.append(buffer) }
-        return out
-    }
 
     var body: some View {
-        VStack(spacing: 10) {
-            ForEach(rows.indices, id: \.self) { index in
-                let row = rows[index]
-                HStack(alignment: .top, spacing: 10) {
-                    ForEach(row) { field in
-                        WsFieldInput(field: field, values: $values)
-                    }
-                    if row.count == 1 && !row[0].full {
-                        Spacer(minLength: 0).frame(maxWidth: .infinity)
-                    }
+        VStack(spacing: 0) {
+            ForEach(Array(fields.enumerated()), id: \.element.id) { index, field in
+                WsFieldRow(field: field, values: $values)
+                if index < fields.count - 1 {
+                    WsDivider()
                 }
             }
         }
     }
 }
 
-private struct WsFieldInput: View {
+private struct WsFieldRow: View {
 
     let field: WsField
     @Binding var values: WsValues
     @Environment(\.colorScheme) private var scheme
-    @FocusState private var focused: Bool
 
     private var value: Binding<String> {
         Binding(
@@ -274,41 +376,42 @@ private struct WsFieldInput: View {
 
     var body: some View {
         let c = JddPalette.of(scheme)
-        VStack(alignment: .leading, spacing: 5) {
-            HStack(spacing: 3) {
-                Text(field.label)
-                    .font(JddFont.caption)
-                    .kerning(0.8)
-                    .foregroundColor(c.text3)
-                if field.required {
-                    Text("*").font(JddFont.caption).foregroundColor(c.orange)
-                }
-                Spacer(minLength: 0)
+        switch field.kind {
+        case .date:
+            WsRow(label: field.label, required: field.required) {
+                dateControl(c)
             }
-
-            switch field.kind {
-            case .date:
-                dateField(c)
-            case let .options(options):
-                optionsField(c, options: options)
-            default:
-                TextField(field.placeholder.isEmpty ? field.label : field.placeholder, text: value)
-                    .font(field.mono ? .system(size: 14, weight: .regular).monospacedDigit() : JddFont.body)
-                    .foregroundColor(c.text)
-                    .keyboardType(field.kind == .number ? .decimalPad : .default)
-                    .autocorrectionDisabled()
-                    .focused($focused)
-                    .padding(.horizontal, 10)
-                    .frame(height: 42)
-                    .background(RoundedRectangle(cornerRadius: 10).fill(c.surface))
-                    .overlay(RoundedRectangle(cornerRadius: 10).stroke(focused ? c.blue : c.line, lineWidth: 1))
+        case let .options(options):
+            WsRow(label: field.label, required: field.required) {
+                optionsControl(c, options: options)
+            }
+        default:
+            WsRow(label: field.label, required: field.required) {
+                TextField(
+                    "",
+                    text: value,
+                    prompt: Text(field.placeholder.isEmpty ? "未填写" : field.placeholder)
+                        .foregroundColor(c.text3)
+                )
+                .font(field.mono
+                      ? .system(size: 15 * JddFont.scale, weight: .regular).monospacedDigit()
+                      : .system(size: 15 * JddFont.scale))
+                .foregroundColor(c.text)
+                .multilineTextAlignment(.trailing)
+                .keyboardType(field.kind == .number ? .decimalPad : .default)
+                .autocorrectionDisabled()
+                .frame(maxWidth: 232, alignment: .trailing)
             }
         }
-        .frame(maxWidth: .infinity, alignment: .leading)
     }
 
-    private func dateField(_ c: JddPalette) -> some View {
-        HStack(spacing: 6) {
+    private func dateControl(_ c: JddPalette) -> some View {
+        HStack(spacing: 8) {
+            if values[field.key].isEmpty {
+                Button("今天") { values[field.key] = WsDate.today() }
+                    .font(.system(size: 13 * JddFont.scale, weight: .medium))
+                    .foregroundColor(c.blue)
+            }
             DatePicker(
                 "",
                 selection: Binding(
@@ -320,45 +423,32 @@ private struct WsFieldInput: View {
             .labelsHidden()
             .datePickerStyle(.compact)
             .environment(\.locale, Locale(identifier: "zh_CN"))
-            if values[field.key].isEmpty {
-                Button("今天") { values[field.key] = WsDate.today() }
-                    .font(JddFont.caption)
-                    .foregroundColor(c.blue)
-            }
         }
-        .padding(.horizontal, 8)
-        .frame(height: 42)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .background(RoundedRectangle(cornerRadius: 10).fill(c.surface))
-        .overlay(RoundedRectangle(cornerRadius: 10).stroke(c.line, lineWidth: 1))
     }
 
-    private func optionsField(_ c: JddPalette, options: [String]) -> some View {
-        Menu {
+    private func optionsControl(_ c: JddPalette, options: [String]) -> some View {
+        let current = values[field.key]
+        return Menu {
             ForEach(options, id: \.self) { option in
                 Button(option) { values[field.key] = option }
             }
         } label: {
             HStack(spacing: 4) {
-                Text(values[field.key].isEmpty ? (field.placeholder.isEmpty ? "请选择" : field.placeholder) : values[field.key])
-                    .font(JddFont.body)
-                    .foregroundColor(values[field.key].isEmpty ? c.text3 : c.text)
+                Text(current.isEmpty ? (field.placeholder.isEmpty ? "请选择" : field.placeholder) : current)
+                    .font(.system(size: 15 * JddFont.scale))
+                    .foregroundColor(current.isEmpty ? c.text3 : c.text2)
                     .lineLimit(1)
-                Spacer(minLength: 0)
-                Image(systemName: JddIcon.chevronDown)
-                    .font(.system(size: 10, weight: .semibold))
+                Image(systemName: "chevron.up.chevron.down")
+                    .font(.system(size: 11, weight: .semibold))
                     .foregroundColor(c.text3)
             }
-            .padding(.horizontal, 10)
-            .frame(height: 42)
-            .background(RoundedRectangle(cornerRadius: 10).fill(c.surface))
-            .overlay(RoundedRectangle(cornerRadius: 10).stroke(c.line, lineWidth: 1))
         }
     }
 }
 
 // MARK: - 样式选择（票面模板 / 票种）
 
+/// 票面模板 / 主题色选择：卡片内一行标题 + 横向芯片条。
 struct WsStyleChips: View {
 
     let title: String
@@ -367,11 +457,11 @@ struct WsStyleChips: View {
     @Environment(\.colorScheme) private var scheme
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 7) {
+        let c = JddPalette.of(scheme)
+        VStack(alignment: .leading, spacing: 9) {
             Text(title)
-                .font(JddFont.caption)
-                .kerning(0.8)
-                .foregroundColor(JddPalette.of(scheme).text3)
+                .font(.system(size: 15 * JddFont.scale))
+                .foregroundColor(c.text)
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack(spacing: 7) {
                     ForEach(options.indices, id: \.self) { index in
@@ -381,10 +471,13 @@ struct WsStyleChips: View {
                 }
             }
         }
+        .padding(.horizontal, 16)
+        .padding(.vertical, 12)
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 }
 
-/// 分段选择（票种切换，原型 .seg）：白底等分格，选中蓝底白字。
+/// 分段选择（票种切换）：系统设置风格——浅灰轨道 + 白色选中滑块。
 struct WsSegmented: View {
 
     let labels: [String]
@@ -393,25 +486,32 @@ struct WsSegmented: View {
 
     var body: some View {
         let c = JddPalette.of(scheme)
-        HStack(spacing: 4) {
+        HStack(spacing: 2) {
             ForEach(labels, id: \.self) { label in
                 let on = label == selected
                 Button {
                     selected = label
                 } label: {
                     Text(label)
-                        .font(.system(size: 12, weight: .semibold))
-                        .foregroundColor(on ? .white : c.text)
+                        .font(.system(size: 13 * JddFont.scale, weight: on ? .semibold : .regular))
+                        .foregroundColor(on ? c.text : c.text2)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.8)
                         .frame(maxWidth: .infinity)
-                        .frame(height: 34)
-                        .background(RoundedRectangle(cornerRadius: 9).fill(on ? c.blue : Color.clear))
+                        .frame(height: 32)
+                        .background {
+                            if on {
+                                RoundedRectangle(cornerRadius: 9, style: .continuous)
+                                    .fill(c.card)
+                                    .shadow(color: Color.black.opacity(scheme == .dark ? 0.4 : 0.12), radius: 2, y: 1)
+                            }
+                        }
                 }
                 .buttonStyle(.plain)
             }
         }
-        .padding(4)
-        .background(RoundedRectangle(cornerRadius: 13).fill(c.bg))
-        .overlay(RoundedRectangle(cornerRadius: 13).stroke(c.line, lineWidth: 1))
+        .padding(3)
+        .background(RoundedRectangle(cornerRadius: 12, style: .continuous).fill(c.surface3))
     }
 }
 

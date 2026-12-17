@@ -14,6 +14,7 @@
 		08D6659596F70258061A23CF /* MoviePoster.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6DDB77B5AACB412314F86AE /* MoviePoster.swift */; };
 		0D68532E05D7814B52647985 /* SVGPath.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E945E7B7177748DD2E4FFA7 /* SVGPath.swift */; };
 		0E9117BD1AA7AC00AC4491A3 /* AiSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FABD06C08544B864F72DB882 /* AiSettingsView.swift */; };
+		1260FF633BC44A48C119239D /* ElecRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A67E1357B11EBC2A403B0433 /* ElecRenderer.swift */; };
 		1475051403ED197B681F19A4 /* ActivationScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0602E6C7E6E8C24BE0DB90F /* ActivationScreen.swift */; };
 		1A4800564290A0FA5CC85872 /* RailGo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A75A2BDB48EF3BE8B5FCDD5 /* RailGo.swift */; };
 		1BF8ECE44D43C59D3052D884 /* DateText.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA5EA96F2C4978B4B88FE0BC /* DateText.swift */; };
@@ -23,13 +24,17 @@
 		2C48B6425318D240CC0C341C /* MapStats.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26C99E834D64768C9B21B231 /* MapStats.swift */; };
 		2D5931A01987576E79C527A1 /* SampleTickets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 196E25FA47134F2EC2E8683F /* SampleTickets.swift */; };
 		359560F3026F949A0D1D6C05 /* CityBook.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A737A80D0DC84B27CDC1CC7 /* CityBook.swift */; };
+		3A28D027C91F957A7B7DA74F /* ElecGifEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46D01C52391E16014F7A26DE /* ElecGifEncoder.swift */; };
 		473BFA5064BC4E389648EA6E /* MessageCenterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3CE16CFAD310F9126128F4F /* MessageCenterView.swift */; };
 		4D61AD1757E8A80DE79C7BFB /* AlbumModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1E1D68BA9E572E630216E2D /* AlbumModel.swift */; };
 		5C430B961962CB86B8751B6D /* JidiandianApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF1BB9F8909F2C927A97D1C3 /* JidiandianApp.swift */; };
+		5DDF327F7B0D1A7EF24C360F /* PlateModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC24253DC2B5129CE33234FE /* PlateModel.swift */; };
 		5EA153E0F067F118D02E4594 /* TicketFaceRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3763FDF780DD64C98D7B754B /* TicketFaceRenderer.swift */; };
+		63EEF91B4F9A8AF077FC6CA6 /* PlateRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E883945CFD44A6B55FF5FE9 /* PlateRenderer.swift */; };
 		6410FBB987C2FD09A25F7470 /* StudiosScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BA4476482F2AC922E9AB364 /* StudiosScreen.swift */; };
 		6614C77C1804D1FBB5AFDC7D /* PlanStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2D239F8D55FAC38B7876BBC /* PlanStore.swift */; };
 		6E5CE56ECEC1F2FADD40B8CB /* JddTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AC191EBCA14C4905BA8CB21 /* JddTheme.swift */; };
+		6F0BD05EF63A55282213F479 /* PlateGallery.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9EE029B226C048276C4F707 /* PlateGallery.swift */; };
 		731C734999239A770B53409F /* ProfileScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECBD58F94538F40385E1686A /* ProfileScreen.swift */; };
 		73CE6775C5A354FB706DF8DD /* PlanDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 375DA956E0299D54C44DBBAE /* PlanDetailView.swift */; };
 		76059358A4A1C99975F22AD8 /* TicketStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70B835BE6E81EA0E9CF9D06F /* TicketStore.swift */; };
@@ -37,6 +42,7 @@
 		77ECA0E7DBFE0A1D62755BF5 /* UpdateStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 263DC3BF7E0BBC36930830A8 /* UpdateStore.swift */; };
 		7AC4CA717F39B17947C74B7A /* TicketOcr.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F3C5C61409E8D9D2FCE7A5B /* TicketOcr.swift */; };
 		8068BF2659FAEB00F6A3247F /* CloudAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E85B9522194369068BBDDCA /* CloudAccount.swift */; };
+		80C8202A93E26BAA8B638C38 /* ElecMp4Encoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = C187308C783B821F4208CB75 /* ElecMp4Encoder.swift */; };
 		83921BE21B0ECE320A4D9561 /* AppResources in Resources */ = {isa = PBXBuildFile; fileRef = 01A2A6302E009F608333737C /* AppResources */; };
 		86E6B85637964EEE978D1077 /* TicketRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34ED73750AB8A2065284DB52 /* TicketRecord.swift */; };
 		8DC3866D4F7F0723C6A0B138 /* VoiceBroadcast.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04F9147DE2F7F7CDA735D13A /* VoiceBroadcast.swift */; };
@@ -44,12 +50,14 @@
 		95671202FBC16C57FC5B74E9 /* RailQueryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A25911E76B2C35BB52076F52 /* RailQueryView.swift */; };
 		985237173CB451D5356188D8 /* MapScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE0A730215B40330A5E5DC57 /* MapScreen.swift */; };
 		9B9067B59FEE34A1DE6E50FB /* VenueWorkshopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D08BAD3E943CFC2D53B7662 /* VenueWorkshopView.swift */; };
+		9E141AA4C81F9332ECDBBF44 /* PlateWorkshopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02C4DC4C8B1D6F7B93F1C3F6 /* PlateWorkshopView.swift */; };
 		A2234010C26263A1175A2AF8 /* JddComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = A641CA389AB89068A627D68D /* JddComponents.swift */; };
 		A3C83C62234FD91540E0529D /* Achievement.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5934C2AF6294C6BFFE50714 /* Achievement.swift */; };
 		AE873E1303E613CBD2B06215 /* RailAtlasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8098D3AC210A644C02702442 /* RailAtlasView.swift */; };
 		AEDBA64B168340A1C32C23CA /* MessageCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 674F10D3592AFAD2BE097961 /* MessageCenter.swift */; };
 		B62162E6982C7AB2623AF18F /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9625204E08A065FDABC79E8 /* RootView.swift */; };
 		BD5F672F3FA57DA2B363631D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 559F5BEB3B593E8C42A1E485 /* Assets.xcassets */; };
+		C5C8E300EBE75CFBFEB9B7AF /* PlateElec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14DD7D8825BF7A440EBB58F6 /* PlateElec.swift */; };
 		C71ADA6A91FA9A91756F3B98 /* ForceUpdateGateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B36476D3823170BE391C55C /* ForceUpdateGateView.swift */; };
 		CB3F2E6336932A16ABAC8754 /* PlansScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65C8646B6EC1552A8CDF9977 /* PlansScreen.swift */; };
 		D2A15B944D3BD0525464D465 /* TicketDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CE0983AF8342DDB03C92BFB /* TicketDetailView.swift */; };
@@ -72,7 +80,9 @@
 
 /* Begin PBXFileReference section */
 		01A2A6302E009F608333737C /* AppResources */ = {isa = PBXFileReference; lastKnownFileType = folder; name = AppResources; path = Jidiandian/AppResources; sourceTree = SOURCE_ROOT; };
+		02C4DC4C8B1D6F7B93F1C3F6 /* PlateWorkshopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlateWorkshopView.swift; sourceTree = "<group>"; };
 		04F9147DE2F7F7CDA735D13A /* VoiceBroadcast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceBroadcast.swift; sourceTree = "<group>"; };
+		14DD7D8825BF7A440EBB58F6 /* PlateElec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlateElec.swift; sourceTree = "<group>"; };
 		17B7866E3E34C4EC392BDC40 /* TicketTextParse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketTextParse.swift; sourceTree = "<group>"; };
 		196E25FA47134F2EC2E8683F /* SampleTickets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleTickets.swift; sourceTree = "<group>"; };
 		2496E601D276FDFCBB73F252 /* AiPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AiPlanView.swift; sourceTree = "<group>"; };
@@ -88,8 +98,10 @@
 		3763FDF780DD64C98D7B754B /* TicketFaceRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketFaceRenderer.swift; sourceTree = "<group>"; };
 		3BA4476482F2AC922E9AB364 /* StudiosScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudiosScreen.swift; sourceTree = "<group>"; };
 		3E85B9522194369068BBDDCA /* CloudAccount.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudAccount.swift; sourceTree = "<group>"; };
+		46D01C52391E16014F7A26DE /* ElecGifEncoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ElecGifEncoder.swift; sourceTree = "<group>"; };
 		47F12D014CF47F19E5E84B95 /* Jidiandian.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Jidiandian.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		4B36476D3823170BE391C55C /* ForceUpdateGateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForceUpdateGateView.swift; sourceTree = "<group>"; };
+		4E883945CFD44A6B55FF5FE9 /* PlateRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlateRenderer.swift; sourceTree = "<group>"; };
 		559F5BEB3B593E8C42A1E485 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		58C540D582C5EE250C394859 /* ChinaMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChinaMapView.swift; sourceTree = "<group>"; };
 		5A75A2BDB48EF3BE8B5FCDD5 /* RailGo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RailGo.swift; sourceTree = "<group>"; };
@@ -117,14 +129,18 @@
 		A25911E76B2C35BB52076F52 /* RailQueryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RailQueryView.swift; sourceTree = "<group>"; };
 		A2D239F8D55FAC38B7876BBC /* PlanStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanStore.swift; sourceTree = "<group>"; };
 		A641CA389AB89068A627D68D /* JddComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JddComponents.swift; sourceTree = "<group>"; };
+		A67E1357B11EBC2A403B0433 /* ElecRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ElecRenderer.swift; sourceTree = "<group>"; };
 		AEEA014765CB20C3B5FE38CF /* ReportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportView.swift; sourceTree = "<group>"; };
 		B1E1D68BA9E572E630216E2D /* AlbumModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlbumModel.swift; sourceTree = "<group>"; };
 		B6DDB77B5AACB412314F86AE /* MoviePoster.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviePoster.swift; sourceTree = "<group>"; };
 		B8FAE15BD8A3B23AE932D095 /* AccountView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountView.swift; sourceTree = "<group>"; };
+		BC24253DC2B5129CE33234FE /* PlateModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlateModel.swift; sourceTree = "<group>"; };
 		BE0A730215B40330A5E5DC57 /* MapScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapScreen.swift; sourceTree = "<group>"; };
 		C1844DDA6E9BB8B0E823F15C /* TransitWorkshopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransitWorkshopView.swift; sourceTree = "<group>"; };
+		C187308C783B821F4208CB75 /* ElecMp4Encoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ElecMp4Encoder.swift; sourceTree = "<group>"; };
 		C95A4F3DCBCD41ACF6BFD2A9 /* ChinaMap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChinaMap.swift; sourceTree = "<group>"; };
 		D0602E6C7E6E8C24BE0DB90F /* ActivationScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivationScreen.swift; sourceTree = "<group>"; };
+		D9EE029B226C048276C4F707 /* PlateGallery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlateGallery.swift; sourceTree = "<group>"; };
 		DF1BB9F8909F2C927A97D1C3 /* JidiandianApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JidiandianApp.swift; sourceTree = "<group>"; };
 		E9625204E08A065FDABC79E8 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		EA5EA96F2C4978B4B88FE0BC /* DateText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateText.swift; sourceTree = "<group>"; };
@@ -218,6 +234,9 @@
 				674F10D3592AFAD2BE097961 /* MessageCenter.swift */,
 				B6DDB77B5AACB412314F86AE /* MoviePoster.swift */,
 				A2D239F8D55FAC38B7876BBC /* PlanStore.swift */,
+				14DD7D8825BF7A440EBB58F6 /* PlateElec.swift */,
+				D9EE029B226C048276C4F707 /* PlateGallery.swift */,
+				BC24253DC2B5129CE33234FE /* PlateModel.swift */,
 				5A75A2BDB48EF3BE8B5FCDD5 /* RailGo.swift */,
 				196E25FA47134F2EC2E8683F /* SampleTickets.swift */,
 				7F3C5C61409E8D9D2FCE7A5B /* TicketOcr.swift */,
@@ -269,7 +288,12 @@
 		DC8C3451BF286B2D1F5E939C /* Workshop */ = {
 			isa = PBXGroup;
 			children = (
+				46D01C52391E16014F7A26DE /* ElecGifEncoder.swift */,
+				C187308C783B821F4208CB75 /* ElecMp4Encoder.swift */,
+				A67E1357B11EBC2A403B0433 /* ElecRenderer.swift */,
 				74E4106602E286C840990857 /* FlightWorkshopView.swift */,
+				4E883945CFD44A6B55FF5FE9 /* PlateRenderer.swift */,
+				02C4DC4C8B1D6F7B93F1C3F6 /* PlateWorkshopView.swift */,
 				339F1E866713658828437A07 /* RailWorkshopView.swift */,
 				C1844DDA6E9BB8B0E823F15C /* TransitWorkshopView.swift */,
 				8D08BAD3E943CFC2D53B7662 /* VenueWorkshopView.swift */,
@@ -363,6 +387,9 @@
 				DB1DEFD10D41809595B89FC3 /* CloudBackupPanel.swift in Sources */,
 				037D53405915BD16FE30FC4E /* DataPort.swift in Sources */,
 				1BF8ECE44D43C59D3052D884 /* DateText.swift in Sources */,
+				3A28D027C91F957A7B7DA74F /* ElecGifEncoder.swift in Sources */,
+				80C8202A93E26BAA8B638C38 /* ElecMp4Encoder.swift in Sources */,
+				1260FF633BC44A48C119239D /* ElecRenderer.swift in Sources */,
 				F0595A506620F3C80D1DD362 /* FlightWorkshopView.swift in Sources */,
 				C71ADA6A91FA9A91756F3B98 /* ForceUpdateGateView.swift in Sources */,
 				280A0C238721647B133B8614 /* Gzip.swift in Sources */,
@@ -379,6 +406,11 @@
 				73CE6775C5A354FB706DF8DD /* PlanDetailView.swift in Sources */,
 				6614C77C1804D1FBB5AFDC7D /* PlanStore.swift in Sources */,
 				CB3F2E6336932A16ABAC8754 /* PlansScreen.swift in Sources */,
+				C5C8E300EBE75CFBFEB9B7AF /* PlateElec.swift in Sources */,
+				6F0BD05EF63A55282213F479 /* PlateGallery.swift in Sources */,
+				5DDF327F7B0D1A7EF24C360F /* PlateModel.swift in Sources */,
+				63EEF91B4F9A8AF077FC6CA6 /* PlateRenderer.swift in Sources */,
+				9E141AA4C81F9332ECDBBF44 /* PlateWorkshopView.swift in Sources */,
 				731C734999239A770B53409F /* ProfileScreen.swift in Sources */,
 				AE873E1303E613CBD2B06215 /* RailAtlasView.swift in Sources */,
 				1A4800564290A0FA5CC85872 /* RailGo.swift in Sources */,
@@ -483,7 +515,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 626;
+				CURRENT_PROJECT_VERSION = 630;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
@@ -503,7 +535,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
-				MARKETING_VERSION = 6.2.5;
+				MARKETING_VERSION = 6.3.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -553,7 +585,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 626;
+				CURRENT_PROJECT_VERSION = 630;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -567,7 +599,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
-				MARKETING_VERSION = 6.2.5;
+				MARKETING_VERSION = 6.3.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";

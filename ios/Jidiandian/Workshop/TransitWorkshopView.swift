@@ -125,52 +125,26 @@ struct TransitWorkshopView: View {
                 WsStyleChips(title: "票面模板", options: mode.styles, selection: $style)
             },
             form: {
-                WsSegmented(labels: Self.modes.map { $0.label }, selected: $kindLabel)
-                    .padding(.horizontal, 16)
-                    .onChange(of: kindLabel) { _ in
-                        style = mode.styles[0].0
-                        error = nil
-                    }
-
-                sectionCard("01", "票面内容", fields: mode.fields, c: c) {
-                    Text(mode.hint)
-                        .font(JddFont.caption)
-                        .foregroundColor(c.text3)
+                WsGroupBox("票种") {
+                    WsSegmented(labels: Self.modes.map { $0.label }, selected: $kindLabel)
+                        .padding(.horizontal, 12)
+                        .padding(.vertical, 10)
+                }
+                .onChange(of: kindLabel) { _ in
+                    style = mode.styles[0].0
+                    error = nil
                 }
 
-                sectionCard("02", "票种细节", fields: Self.detailFields, c: c) {
-                    Text("里程与到站情况进账本统计；车牌、车辆编号只上票面细节。")
-                        .font(JddFont.caption)
-                        .foregroundColor(c.text3)
+                WsGroupBox("01 · 票面内容", footer: mode.hint) {
+                    WsFieldRows(fields: mode.fields, values: $values)
+                }
+
+                WsGroupBox("02 · 票种细节", footer: "里程与到站情况进账本统计；车牌、车辆编号只上票面细节。") {
+                    WsFieldRows(fields: Self.detailFields, values: $values)
                 }
             }
         )
         .onAppear(perform: load)
-    }
-
-    private func sectionCard<Footer: View>(
-        _ index: String,
-        _ title: String,
-        fields: [WsField],
-        c: JddPalette,
-        @ViewBuilder footer: () -> Footer
-    ) -> some View {
-        VStack(alignment: .leading, spacing: 10) {
-            HStack(spacing: 8) {
-                JddSectionHead(title: index)
-                Text(title)
-                    .font(JddFont.caption)
-                    .kerning(1.2)
-                    .foregroundColor(c.text3)
-                Spacer(minLength: 0)
-            }
-            WsFieldGrid(fields: fields, values: $values)
-            footer()
-        }
-        .padding(14)
-        .background(RoundedRectangle(cornerRadius: JddRadius.r4, style: .continuous).fill(c.card))
-        .overlay(RoundedRectangle(cornerRadius: JddRadius.r4, style: .continuous).stroke(c.line2, lineWidth: 1))
-        .padding(.horizontal, 16)
     }
 
     // MARK: - 回填 / 提交

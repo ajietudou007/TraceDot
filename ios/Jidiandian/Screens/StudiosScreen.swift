@@ -4,12 +4,14 @@
 struct StudiosScreen: View {
 
     let onOpen: (WorkshopKind) -> Void
+    let onOpenPlate: () -> Void
 
     @Environment(\.colorScheme) private var scheme
 
     private struct Studio: Identifiable {
-        var id: WorkshopKind { kind }
-        let kind: WorkshopKind
+        var id: String { kind?.rawValue ?? "plate" }
+        let kind: WorkshopKind?
+        var title: String { kind?.title ?? "列车水牌制作" }
         let desc: String
         let color: UInt32
         let icon: String
@@ -25,6 +27,8 @@ struct StudiosScreen: View {
                color: 0xFF505A6A, icon: JddIcon.bus, chips: ["地铁", "公交", "客运"]),
         Studio(kind: .venue, desc: "电影、景区、演唱会，三种票面可换。",
                color: 0xFFFE7030, icon: JddIcon.film, chips: ["电影票", "景区票", "演唱会"]),
+        Studio(kind: nil, desc: "等级配色、站名拼音、车次信息，六套水牌模板高清导出。",
+               color: 0xFFB23A2E, icon: "photo", chips: ["车厢水牌", "电子水牌", "高清导出"]),
     ]
 
     var body: some View {
@@ -40,7 +44,7 @@ struct StudiosScreen: View {
 
                 HStack(spacing: 8) {
                     RoundedRectangle(cornerRadius: 3).fill(c.blue).frame(width: 5, height: 5)
-                    Text("4 个工坊已就绪 · 票面由 5.5 的 canvas 渲染器出图")
+                    Text("5 个工坊已就绪 · 票面与列车水牌实时渲染")
                         .font(JddFont.caption)
                         .kerning(1.2)
                         .foregroundColor(c.text3)
@@ -72,7 +76,11 @@ struct StudiosScreen: View {
         let c = JddPalette.of(scheme)
         let accent = Color(hex: studio.color)
         return Button {
-            onOpen(studio.kind)
+            if let kind = studio.kind {
+                onOpen(kind)
+            } else {
+                onOpenPlate()
+            }
         } label: {
             HStack(alignment: .top, spacing: 0) {
                 RoundedRectangle(cornerRadius: 2)
@@ -83,7 +91,7 @@ struct StudiosScreen: View {
                 VStack(alignment: .leading, spacing: 0) {
                     HStack(alignment: .top) {
                         VStack(alignment: .leading, spacing: 5) {
-                            Text(studio.kind.title)
+                            Text(studio.title)
                                 .font(JddFont.sectionTitle)
                                 .kerning(0.7)
                                 .foregroundColor(c.text)

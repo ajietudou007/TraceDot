@@ -112,22 +112,13 @@ struct RailWorkshopView: View {
             },
             form: {
                 ForEach(sections) { section in
-                    VStack(alignment: .leading, spacing: 10) {
-                        HStack(spacing: 8) {
-                            JddSectionHead(title: section.title)
-                            Text(section.en)
-                                .font(JddFont.caption)
-                                .kerning(1.2)
-                                .foregroundColor(c.text3)
-                            Spacer(minLength: 0)
+                    WsGroupBox("\(section.title) · \(section.en)") {
+                        if section.title == "02" {
+                            marksRow(c)
+                            WsDivider()
                         }
-                        if section.title == "02" { marksRow(c) }
-                        WsFieldGrid(fields: section.fields, values: $values)
+                        WsFieldRows(fields: section.fields, values: $values)
                     }
-                    .padding(14)
-                    .background(RoundedRectangle(cornerRadius: JddRadius.r4, style: .continuous).fill(c.card))
-                    .overlay(RoundedRectangle(cornerRadius: JddRadius.r4, style: .continuous).stroke(c.line2, lineWidth: 1))
-                    .padding(.horizontal, 16)
                 }
 
                 importCard(c)
@@ -172,81 +163,72 @@ struct RailWorkshopView: View {
 
     @ViewBuilder
     private func importCard(_ c: JddPalette) -> some View {
-        VStack(alignment: .leading, spacing: 10) {
-            HStack(spacing: 8) {
-                JddSectionHead(title: "04")
-                Text("从文件导入")
-                    .font(JddFont.caption)
-                    .kerning(1.2)
-                    .foregroundColor(c.text3)
-                Spacer(minLength: 0)
-            }
-            Text("支持 12306 行程信息提示 PDF、票面截图与剪贴板文本；离线识别，多张结果可逐张填入或导出 CSV。")
-                .font(JddFont.caption)
-                .foregroundColor(c.text3)
-                .lineSpacing(5)
-            HStack(spacing: 8) {
-                PhotosPicker(selection: $importPhotos, maxSelectionCount: 10, matching: .images) {
-                    importActionLabel("图片识别", icon: "photo.on.rectangle")
-                }
-                .buttonStyle(.plain)
-                Button {
-                    showPdfImporter = true
-                } label: {
-                    importActionLabel("导入 PDF", icon: "doc.richtext")
-                }
-                .buttonStyle(.plain)
-                Button {
-                    pasteText()
-                } label: {
-                    importActionLabel("粘贴文本", icon: "doc.on.clipboard")
-                }
-                .buttonStyle(.plain)
-            }
-            if importing || !importStatus.isEmpty {
+        WsGroupBox(
+            "04 · 从文件导入",
+            footer: "支持 12306 行程信息提示 PDF、票面截图与剪贴板文本；离线识别，多张结果可逐张填入或导出 CSV。"
+        ) {
+            VStack(alignment: .leading, spacing: 12) {
                 HStack(spacing: 8) {
-                    if importing { ProgressView() }
-                    Text(importStatus.isEmpty ? "正在识别…" : importStatus)
-                        .font(JddFont.caption)
-                        .foregroundColor(c.text2)
-                    Spacer(minLength: 0)
+                    PhotosPicker(selection: $importPhotos, maxSelectionCount: 10, matching: .images) {
+                        importActionLabel("图片识别", icon: "photo.on.rectangle")
+                    }
+                    .buttonStyle(.plain)
+                    Button {
+                        showPdfImporter = true
+                    } label: {
+                        importActionLabel("导入 PDF", icon: "doc.richtext")
+                    }
+                    .buttonStyle(.plain)
+                    Button {
+                        pasteText()
+                    } label: {
+                        importActionLabel("粘贴文本", icon: "doc.on.clipboard")
+                    }
+                    .buttonStyle(.plain)
+                }
+                if importing || !importStatus.isEmpty {
+                    HStack(spacing: 8) {
+                        if importing { ProgressView() }
+                        Text(importStatus.isEmpty ? "正在识别…" : importStatus)
+                            .font(JddFont.bodySm)
+                            .foregroundColor(c.text2)
+                        Spacer(minLength: 0)
+                    }
+                }
+                if !importItems.isEmpty {
+                    HStack(spacing: 10) {
+                        Text("已识别 \(importItems.count) 张")
+                            .font(JddFont.bodySm)
+                            .foregroundColor(c.blueDeep)
+                        Spacer(minLength: 0)
+                        Button("查看结果") { showImportSheet = true }
+                            .font(.system(size: 12, weight: .semibold))
+                            .foregroundColor(c.blueDeep)
+                        Button("导出 CSV") { exportCsv() }
+                            .font(.system(size: 12, weight: .semibold))
+                            .foregroundColor(c.blueDeep)
+                    }
                 }
             }
-            if !importItems.isEmpty {
-                HStack(spacing: 10) {
-                    Text("已识别 \(importItems.count) 张")
-                        .font(JddFont.caption)
-                        .foregroundColor(c.blueDeep)
-                    Spacer(minLength: 0)
-                    Button("查看结果") { showImportSheet = true }
-                        .font(.system(size: 11, weight: .semibold))
-                        .foregroundColor(c.blueDeep)
-                    Button("导出 CSV") { exportCsv() }
-                        .font(.system(size: 11, weight: .semibold))
-                        .foregroundColor(c.blueDeep)
-                }
-            }
+            .padding(.horizontal, 16)
+            .padding(.vertical, 12)
         }
-        .padding(14)
-        .background(RoundedRectangle(cornerRadius: JddRadius.r4, style: .continuous).fill(c.card))
-        .overlay(RoundedRectangle(cornerRadius: JddRadius.r4, style: .continuous).stroke(c.line2, lineWidth: 1))
-        .padding(.horizontal, 16)
     }
 
     private func importActionLabel(_ title: String, icon: String) -> some View {
-        HStack(spacing: 5) {
+        let c = JddPalette.of(scheme)
+        return HStack(spacing: 5) {
             Image(systemName: icon)
-                .font(.system(size: 11, weight: .semibold))
+                .font(.system(size: 12, weight: .semibold))
             Text(title)
-                .font(.system(size: 11, weight: .semibold))
+                .font(.system(size: 12 * JddFont.scale, weight: .semibold))
                 .lineLimit(1)
                 .minimumScaleFactor(0.8)
         }
-        .foregroundColor(JddPalette.of(scheme).blueDeep)
+        .foregroundColor(c.blueDeep)
         .frame(maxWidth: .infinity)
-        .frame(height: 34)
-        .background(RoundedRectangle(cornerRadius: 9).fill(JddPalette.of(scheme).bg))
-        .overlay(RoundedRectangle(cornerRadius: 9).stroke(JddPalette.of(scheme).line, lineWidth: 1))
+        .frame(height: 36)
+        .background(RoundedRectangle(cornerRadius: 10, style: .continuous).fill(c.blueSoft))
     }
 
     private func showNote(_ msg: String) {
@@ -413,11 +395,10 @@ struct RailWorkshopView: View {
     }
 
     private func marksRow(_ c: JddPalette) -> some View {
-        VStack(alignment: .leading, spacing: 8) {
+        VStack(alignment: .leading, spacing: 9) {
             Text("优惠标识")
-                .font(JddFont.caption)
-                .kerning(0.8)
-                .foregroundColor(c.text3)
+                .font(.system(size: 15 * JddFont.scale))
+                .foregroundColor(c.text)
             LazyVGrid(
                 columns: [GridItem(.adaptive(minimum: 36, maximum: 60), spacing: 6, alignment: .leading)],
                 alignment: .leading,
@@ -430,6 +411,9 @@ struct RailWorkshopView: View {
                 }
             }
         }
+        .padding(.horizontal, 16)
+        .padding(.vertical, 12)
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 
     // MARK: - 回填与提交
