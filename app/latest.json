@@ -1,17 +1,15 @@
 {
   "apk": {
-    "versionCode": 625,
-    "versionName": "6.2.4",
-    "url": "https://jidiandian.top/app/jidiandian-6.2.4.apk?v=625",
-    "publishedAt": 1797436800000
+    "versionCode": 626,
+    "versionName": "6.2.5",
+    "url": "https://jidiandian.top/app/jidiandian-6.2.5.apk?v=626",
+    "publishedAt": 1797478200000
   },
   "page": "https://jidiandian.top/website/#download",
   "changelog": [
-    "V6.2.4（versionCode 625）：深色模式适配，珍藏册与行程地图不再刺眼",
-    "珍藏册票根卡深色下改为深卡面 + 浅墨，撕口虚线与票价联虚线跟随主题",
-    "行程地图三个数字卡、最近行程卡改用深色卡面，修复白底浅字读不清",
-    "主场胶囊深色改为暗底蓝字；出行热力非当月柱子降到 42% 不透明度",
-    "全屏地图页底色、顶栏、数据栏、图例与按钮全部跟随深色主题",
-    "浅色模式保持原样，界面无变化"
+    "V6.2.5（versionCode 626）：火车票工坊优惠标识扩展",
+    "原有 孩、学、网、惠 保留，新增 残、专、军、现、赠、静、宠、兑、铺、敬",
+    "优惠标识在票面绘制、草稿保存与编辑回填中一并生效",
+    "网页端、桌面端与 iOS 端同步升级到 V6.2.5"
   ]
 }

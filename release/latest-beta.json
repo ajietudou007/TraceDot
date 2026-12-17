@@ -1,12 +1,12 @@
 {
-  "version": "6.2.2",
-  "file": "TraceDot-V6.2.2.html",
-  "url": "https://jidiandian.top/release/TraceDot-V6.2.2.html",
-  "updated": "2026-12-15",
-  "note": "桌面端内测内容清单。本轮内测通道与正式通道指向同一份 V6.2.2 内容。",
+  "version": "6.2.5",
+  "file": "TraceDot-V6.2.5.html",
+  "url": "https://jidiandian.top/release/TraceDot-V6.2.5.html",
+  "updated": "2026-12-17",
+  "note": "桌面端内测内容清单。本轮内测通道与正式通道指向同一份 V6.2.5 内容。",
   "changelog": [
-    "V6.2.2：内测与正式通道同步",
-    "负值与残缺日期的统计口径修复，成就统计与安卓端一致",
-    "导入报告条数、新增条数与实际落库条数一致"
+    "V6.2.5：内测与正式通道同步",
+    "火车票工坊优惠标识新增 残、专、军、现、赠、静、宠、兑、铺、敬 共 10 个",
+    "优惠标识随票面绘制、草稿保存与恢复一并生效"
   ]
 }
