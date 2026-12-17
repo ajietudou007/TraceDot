@@ -1,14 +1,14 @@
 {
   "apk": {
-    "versionCode": 626,
-    "versionName": "6.2.5",
-    "url": "https://jidiandian.top/app/jidiandian-6.2.5.apk?v=626",
-    "publishedAt": 1797478200000
+    "versionCode": 627,
+    "versionName": "6.3.0",
+    "url": "https://jidiandian.top/app/jidiandian-6.3.0.apk?v=627",
+    "publishedAt": 1797538849584
   },
   "page": "https://jidiandian.top/website/#download",
   "changelog": [
-    "V6.2.5（versionCode 626）：正式与内测渠道同步",
-    "火车票工坊优惠标识由 4 个扩展为 14 个：新增 残、专、军、现、赠、静、宠、兑、铺、敬",
-    "票面绘制、草稿保存与恢复、编辑回填均已支持新增标识"
+    "V6.3.0（versionCode 627）：正式与内测渠道同步",
+    "新增列车水牌制作工坊：车厢水牌 6 套模板 + 电子水牌 4 套点阵屏模板",
+    "电子水牌支持中英文滚动、MP4 / GIF 动画导出与按车次填起终点"
   ]
 }
