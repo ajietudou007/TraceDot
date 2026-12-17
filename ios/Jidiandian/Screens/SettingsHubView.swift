@@ -51,7 +51,7 @@ struct SettingsHubView: View {
     @State private var toastTask: Task<Void, Never>?
 
     private var versionName: String {
-        (Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String) ?? "6.2.4"
+        (Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String) ?? "6.2.5"
     }
 
     var body: some View {

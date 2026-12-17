@@ -54,7 +54,7 @@ struct RailWorkshopView: View {
         "奋斗百年路 启航新征程 / 热烈庆祝中国共产党成立100周年",
     ]
 
-    private static let markOptions = ["孩", "学", "网", "惠"]
+    private static let markOptions = ["孩", "学", "网", "惠", "残", "专", "军", "现", "赠", "静", "宠", "兑", "铺", "敬"]
 
     private var sections: [WsSection] {
         [
@@ -413,17 +413,22 @@ struct RailWorkshopView: View {
     }
 
     private func marksRow(_ c: JddPalette) -> some View {
-        HStack(spacing: 7) {
+        VStack(alignment: .leading, spacing: 8) {
             Text("优惠标识")
                 .font(JddFont.caption)
                 .kerning(0.8)
                 .foregroundColor(c.text3)
-            ForEach(Self.markOptions, id: \.self) { mark in
-                JddChip(text: mark, active: marks.contains(mark)) {
-                    if marks.contains(mark) { marks.remove(mark) } else { marks.insert(mark) }
+            LazyVGrid(
+                columns: [GridItem(.adaptive(minimum: 36, maximum: 60), spacing: 6, alignment: .leading)],
+                alignment: .leading,
+                spacing: 6
+            ) {
+                ForEach(Self.markOptions, id: \.self) { mark in
+                    JddChip(text: mark, active: marks.contains(mark)) {
+                        if marks.contains(mark) { marks.remove(mark) } else { marks.insert(mark) }
+                    }
                 }
             }
-            Spacer(minLength: 0)
         }
     }
 

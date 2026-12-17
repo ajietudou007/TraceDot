@@ -12,7 +12,7 @@ struct ForceUpdateGateView: View {
     @State private var note: String?
 
     private var appVersion: String {
-        (Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String) ?? "6.2.4"
+        (Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String) ?? "6.2.5"
     }
 
     var body: some View {
