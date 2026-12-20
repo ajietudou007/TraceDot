@@ -720,6 +720,13 @@ enum BackupCrypto {
     }
 }
 
+struct CloudDeleteSamplesResult {
+    let localRemoved: Int
+    let cloudRemoved: Int
+    let cloudUpdated: Bool
+    let cloudHadBackup: Bool
+}
+
 struct CloudRestoreResult {
     let added: Int
     let updated: Int
@@ -942,6 +949,154 @@ enum CloudBackupRepo {
         return CloudRestoreResult(
             added: added, updated: updated, removed: removedIds.count,
             meta: meta, profileName: previewName, profileAvatar: previewAvatar, skipped: skipped
+        )
+    }
+
+    private static func isSampleJson(_ obj: [String: Any]) -> Bool {
+        let flag = (obj["sample"] as? Bool) ?? ((obj["sample"] as? NSNumber)?.boolValue ?? false)
+        let id = (obj["id"] as? String) ?? ""
+        return flag || id.hasPrefix("smp-")
+    }
+
+    private static func pruneTombstones(_ tombs: inout [String: Int64], now: Int64) {
+        for (id, at) in tombs where at <= 0 || now - at > tombstoneTTL {
+            tombs.removeValue(forKey: id)
+        }
+        if tombs.count > maxTombstones {
+            let sorted = tombs.sorted { $0.value < $1.value }
+            let drop = tombs.count - maxTombstones
+            for pair in sorted.prefix(drop) { tombs.removeValue(forKey: pair.key) }
+        }
+    }
+
+    /// 删除本机示例票根，并同步从云端最新备份中移除示例、写入删除标记后上传新版本。
+    /// 云端任一步失败都会抛错，本机示例不删除，便于重试（与安卓 6.3.1 同口径）。
+    static func deleteSamples(tickets: TicketStore, token: String?, userId: String?, dek: Data?) async throws -> CloudDeleteSamplesResult {
+        let now = Int64(Date().timeIntervalSince1970 * 1000)
+        let localSamples = tickets.all().filter { TicketRecord.isSample($0) }
+        var removeIds: [String] = []
+        var removeSet = Set<String>()
+        var pendingTombs: [String: Int64] = [:]
+        for rec in localSamples {
+            if removeSet.insert(rec.id).inserted { removeIds.append(rec.id) }
+            let rt = max(rec.updatedAt ?? 0, rec.createdAt ?? 0)
+            pendingTombs[rec.id] = max(pendingTombs[rec.id] ?? 0, max(now, rt + 1))
+        }
+
+        var cloudRemoved = 0
+        var cloudUpdated = false
+        var cloudHadBackup = false
+
+        if let token, let userId, let dek {
+            let state = loadState(userId)
+            var tombs: [String: Int64] = [:]
+            for (id, at) in state.tombstones where at > 0 && now - at <= tombstoneTTL {
+                tombs[id] = at
+            }
+            for (id, at) in pendingTombs {
+                tombs[id] = max(tombs[id] ?? 0, at)
+            }
+
+            if try await CloudApi.backupMeta(token: token) != nil {
+                cloudHadBackup = true
+                let (raw, _) = try await CloudApi.downloadBackup(token: token)
+                let text = try BackupCrypto.open(dek: dek, payload: raw)
+                guard let payload = (try? JSONSerialization.jsonObject(with: Data(text.utf8))) as? [String: Any] else {
+                    throw CloudException("BACKUP_FORMAT", "备份内容无法解析")
+                }
+                let pv = (payload["v"] as? NSNumber)?.intValue ?? 1
+                guard pv == 1 else {
+                    throw CloudException("BACKUP_FORMAT", "备份格式版本不支持，请升级客户端")
+                }
+                if let remoteT = payload["tombstones"] as? [String: Any] {
+                    for (id, v) in remoteT {
+                        let at = (v as? NSNumber)?.int64Value ?? 0
+                        tombs[id] = max(tombs[id] ?? at, at)
+                    }
+                }
+
+                var remoteRecords: [Any] = payload["records"] as? [Any] ?? []
+                if remoteRecords.isEmpty, let s = payload["records"] as? String, !s.isEmpty {
+                    if let arr = (try? JSONSerialization.jsonObject(with: Data(s.utf8))) as? [Any] {
+                        remoteRecords = arr
+                    } else if let obj = (try? JSONSerialization.jsonObject(with: Data(s.utf8))) as? [String: Any],
+                              let arr = obj["records"] as? [Any] {
+                        remoteRecords = arr
+                    }
+                }
+
+                var kept: [Any] = []
+                var keptIds: [String] = []
+                for item in remoteRecords {
+                    var obj = item as? [String: Any]
+                    if obj == nil, let s = item as? String, !s.isEmpty {
+                        obj = (try? JSONSerialization.jsonObject(with: Data(s.utf8))) as? [String: Any]
+                    }
+                    guard let obj else {
+                        kept.append(item)
+                        continue
+                    }
+                    let id = (obj["id"] as? String) ?? ""
+                    if isSampleJson(obj) {
+                        cloudRemoved += 1
+                        if !id.isEmpty {
+                            let added = (obj["__addedAt"] as? NSNumber)?.int64Value ?? 0
+                            let at = max(now, max(recordTime(obj), added) + 1)
+                            tombs[id] = max(tombs[id] ?? 0, at)
+                            if removeSet.insert(id).inserted { removeIds.append(id) }
+                        }
+                    } else {
+                        kept.append(obj)
+                        if !id.isEmpty { keptIds.append(id) }
+                    }
+                }
+                for id in keptIds { tombs.removeValue(forKey: id) }
+                pruneTombstones(&tombs, now: now)
+
+                if cloudRemoved > 0 || !localSamples.isEmpty {
+                    var newPayload: [String: Any] = [
+                        "v": 1,
+                        "at": now,
+                        "device": "ios",
+                        "records": kept,
+                        "tombstones": tombs,
+                    ]
+                    if let prof = payload["profile"] { newPayload["profile"] = prof }
+                    guard let plain = try? JSONSerialization.data(withJSONObject: newPayload) else {
+                        throw CloudException("BACKUP_FORMAT", "备份内容无法解析")
+                    }
+                    let bytes = try BackupCrypto.seal(dek: dek, plain: plain)
+                    let meta = try await CloudApi.uploadBackup(token: token, bytes: bytes, recordCount: kept.count)
+                    cloudUpdated = true
+                    saveState(userId, SyncState(ids: keptIds, tombstones: tombs,
+                                                lastVersion: meta.version, lastPushAt: now))
+                } else {
+                    var st = state
+                    st.tombstones = tombs
+                    saveState(userId, st)
+                }
+            } else {
+                pruneTombstones(&tombs, now: now)
+                var st = state
+                st.tombstones = tombs
+                saveState(userId, st)
+            }
+        }
+
+        var localRemoved = 0
+        if !removeIds.isEmpty {
+            for id in removeIds {
+                if tickets.record(id: id) != nil {
+                    tickets.delete(id)
+                    localRemoved += 1
+                }
+            }
+        }
+        return CloudDeleteSamplesResult(
+            localRemoved: localRemoved,
+            cloudRemoved: cloudRemoved,
+            cloudUpdated: cloudUpdated,
+            cloudHadBackup: cloudHadBackup
         )
     }
 }

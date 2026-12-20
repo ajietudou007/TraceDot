@@ -179,3 +179,10 @@ struct TicketRecord: Codable, Identifiable, Hashable {
         return out
     }
 }
+
+extension TicketRecord {
+    /// 示例票根判定：示例导入时同时打 `sample` 标记并带 `smp-` 前缀（与安卓 6.3.1 同口径）。
+    static func isSample(_ record: TicketRecord) -> Bool {
+        record.sample == true || record.id.hasPrefix("smp-")
+    }
+}

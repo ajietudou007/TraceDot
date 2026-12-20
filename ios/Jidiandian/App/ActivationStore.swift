@@ -142,7 +142,7 @@ final class ActivationStore: ObservableObject {
     }
 
     static func appVersion() -> String {
-        Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "6.3.0"
+        Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "6.3.1"
     }
 
     private struct PostResult {

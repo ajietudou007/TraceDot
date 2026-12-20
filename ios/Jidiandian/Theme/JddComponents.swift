@@ -215,6 +215,7 @@ struct JddGroupRow: View {
     var subtitle: String = ""
     var badge: Int = 0
     var divider: Bool = true
+    var danger: Bool = false
     let action: () -> Void
     @Environment(\.colorScheme) private var scheme
     @State private var pressed = false
@@ -226,19 +227,20 @@ struct JddGroupRow: View {
                 HStack(spacing: 12) {
                     Image(systemName: icon)
                         .font(.system(size: 15, weight: .regular))
-                        .foregroundColor(c.blue)
+                        .foregroundColor(danger ? c.danger : c.blue)
                         .frame(width: 26, height: 26)
-                        .background(RoundedRectangle(cornerRadius: 8).fill(c.blueSoft))
+                        .background(RoundedRectangle(cornerRadius: 8).fill(danger ? c.danger.opacity(0.12) : c.blueSoft))
 
                     VStack(alignment: .leading, spacing: 2) {
                         Text(title)
                             .font(JddFont.cardTitle)
-                            .foregroundColor(c.text)
+                            .foregroundColor(danger ? c.danger : c.text)
                         if !subtitle.isEmpty {
                             Text(subtitle)
                                 .font(JddFont.caption)
                                 .foregroundColor(c.text3)
-                                .lineLimit(1)
+                                .lineLimit(2)
+                                .multilineTextAlignment(.leading)
                         }
                     }
 

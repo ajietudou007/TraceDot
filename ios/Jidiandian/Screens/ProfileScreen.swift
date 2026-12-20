@@ -26,15 +26,6 @@ struct ProfileScreen: View {
         app.cachedStats(key: "all") { MapStatsBuilder.build(app.records) }
     }
 
-    private var year: String {
-        app.records.compactMap { DateText.year($0.date) }.max()
-            ?? String(Calendar.current.component(.year, from: Date()))
-    }
-
-    private var yearCount: Int {
-        app.records.filter { DateText.year($0.date) == year }.count
-    }
-
     private var level: Int {
         max(account.level, max(CloudMeta.level, CloudMeta.levelForRecords(app.records.count)))
     }
@@ -49,41 +40,34 @@ struct ProfileScreen: View {
             VStack(alignment: .leading, spacing: 16) {
                 header
                 identityCard
+                statsCard
 
-                JddGroup(title: "消息与通知", en: "MESSAGES") {
+                JddGroup(title: "消息与通知") {
                     JddGroupRow(icon: JddIcon.mail, title: "站内消息",
-                                subtitle: messageSub, badge: inbox.state.unread, divider: false) {
+                                badge: inbox.state.unread, divider: false) {
                         showMessages = true
                     }
                 }
 
-                JddGroup(title: "智能与规划", en: "AI · PLAN") {
-                    JddGroupRow(icon: JddIcon.sparkles, title: "AI 设置",
-                                subtitle: "供应商 · 模型 · 连接测试") { showAiSettings = true }
-                    JddGroupRow(icon: JddIcon.trophy, title: "我的成就",
-                                subtitle: "徽章墙 · 进度与隐藏成就") { showAchievements = true }
-                    JddGroupRow(icon: JddIcon.distance, title: "行程规划",
-                                subtitle: "按收藏偏好生成路线") { showAiPlan = true }
-                    JddGroupRow(icon: JddIcon.chart, title: "年度回顾",
-                                subtitle: "\(year) 年，\(yearCount) 张票根", divider: false) {
+                JddGroup(title: "智能与规划") {
+                    JddGroupRow(icon: JddIcon.sparkles, title: "AI 设置") { showAiSettings = true }
+                    JddGroupRow(icon: JddIcon.trophy, title: "我的成就") { showAchievements = true }
+                    JddGroupRow(icon: JddIcon.distance, title: "行程规划") { showAiPlan = true }
+                    JddGroupRow(icon: JddIcon.chart, title: "年度回顾", divider: false) {
                         showReport = true
                     }
                 }
 
-                JddGroup(title: "查询与播报", en: "QUERY · VOICE") {
-                    JddGroupRow(icon: JddIcon.train, title: "铁路查询",
-                                subtitle: "按车次号查时刻表与正晚点 · 可存成票根") { showQuery = true }
-                    JddGroupRow(icon: JddIcon.megaphone, title: "语音广播",
-                                subtitle: "车站播报 · 车次 · 模板 · 音色", divider: false) {
+                JddGroup(title: "查询与播报") {
+                    JddGroupRow(icon: JddIcon.train, title: "铁路查询") { showQuery = true }
+                    JddGroupRow(icon: JddIcon.megaphone, title: "语音广播", divider: false) {
                         showVoice = true
                     }
                 }
 
-                JddGroup(title: "数据与设置", en: "DATA · SETTINGS") {
-                    JddGroupRow(icon: JddIcon.cloud, title: "数据与备份",
-                                subtitle: "导出 · 导入 · 云端备份 · 清除") { showData = true }
-                    JddGroupRow(icon: JddIcon.settings, title: "设置与关于",
-                                subtitle: "账号 · 外观字号 · 版本 · 隐私", divider: false) { showSettings = true }
+                JddGroup(title: "数据与设置") {
+                    JddGroupRow(icon: JddIcon.cloud, title: "数据与备份") { showData = true }
+                    JddGroupRow(icon: JddIcon.settings, title: "设置与关于", divider: false) { showSettings = true }
                 }
 
                 VStack(spacing: 4) {
@@ -160,24 +144,64 @@ struct ProfileScreen: View {
         }
     }
 
-    private var messageSub: String {
-        if inbox.state.unread > 0 { return "\(inbox.state.unread) 条未读 · 系统通知" }
-        if inbox.state.signedOut { return "登录或激活后接收系统通知" }
-        if inbox.state.messages.isEmpty { return "暂无消息" }
-        return "系统通知"
-    }
-
     // MARK: - 页头
 
     private var header: some View {
         let c = JddPalette.of(scheme)
-        return VStack(alignment: .leading, spacing: 4) {
-            Text("我的")
-                .font(JddFont.pageTitle)
-                .foregroundColor(c.text)
-            Text("\(stats.total) 张票根 · \(stats.lit) 座城市 · \(fmtInt(stats.km)) 公里 · ¥\(fmtInt(stats.spend)) 票面合计")
-                .font(JddFont.body)
+        return Text("我的")
+            .font(JddFont.pageTitle)
+            .foregroundColor(c.text)
+    }
+
+    /// 统计英雄卡（对齐安卓 6.3.1）：左侧张票根数，右侧城市 / 公里 / 票面合计。
+    private var statsCard: some View {
+        let c = JddPalette.of(scheme)
+        return HStack(alignment: .center, spacing: 18) {
+            VStack(alignment: .leading, spacing: 3) {
+                Text("张票根")
+                    .font(.system(size: 12, weight: .semibold))
+                    .kerning(0.2)
+                    .foregroundColor(c.blue)
+                Text("\(stats.total)")
+                    .font(.system(size: 32, weight: .bold))
+                    .kerning(-0.6)
+                    .foregroundColor(c.blue)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.5)
+                    .frame(maxWidth: 108, alignment: .leading)
+            }
+            .frame(width: 108, alignment: .leading)
+
+            VStack(spacing: 8) {
+                heroStatRow("座城市", "\(stats.lit)")
+                heroStatRow("公里", fmtInt(stats.km))
+                heroStatRow("票面合计", "¥\(fmtInt(stats.spend))")
+            }
+            .frame(maxWidth: .infinity)
+        }
+        .padding(.horizontal, 18)
+        .padding(.top, 15)
+        .padding(.bottom, 14)
+        .frame(maxWidth: .infinity)
+        .background(RoundedRectangle(cornerRadius: JddRadius.r4, style: .continuous).fill(c.card))
+        .overlay(RoundedRectangle(cornerRadius: JddRadius.r4, style: .continuous).stroke(c.line2, lineWidth: 1))
+        .jddShadow(2, scheme: scheme)
+    }
+
+    private func heroStatRow(_ label: String, _ value: String) -> some View {
+        let c = JddPalette.of(scheme)
+        return HStack(alignment: .firstTextBaseline, spacing: 8) {
+            Text(label)
+                .font(.system(size: 12))
                 .foregroundColor(c.text3)
+                .lineLimit(1)
+            Spacer(minLength: 6)
+            Text(value)
+                .font(.system(size: 17, weight: .semibold))
+                .kerning(-0.2)
+                .foregroundColor(c.text)
+                .lineLimit(1)
+                .minimumScaleFactor(0.6)
         }
     }
 
@@ -228,7 +252,7 @@ struct ProfileScreen: View {
     }
 
     private var appVersion: String {
-        (Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String) ?? "6.3.0"
+        (Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String) ?? "6.3.1"
     }
 }
 
@@ -239,11 +263,27 @@ private struct DataSheet: View {
     @EnvironmentObject private var app: AppState
     @Environment(\.dismiss) private var dismiss
     @Environment(\.colorScheme) private var scheme
+    @ObservedObject private var account = CloudAccountStore.shared
 
     @State private var exportURL: URL?
     @State private var showClear = false
     @State private var showImporter = false
     @State private var note: String?
+
+    @State private var confirmDeleteSamples = false
+    @State private var samplesBusy = false
+    @State private var showSamplesLock = false
+    @State private var lockPassword = ""
+
+    private var sampleCount: Int {
+        app.records.filter { TicketRecord.isSample($0) }.count
+    }
+
+    private var samplesScopeText: String {
+        account.session != nil
+            ? "，并同步从云端最新备份中移除示例、写入删除标记，其他设备下次同步也会自动删除。"
+            : "。当前未登录，仅删除本机示例；登录后可再次操作清理云端。"
+    }
 
     var body: some View {
         let c = JddPalette.of(scheme)
@@ -255,6 +295,21 @@ private struct DataSheet: View {
                         .foregroundColor(c.text3)
 
                     CloudBackupPanel()
+
+                    JddGroup(title: "示例数据") {
+                        JddGroupRow(
+                            icon: "trash",
+                            title: samplesBusy ? "正在删除示例…" : "删除云端及本地示例",
+                            subtitle: sampleCount > 0
+                                ? "本机 \(sampleCount) 条示例；同时从云端备份中清除，不影响自己的行程"
+                                : (account.session == nil ? "本机暂无示例；登录后可清理云端备份中的示例"
+                                                          : "本机暂无示例；可从云端备份中清除示例记录"),
+                            divider: false,
+                            danger: true
+                        ) {
+                            if !samplesBusy { confirmDeleteSamples = true }
+                        }
+                    }
 
                     JddGroup(title: "本机导出与导入", en: "LOCAL") {
                         VStack(alignment: .leading, spacing: 12) {
@@ -331,6 +386,68 @@ private struct DataSheet: View {
         .confirmationDialog("清除全部票根？", isPresented: $showClear, titleVisibility: .visible) {
             Button("清除", role: .destructive) { app.tickets.clear() }
             Button("取消", role: .cancel) {}
+        }
+        .alert("删除云端及本地示例？", isPresented: $confirmDeleteSamples) {
+            Button("确认删除", role: .destructive) { runDeleteSamples() }
+            Button("取消", role: .cancel) {}
+        } message: {
+            Text("将删除本机 \(sampleCount) 条示例票根\(samplesScopeText)\n\n不会影响你自己导入或创建的行程记录。")
+        }
+        .alert("解锁云端备份", isPresented: $showSamplesLock) {
+            SecureField("登录密码", text: $lockPassword)
+            Button("取消", role: .cancel) { lockPassword = "" }
+            Button("解锁并继续") {
+                let pwd = lockPassword
+                lockPassword = ""
+                if (try? account.unlockDek(password: pwd)) != nil {
+                    runDeleteSamples()
+                } else {
+                    note = "解锁失败：密码不正确。"
+                }
+            }
+        } message: {
+            Text("删除示例会同步清理云端最新备份，需要先解锁备份密钥（密钥只保存在内存）。")
+        }
+    }
+
+    private func runDeleteSamples() {
+        let active = account.session
+        if samplesBusy { return }
+        if active != nil && CloudApi.dek == nil {
+            lockPassword = ""
+            showSamplesLock = true
+            return
+        }
+        samplesBusy = true
+        let dek = active != nil ? CloudApi.dek : nil
+        Task {
+            do {
+                let result = try await CloudBackupRepo.deleteSamples(
+                    tickets: app.tickets,
+                    token: active?.token,
+                    userId: active?.user.id,
+                    dek: dek
+                )
+                var parts: [String] = []
+                if result.localRemoved > 0 { parts.append("已删除本机 \(result.localRemoved) 条示例") }
+                if active != nil {
+                    if !result.cloudHadBackup {
+                        parts.append(result.localRemoved > 0 ? "云端暂无备份" : "云端暂无备份，本机也没有示例")
+                    } else if result.cloudUpdated {
+                        parts.append("云端最新备份已同步移除 \(result.cloudRemoved) 条示例并写入删除标记")
+                    } else if result.localRemoved == 0 {
+                        parts.append("本机与云端均未发现示例记录")
+                    }
+                } else {
+                    parts.append(result.localRemoved > 0 ? "未登录，云端未处理" : "本机没有示例记录（未登录，云端未处理）")
+                }
+                note = parts.joined(separator: "，")
+            } catch let e as CloudException {
+                note = e.message.isEmpty ? "删除示例失败" : e.message
+            } catch {
+                note = "删除示例失败"
+            }
+            samplesBusy = false
         }
     }
 }

@@ -326,7 +326,7 @@ struct AccountView: View {
     @StateObject private var model = AccountModel()
 
     private var appVersion: String {
-        (Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String) ?? "6.3.0"
+        (Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String) ?? "6.3.1"
     }
 
     var body: some View {
@@ -363,10 +363,6 @@ struct AccountView: View {
         }
     }
 
-    private var subtitle: String {
-        model.pane == .auth ? "\(appVersion) 稳定版 · 账号与云端备份" : "账号与资料"
-    }
-
     // MARK: - 壳层
 
     private func head(_ c: JddPalette) -> some View {
@@ -374,15 +370,9 @@ struct AccountView: View {
             JddIconButton(icon: JddIcon.chevronLeft, desc: "返回", tint: c.navy) {
                 if model.goBack() { onBack() }
             }
-            VStack(alignment: .leading, spacing: 3) {
-                Text("账号")
-                    .font(JddFont.detailTitle)
-                    .foregroundColor(c.text)
-                Text(subtitle)
-                    .font(.system(size: 10, design: .monospaced))
-                    .kerning(1.2)
-                    .foregroundColor(c.text3)
-            }
+            Text("账号")
+                .font(JddFont.detailTitle)
+                .foregroundColor(c.text)
             Spacer(minLength: 0)
         }
         .padding(.horizontal, 16)
@@ -744,14 +734,9 @@ struct AccountView: View {
                         .foregroundColor(danger ? c.danger : c.text2)
                 }
                 .frame(width: 28, height: 28)
-                VStack(alignment: .leading, spacing: 3) {
-                    Text(title)
-                        .font(JddFont.cardTitle)
-                        .foregroundColor(danger ? c.danger : c.text)
-                    Text(sub)
-                        .font(JddFont.caption)
-                        .foregroundColor(c.text3)
-                }
+                Text(title)
+                    .font(JddFont.cardTitle)
+                    .foregroundColor(danger ? c.danger : c.text)
                 Spacer(minLength: 0)
                 Image(systemName: JddIcon.chevronRight)
                     .font(.system(size: 11, weight: .semibold))

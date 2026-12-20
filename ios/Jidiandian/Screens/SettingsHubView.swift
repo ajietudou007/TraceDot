@@ -51,7 +51,7 @@ struct SettingsHubView: View {
     @State private var toastTask: Task<Void, Never>?
 
     private var versionName: String {
-        (Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String) ?? "6.3.0"
+        (Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String) ?? "6.3.1"
     }
 
     var body: some View {
@@ -175,9 +175,6 @@ struct SettingsHubView: View {
             Text("设置与关于")
                 .font(JddFont.pageTitle)
                 .foregroundColor(c.text)
-            Text("账号、外观与版本信息")
-                .font(JddFont.body)
-                .foregroundColor(c.text3)
         }
         .padding(.top, 4)
     }
