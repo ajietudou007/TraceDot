@@ -7,7 +7,7 @@
 **把每一张票根，画成一张属于你的中国地图。**
 
 ![Version](https://img.shields.io/badge/version-V5.3.0-059669)
-![License](https://img.shields.io/badge/license-MIT-green)
+![License](https://img.shields.io/badge/License-MITNC--1.0-red.svg)
 ![Runtime deps](https://img.shields.io/badge/runtime_dependencies-0-success)
 ![Modules](https://img.shields.io/badge/模块-8-orange)
 ![Platform](https://img.shields.io/badge/platform-浏览器%20%2F%20Windows%20%2F%20macOS-2E7CF6)
@@ -261,7 +261,7 @@ TraceDot/
 ├── README.md                     # 本文件
 ├── CHANGELOG.md                  # 全量版本日志（前身项目 V4.0 → 迹点点 V5.3.0）
 ├── CREDITS.md                    # 开源项目 / 数据源 / 云服务 / 工具链致谢
-├── LICENSE                       # MIT（含第三方组件许可声明）
+├── LICENSE                       # MIT + NO CLAUDE（MITNC-1.0）
 ├── CNAME                         # jidiandian.top
 ├── index.html                    # GitHub Pages 入口（跳转官网）
 ├── website/
@@ -344,8 +344,8 @@ TraceDot/
 
 ## 📄 许可证
 
-本项目基于 [MIT License](LICENSE) 开源；前身项目「12306 火车票票根编辑器」同为 MIT。
-第三方内嵌组件的许可声明见 [LICENSE](LICENSE) 附录与 [CREDITS.md](CREDITS.md)。
+本项目基于 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE) 发布（源码可见，非 OSI 开源）：除 Anthropic, PBC 及其关联方外，任何人可自由使用、修改、分发与商用。前身项目「12306 火车票票根编辑器」同为 MITNC-1.0。
+第三方内嵌组件保留其原有许可（如 pdf.js、PaddleOCR、Tesseract.js 为 Apache-2.0），详见 [CREDITS.md](CREDITS.md)。
 
 ## 🙏 致谢
 
