@@ -536,7 +536,7 @@
         </summary>
         <div class="credit-body">
           <ul class="credit-list">
-            <li><div class="cl-h"><b>12306 火车票票根编辑器</b><i>MIT</i></div><span>本项目前身，火车票工坊由其 V6.2.x 内核演化而来（Canvas 绘制管线、六款底图、PDF 导入、OCR 等）</span></li>
+            <li><div class="cl-h"><b>12306 火车票票根编辑器</b><i>MITNC-1.0</i></div><span>本项目前身，火车票工坊由其 V6.2.x 内核演化而来（Canvas 绘制管线、六款底图、PDF 导入、OCR 等）</span></li>
             <li><div class="cl-h"><b>pdf.js</b><i>Apache-2.0</i></div><span>内嵌于火车票工坊，解析 12306 官方「行程信息提示」PDF</span></li>
             <li><div class="cl-h"><b>LZ-String</b><i>MIT</i></div><span>行程数据压缩进 URL，支持携带数据的分享链接与旧格式回退</span></li>
             <li><div class="cl-h"><b>html2canvas 1.4.1</b><i>MIT</i></div><span>登机牌 / 交通票 / 影演票工坊的票面导出管线（离屏克隆 + 固定 2x 高清）</span></li>
@@ -594,12 +594,13 @@
       </details>
 
       <details class="credit-group reveal">
-        <summary><span class="cg-no">五</span>AI 与云服务（需用户明确确认后才联网）<span class="cg-count">6 项</span>
+        <summary><span class="cg-no">五</span>AI 与云服务（需用户明确确认后才联网）<span class="cg-count">7 项</span>
           <svg class="cg-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
         </summary>
         <div class="credit-body">
           <ul class="credit-list">
-            <li><div class="cl-h"><b>Agnes AI</b><i>OpenAI 兼容接口</i></div><span>Agnes 3.0 Flash / 2.5 Flash 视觉大模型 OCR，火车票 / 登机牌工坊默认 AI 识别引擎；另负责中文片名 → 英文片名转换</span></li>
+            <li><div class="cl-h"><b>迹点点云端（Cloudflare Workers + D1 + R2）</b><i>服务条款</i></div><span>云端激活码校验、账号会话、站内消息与零知识加密备份：密码与数据密钥不出设备，服务端只存密文与包裹后的密钥</span></li>
+            <li><div class="cl-h"><b>Agnes AI</b><i>OpenAI 兼容接口</i></div><span>Agnes 3.0 Flash / 2.5 Flash 视觉大模型 OCR（火车票 / 登机牌工坊默认 AI 识别引擎）、中文片名 → 英文片名转换、AI 旅游计划大模型接口</span></li>
             <li><div class="cl-h"><b>OMDb API</b><i>免费接口</i></div><span>影演票工坊电影海报自动匹配</span></li>
             <li><div class="cl-h"><b>OCR.space</b><i>免费云识别</i></div><span>火车票工坊联网 OCR 备选引擎（Key 仅存本机）</span></li>
             <li><div class="cl-h"><b>百度智能云 OCR</b><i>免费额度</i></div><span>火车票工坊联网 OCR 备选引擎（文字识别标准版，凭证仅存本机，缓存 30 天）</span></li>
@@ -610,21 +611,25 @@
       </details>
 
       <details class="credit-group reveal d1">
-        <summary><span class="cg-no">六</span>安卓端运行环境（V5.3.0 起）<span class="cg-count">3 项</span>
+        <summary><span class="cg-no">六</span>客户端与云端运行环境（V6.x）<span class="cg-count">7 项</span>
           <svg class="cg-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
         </summary>
         <div class="credit-body">
           <ul class="credit-list">
-            <li><div class="cl-h"><b>Capacitor 8</b><i>MIT</i></div><span>安卓原生壳：WebView 容器与插件桥（相册导出等原生能力）。界面与业务逻辑仍是同一份 Web 代码</span></li>
-            <li><div class="cl-h"><b>@capacitor 官方插件</b><i>MIT</i></div><span>filesystem / share / camera / preferences / app / status-bar / keyboard / splash-screen：落盘与分享、选图、本机配置、返回键、状态栏与键盘避让</span></li>
-            <li><div class="cl-h"><b>AndroidX</b><i>Apache-2.0</i></div><span>AppCompat / Core / CoordinatorLayout / Core-Splashscreen / WebKit：安卓基础组件与 WebView 现代实现</span></li>
+            <li><div class="cl-h"><b>Jetpack Compose + Material 3</b><i>Apache-2.0</i></div><span>安卓端原生界面（V6.x 起由 Capacitor 壳重写为 Kotlin + Compose 原生客户端，BOM 2025.09.01）</span></li>
+            <li><div class="cl-h"><b>AndroidX / Room / DataStore</b><i>Apache-2.0</i></div><span>安卓端基础组件、本地数据库（Room 2.8.1）与偏好存储（DataStore 1.1.7）</span></li>
+            <li><div class="cl-h"><b>sherpa-onnx</b><i>Apache-2.0</i></div><span>端侧离线语音合成：安卓 VITS aishell3 轻量模型（约 30 MB 按需下载）、桌面端标贝 matcha-icefall-zh-baker 模型</span></li>
+            <li><div class="cl-h"><b>Apache Commons Compress</b><i>Apache-2.0</i></div><span>安卓端语音模型压缩包解压</span></li>
+            <li><div class="cl-h"><b>Electron 33 + electron-builder + electron-updater</b><i>MIT</i></div><span>桌面端原生窗口、安装包制作与内容热更新 / 自动更新</span></li>
+            <li><div class="cl-h"><b>SwiftUI + WKWebView + XcodeGen</b><i>Apple SDK / MIT</i></div><span>iOS 原生客户端（iOS 16+）：原生界面、票面渲染器与工程生成</span></li>
+            <li><div class="cl-h"><b>Cloudflare Workers / D1 / R2 + Wrangler</b><i>服务条款 / MIT</i></div><span>迹点点云端运行时、数据库与加密备份对象存储；Wrangler 负责本地开发与部署</span></li>
           </ul>
         </div>
       </details>
     </div>
 
     <div class="license-note reveal">
-      <b>许可义务速览：</b>pdf.js / html2canvas / qrcode-generator / LZ-String / bwip-js / Capacitor 及其官方插件 / AndroidX 保留版权与许可声明；OpenStreetMap 署名 © OpenStreetMap contributors；MiSans 需注明使用了 MiSans 字体；铁路查询数据来源于 RailGo 及原服务方，结果仅供参考。完整条款见 CREDITS.md 与源码内许可文件。
+      <b>许可义务速览：</b>pdf.js / Tesseract.js / PaddleOCR / ONNX Runtime Web / bwip-js / html2canvas / qrcode-generator / LZ-String / RailGo / Electron / electron-builder / electron-updater / Jetpack Compose / Material 3 / AndroidX / Room / DataStore / sherpa-onnx / commons-compress / XcodeGen / Wrangler 保留版权与许可声明；Lucide 为 ISC；OpenStreetMap 署名 © OpenStreetMap contributors；MiSans 需注明使用了 MiSans 字体；铁路查询数据来源于 RailGo 及原服务方，结果仅供参考。完整条款见 CREDITS.md 与源码内许可文件。
     </div>
   </div>
 </section>
