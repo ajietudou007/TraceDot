@@ -1,15 +1,14 @@
 {
   "apk": {
-    "versionCode": 629,
-    "versionName": "6.3.2",
-    "url": "https://jidiandian.top/app/jidiandian-6.3.2.apk?v=629",
-    "publishedAt": 1798248614473
+    "versionCode": 630,
+    "versionName": "6.3.2.1",
+    "url": "https://jidiandian.top/app/jidiandian-6.3.2.1.apk?v=630",
+    "publishedAt": 1798270205413
   },
   "page": "https://jidiandian.top/website/#download",
   "changelog": [
-    "V6.3.2（versionCode 629）：正式与内测渠道同步",
-    "安卓端界面全面改版：我的界面、珍藏册、印刷工坊、筛选票根与旅行计划 / AI 规划",
-    "工坊「存入珍藏册」随表单滚动出现，动效按 12 条运动规律升级",
-    "iOS 端 V6.3.2 同步上线，官网下载区已更新"
+    "V6.3.2.1（versionCode 630）：正式与内测渠道同步",
+    "修复火车票工坊蓝磁票模板车次号右侧小斜杠，清理底图痕迹并失效旧渲染缓存",
+    "网页端 / 桌面端 / 安卓端 / iOS 端同步到 6.3.2.1"
   ]
 }
