@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>更新日志 · 迹点点 TraceDot V6.3.2.1</title>
-<meta name="description" content="迹点点 TraceDot 完整版本演进史：从前身「12306 火车票票根编辑器」一路走到 V6.3.2.1（蓝磁票模板小斜杠修复，安卓 / 网页 / 桌面 / iOS 四端同步），六个阶段共 67 组版本记录。">
+<title>更新日志 · 迹点点 TraceDot V6.3.3</title>
+<meta name="description" content="迹点点 TraceDot 完整版本演进史：从前身「12306 火车票票根编辑器」一路走到 V6.3.3（安卓端工坊票面参数修复，网页 / 桌面同步至 6.3.3），六个阶段共 68 组版本记录。">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="canonical" href="https://jidiandian.top/website/changelog.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="迹点点 TraceDot">
-<meta property="og:title" content="更新日志 · 迹点点 TraceDot V6.3.2.1">
+<meta property="og:title" content="更新日志 · 迹点点 TraceDot V6.3.3">
 <meta property="og:description" content="迹点点 TraceDot 完整版本演进史：六个阶段共 67 组版本记录。">
 <meta property="og:url" content="https://jidiandian.top/website/changelog.html">
 <link rel="icon" href="favicon.png" type="image/png">
@@ -57,15 +57,15 @@
         <span class="pulse"></span>
         <span>更新日志</span>
         <span class="sep"></span>
-        <span class="light">当前版本 V6.3.2.1</span>
+        <span class="light">当前版本 V6.3.3</span>
       </span>
       <h1>每一次出发与沉淀，<br>都留在这条<em>时间轴</em>上。</h1>
-      <p class="cl-hero-lead">从「12306 火车票票根编辑器」到四个工坊、十种票面与加密备份，这里记录每个版本的取舍与修复。最新版本 V6.3.2.1 修复火车票工坊蓝磁票模板车次号右侧的小斜杠，安卓端、网页端、桌面端与 iOS 端四端同步更新。</p>
+      <p class="cl-hero-lead">从「12306 火车票票根编辑器」到四个工坊、十种票面与加密备份，这里记录每个版本的取舍与修复。最新版本 V6.3.3 修复安卓端工坊票面参数与地铁闸机证样式、并支持工坊导出图片到相册；网页端与桌面端同步升级到 6.3.3。</p>
     </div>
     <div class="cl-stats" aria-label="版本统计">
       <div class="cl-stat"><b>67</b><i>收录迭代版本</i></div>
       <div class="cl-stat"><b>6</b><i>大演进阶段</i></div>
-      <div class="cl-stat"><b>V6.3.2.1</b><i>当前稳定版本</i></div>
+      <div class="cl-stat"><b>V6.3.3</b><i>当前稳定版本</i></div>
       <div class="cl-stat"><b>MIT</b><i>全部源码公开</i></div>
     </div>
   </div>
@@ -91,14 +91,47 @@
   <div class="cl-stream" id="clStream">
     <div class="cl-stage" data-stage="stage-6">
       <span class="cl-stage-no">六</span>
-      <div><h2>第六阶段 · V5.5 → V6.3.2.1 原生重构与账号体系</h2><i>2026-11-10 ~ 12-26 · 26 条</i></div>
+      <div><h2>第六阶段 · V5.5 → V6.3.3 原生重构与账号体系</h2><i>2026-11-10 ~ 12-27 · 27 条</i></div>
     </div>
+    <article class="glass-card cl-entry" id="v6-3-3" data-stage="stage-6">
+      <span class="cl-node" aria-hidden="true"></span>
+      <div class="cl-top">
+        <div class="cl-verline">
+          <h3 class="cl-ver">V6.3.3</h3>
+          <span class="cl-badge live">最新稳定版</span><span class="cl-badge">网页 / 桌面</span><span class="cl-badge">安卓端</span>
+        </div>
+        <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-12-27</time>
+      </div>
+      <div class="cl-hls">
+        <div class="cl-hl ">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span>工坊票面参数修复</div>
+          <p>登机牌工坊的主题色 / 跟随航司配色、Logo 展示方案、头部布局、二维码与条形码开关、纪念文案此前只写进记录、未传给渲染器，现全部接入，预览与珍藏册出图即时生效。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.8" width="10" height="18.4" rx="2.6"/><path d="M10.4 18.4h3.2"/></svg></span>安卓端 V6.3.3</div>
+          <p>versionCode 633 正式签名 APK 上线，可直接覆盖 6.3.2.1 及更早版本；地铁「闸机证」样式修正为渲染器识别的 m2t，交通 / 影演票据工坊支持直接导出图片到相册。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/><path d="M20.2 12.4 9.6 23 4.2 17.6" opacity=".45"/></svg></span>网页 / 桌面同步 6.3.3</div>
+          <p>网页端单文件与在线入口升级到 6.3.3，并同步至桌面端热更新清单（无需重装壳）；iOS 端保持不变，仍为 V6.3.2.1。</p>
+        </div>
+      </div>
+      <details class="cl-more" open>
+        <summary><span class="cl-caret"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 9V4.4H9"/><path d="M14 4.4h5.6V10"/><path d="M19.6 15v4.6H14"/><path d="M10 19.6H4.4V15"/></svg></span>详细条目 (Changes &amp; Fixes) <b>4</b></summary>
+        <ul class="cl-items">
+          <li class="is-primary"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>登机牌工坊 · 票面参数不生效</strong>：主题色 / 跟随航司配色、Logo 展示方案、头部布局、二维码与条形码开关、纪念文案此前只写进记录、没有传给渲染器，现全部接入；主题色留空按航司默认色取值（川航 / 国航 / 东航 / 南航 / 厦航 / 深航），未收录航司回落默认橙。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>交通票据工坊 · 地铁「闸机证」样式无效</strong>：样式 id 由 <code>m2</code> 修正为渲染器识别的 <code>m2t</code>，旧记录里已存的 <code>m2</code> 自动兼容；登机牌编辑旧记录增加头部布局白名单校验，避免闪退。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>工坊导出图片</strong>：交通票据 / 影演票据工坊底部「导出图片」由提示改为真实导出，按珍藏册同款高清规格出图（影演票据带上当前海报），写入相册 <code>Pictures/迹点点</code>；移除登机牌自定义 Logo 与首页扫描两处未接入的占位入口。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>安卓端 V6.3.3（versionCode 633）/ 网页 · 桌面</strong>：正式签名 APK 上线；网页端单文件 <code>release/TraceDot-V6.3.3.html</code> 上线并同步到桌面端热更新清单（<code>release/latest.json</code> 指向 <code>TraceDot-V6.3.3.html</code>），已安装的桌面壳下次启动自动拉取，无需重新打包；iOS 端保持 V6.3.2.1。</p></li>
+        </ul>
+      </details>
+    </article>
     <article class="glass-card cl-entry" id="v6-3-2-1" data-stage="stage-6">
       <span class="cl-node" aria-hidden="true"></span>
       <div class="cl-top">
         <div class="cl-verline">
           <h3 class="cl-ver">V6.3.2.1</h3>
-          <span class="cl-badge live">最新稳定版</span><span class="cl-badge">网页 / 桌面</span><span class="cl-badge">安卓端</span><span class="cl-badge">iOS 端</span>
+          <span class="cl-badge">网页 / 桌面</span><span class="cl-badge">安卓端</span><span class="cl-badge">iOS 端</span>
         </div>
         <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-12-26</time>
       </div>

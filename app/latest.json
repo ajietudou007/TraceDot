@@ -1,15 +1,15 @@
 {
   "apk": {
-    "versionCode": 630,
-    "versionName": "6.3.2.1",
-    "url": "https://jidiandian.top/app/jidiandian-6.3.2.1.apk?v=630",
-    "publishedAt": 1798270205413
+    "versionCode": 633,
+    "versionName": "6.3.3",
+    "url": "https://jidiandian.top/app/jidiandian-6.3.3.apk?v=633",
+    "publishedAt": 1798305872582
   },
   "page": "https://jidiandian.top/website/#download",
   "changelog": [
-    "V6.3.2.1（versionCode 630）：修复火车票工坊蓝磁票模板车次号右侧小斜杠",
-    "清理蓝磁票底图自带痕迹，网页端 / 桌面端 / 安卓端 / iOS 端同步替换底图",
-    "安卓端渲染缓存版本升级，旧蓝磁票缓存自动失效",
-    "网页端 V6.3.2.1 上线并同步至桌面端热更新内容，iOS 端 V6.3.2.1 已发布"
+    "V6.3.3（versionCode 633）：修复工坊、珍藏册、旅行计划与旧系统导出缺陷",
+    "补全账本详情字段，修复登机牌配色与自定义舱位、交通票备注和正晚点文案",
+    "旅行计划支持编辑与出发状态，珍藏册支持精选并修正成就统计口径",
+    "Android 7–9 导出接入存储权限与相册登记，语音设置移除重复的轻量离线入口"
   ]
 }
