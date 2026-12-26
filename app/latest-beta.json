@@ -1,14 +1,15 @@
 {
   "apk": {
-    "versionCode": 628,
-    "versionName": "6.3.1",
-    "url": "https://jidiandian.top/app/jidiandian-6.3.1.apk?v=628",
-    "publishedAt": 1797795678532
+    "versionCode": 629,
+    "versionName": "6.3.2",
+    "url": "https://jidiandian.top/app/jidiandian-6.3.2.apk?v=629",
+    "publishedAt": 1798248614473
   },
   "page": "https://jidiandian.top/website/#download",
   "changelog": [
-    "V6.3.1（versionCode 628）：正式与内测渠道同步",
-    "新增「删除云端及本地示例」：本机与云端最新备份一并清理，并写入删除标记",
-    "安卓端「我的」界面精简，统计区移至头像昵称下方并采用左主右次布局"
+    "V6.3.2（versionCode 629）：正式与内测渠道同步",
+    "安卓端界面全面改版：我的界面、珍藏册、印刷工坊、筛选票根与旅行计划 / AI 规划",
+    "工坊「存入珍藏册」随表单滚动出现，动效按 12 条运动规律升级",
+    "iOS 端 V6.3.2 同步上线，官网下载区已更新"
   ]
 }

@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>更新日志 · 迹点点 TraceDot V6.3.1</title>
-<meta name="description" content="迹点点 TraceDot 完整版本演进史：从前身「12306 火车票票根编辑器」一路走到 V6.3.1（删除云端及本地示例、安卓端「我的」界面精简），六个阶段共 65 组版本记录。">
+<title>更新日志 · 迹点点 TraceDot V6.3.2</title>
+<meta name="description" content="迹点点 TraceDot 完整版本演进史：从前身「12306 火车票票根编辑器」一路走到 V6.3.2（安卓端界面全面改版、旅行计划重做、12 条运动规律动效升级与 iOS 端同步），六个阶段共 66 组版本记录。">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="canonical" href="https://jidiandian.top/website/changelog.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="迹点点 TraceDot">
-<meta property="og:title" content="更新日志 · 迹点点 TraceDot V6.3.1">
-<meta property="og:description" content="迹点点 TraceDot 完整版本演进史：六个阶段共 65 组版本记录。">
+<meta property="og:title" content="更新日志 · 迹点点 TraceDot V6.3.2">
+<meta property="og:description" content="迹点点 TraceDot 完整版本演进史：六个阶段共 66 组版本记录。">
 <meta property="og:url" content="https://jidiandian.top/website/changelog.html">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="stylesheet" href="assets/jdd.css?v=20261216b">
@@ -57,15 +57,15 @@
         <span class="pulse"></span>
         <span>更新日志</span>
         <span class="sep"></span>
-        <span class="light">当前版本 V6.3.1</span>
+        <span class="light">当前版本 V6.3.2</span>
       </span>
       <h1>每一次出发与沉淀，<br>都留在这条<em>时间轴</em>上。</h1>
-      <p class="cl-hero-lead">从「12306 火车票票根编辑器」到四个工坊、十种票面与加密备份，这里记录每个版本的取舍与修复。最新版本 V6.3.1 新增「删除云端及本地示例」，清理示例记录并写入删除标记；安卓端「我的」界面精简并重做统计区，网页端、桌面端、安卓端与 iOS 端同步升级。</p>
+      <p class="cl-hero-lead">从「12306 火车票票根编辑器」到四个工坊、十种票面与加密备份，这里记录每个版本的取舍与修复。最新版本 V6.3.2 带来安卓端界面全面改版：我的界面方案 A、珍藏册账本仪表盘、印刷工坊索引与筛选票根，旅行计划与 AI 规划重做，全部动效按 12 条运动规律升级；iOS 端 V6.3.2 同步上线。</p>
     </div>
     <div class="cl-stats" aria-label="版本统计">
-      <div class="cl-stat"><b>65</b><i>收录迭代版本</i></div>
+      <div class="cl-stat"><b>66</b><i>收录迭代版本</i></div>
       <div class="cl-stat"><b>6</b><i>大演进阶段</i></div>
-      <div class="cl-stat"><b>V6.3.1</b><i>当前稳定版本</i></div>
+      <div class="cl-stat"><b>V6.3.2</b><i>当前稳定版本</i></div>
       <div class="cl-stat"><b>MIT</b><i>全部源码公开</i></div>
     </div>
   </div>
@@ -74,8 +74,8 @@
 <div class="cl-wrap">
   <div class="cl-bar">
     <div class="cl-chips" id="clChips" role="group" aria-label="按阶段筛选">
-      <button class="cl-chip on" data-stage="all">全部<b>65</b></button>
-      <button class="cl-chip" data-stage="stage-6">第六阶段<b>24</b></button>
+      <button class="cl-chip on" data-stage="all">全部<b>66</b></button>
+      <button class="cl-chip" data-stage="stage-6">第六阶段<b>25</b></button>
       <button class="cl-chip" data-stage="stage-5">第五阶段<b>28</b></button>
       <button class="cl-chip" data-stage="stage-4">第四阶段<b>10</b></button>
       <button class="cl-chip" data-stage="stage-3">第三阶段<b>1</b></button>
@@ -91,14 +91,51 @@
   <div class="cl-stream" id="clStream">
     <div class="cl-stage" data-stage="stage-6">
       <span class="cl-stage-no">六</span>
-      <div><h2>第六阶段 · V5.5 → V6.3.1 原生重构与账号体系</h2><i>2026-11-10 ~ 12-21 · 24 条</i></div>
+      <div><h2>第六阶段 · V5.5 → V6.3.2 原生重构与账号体系</h2><i>2026-11-10 ~ 12-26 · 25 条</i></div>
     </div>
+    <article class="glass-card cl-entry" id="v6-3-2" data-stage="stage-6">
+      <span class="cl-node" aria-hidden="true"></span>
+      <div class="cl-top">
+        <div class="cl-verline">
+          <h3 class="cl-ver">V6.3.2</h3>
+          <span class="cl-badge live">最新稳定版</span><span class="cl-badge">安卓端</span><span class="cl-badge">iOS 端</span>
+        </div>
+        <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-12-26</time>
+      </div>
+      <div class="cl-hls">
+        <div class="cl-hl ">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span>安卓端界面全面改版</div>
+          <p>我的界面方案 A（主题色票根、跨卡圆环年度回顾、三组纵向入口）、珍藏册账本仪表盘与真实票面新入册、印刷工坊双存根票根行、筛选票根大胶囊与吸底操作区全部落地。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.8" width="10" height="18.4" rx="2.6"/><path d="M10.4 18.4h3.2"/></svg></span>旅行计划与 AI 规划重做</div>
+          <p>计划首页改为内联引导句、三排交叉滚动选词与三张扇卡；已有计划使用横向轮播卡片；AI 规划页重做输入卡、轨道扫光加载、真实进度与结果 / 天气卡片。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/><path d="M20.2 12.4 9.6 23 4.2 17.6" opacity=".45"/></svg></span>工坊精简与 12 条运动规律动效</div>
+          <p>四个工坊移除底部常驻栏与编号 / 草稿脚注，「存入珍藏册」随表单滚动出现；全部动效按动画 12 条运动规律升级，更流畅丝滑。</p>
+        </div>
+      </div>
+      <details class="cl-more" open>
+        <summary><span class="cl-caret"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 9V4.4H9"/><path d="M14 4.4h5.6V10"/><path d="M19.6 15v4.6H14"/><path d="M10 19.6H4.4V15"/></svg></span>详细条目 (Changes &amp; Fixes) <b>8</b></summary>
+        <ul class="cl-items">
+          <li class="is-primary"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>我的界面（方案 A）</strong>：主题色票根数据条采用两端存根 + 中间白底账本，到访城市 / 累计里程 / 累计消费上下均分居中；主题色年度回顾卡与跨卡圆环衔接；站内消息无未读居中、有未读靠图标并显示橙点；功能入口改为三组纵向排列。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>珍藏册与筛选票根</strong>：珍藏册顶部改为随主题色变化的账本仪表盘，框定本月新入册并展示真实票面横排，新增类别胶囊与月份分组票根行；筛选票根页升级 44dp 大胶囊、正蓝渐变、城市展开全部与吸底渐变操作区。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>印刷工坊索引（方案 A）</strong>：由四张索引卡改为三组双存根票根行，信息密度更高，视觉与全局票根语言统一。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>工坊流程精简</strong>：火车票 / 机票 / 公交 / 场馆工坊移除底部常驻操作栏、「编号…」与「草稿已存本机…」提示；「存入珍藏册 / 保存修改」移入表单末尾，滑到底部才出现。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>旅行计划与 AI 规划</strong>：计划空态首页改为内联引导句 + 三排交叉滚动选词 + 三张扇卡（自驾游 / 高铁游 / 周末游）；已有计划横向轮播；AI 规划页重做输入卡、轨道扫光加载、真实进度与结果 / 天气卡片。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>动效按 12 条运动规律升级</strong>：新增语义化缓动与弹簧档；底栏选中块过冲、加号按压挤压与泛光 / 白环渐显、按钮与胶囊弹性反馈、页面转场重叠淡入 + 浅弧线 + 纵深缩放、列表错峰、地图指针弹入、分页点、呼吸脉冲与轨道光晕等全部平滑化。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>全局统一与修复</strong>：新增主题色弥散光页面背景与统一弹窗，覆盖 20 个文件 25 处背景与 10 处弹窗；地图新增省级行政边界描边；页面标题统一 24sp；查询、语音播报、设置等页面补齐防溢出保护。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>发布范围</strong>：安卓端 V6.3.2（versionCode 629）正式版 APK 与内测渠道同步更新；iOS 端 V6.3.2 未签名 IPA 上线官网下载区；网页端与桌面端内容保持 V6.3.1。</p></li>
+        </ul>
+      </details>
+    </article>
     <article class="glass-card cl-entry" id="v6-3-1" data-stage="stage-6">
       <span class="cl-node" aria-hidden="true"></span>
       <div class="cl-top">
         <div class="cl-verline">
           <h3 class="cl-ver">V6.3.1</h3>
-          <span class="cl-badge live">最新稳定版</span><span class="cl-badge">网页 / 桌面</span><span class="cl-badge">安卓端</span><span class="cl-badge">iOS 端</span>
+          <span class="cl-badge">网页 / 桌面</span><span class="cl-badge">安卓端</span><span class="cl-badge">iOS 端</span>
         </div>
         <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-12-21</time>
       </div>
@@ -2145,7 +2182,7 @@
     <div class="foot-top">
       <div class="foot-brand">
         <img src="ic_brand_logo.png" alt="" width="40" height="40" decoding="async">
-        <div><b>迹点点 TraceDot</b><i>旅行纪念票根工作室 · V6.3.1</i></div>
+        <div><b>迹点点 TraceDot</b><i>旅行纪念票根工作室 · V6.3.2</i></div>
       </div>
       <div class="foot-cols">
         <div class="foot-col">
