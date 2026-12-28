@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>更新日志 · 迹点点 TraceDot V6.3.3</title>
-<meta name="description" content="迹点点 TraceDot 完整版本演进史：从前身「12306 火车票票根编辑器」一路走到 V6.3.3（安卓端工坊票面参数修复，网页 / 桌面同步至 6.3.3），六个阶段共 68 组版本记录。">
+<title>更新日志 · 迹点点 TraceDot V6.4.0</title>
+<meta name="description" content="迹点点 TraceDot 完整版本演进史：从前身「12306 火车票票根编辑器」一路走到 V6.4.0（新增行程信息提示单工坊、车站库扩容与路徽修复、水牌界面重构，四端同步至 6.4.0），六个阶段共 68 组版本记录。">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="canonical" href="https://jidiandian.top/website/changelog.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="迹点点 TraceDot">
-<meta property="og:title" content="更新日志 · 迹点点 TraceDot V6.3.3">
-<meta property="og:description" content="迹点点 TraceDot 完整版本演进史：六个阶段共 67 组版本记录。">
+<meta property="og:title" content="更新日志 · 迹点点 TraceDot V6.4.0">
+<meta property="og:description" content="迹点点 TraceDot 完整版本演进史：六个阶段共 68 组版本记录。">
 <meta property="og:url" content="https://jidiandian.top/website/changelog.html">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="stylesheet" href="assets/jdd.css?v=20261216b">
@@ -57,15 +57,15 @@
         <span class="pulse"></span>
         <span>更新日志</span>
         <span class="sep"></span>
-        <span class="light">当前版本 V6.3.3</span>
+        <span class="light">当前版本 V6.4.0</span>
       </span>
       <h1>每一次出发与沉淀，<br>都留在这条<em>时间轴</em>上。</h1>
-      <p class="cl-hero-lead">从「12306 火车票票根编辑器」到四个工坊、十种票面与加密备份，这里记录每个版本的取舍与修复。最新版本 V6.3.3 修复安卓端工坊票面参数与地铁闸机证样式、并支持工坊导出图片到相册；网页端与桌面端同步升级到 6.3.3。</p>
+      <p class="cl-hero-lead">从「12306 火车票票根编辑器」到四个工坊、十种票面与加密备份，这里记录每个版本的取舍与修复。最新版本 V6.4.0 新增「行程信息提示单」工坊，车站库扩容至 9603 站并支持 TMIS 码，修复票面长文本重叠与官方路徽，重构列车水牌工坊界面；网页端、桌面端、安卓端与 iOS 端同步升级到 6.4.0。</p>
     </div>
     <div class="cl-stats" aria-label="版本统计">
-      <div class="cl-stat"><b>67</b><i>收录迭代版本</i></div>
+      <div class="cl-stat"><b>68</b><i>收录迭代版本</i></div>
       <div class="cl-stat"><b>6</b><i>大演进阶段</i></div>
-      <div class="cl-stat"><b>V6.3.3</b><i>当前稳定版本</i></div>
+      <div class="cl-stat"><b>V6.4.0</b><i>当前稳定版本</i></div>
       <div class="cl-stat"><b>MIT</b><i>全部源码公开</i></div>
     </div>
   </div>
@@ -74,8 +74,8 @@
 <div class="cl-wrap">
   <div class="cl-bar">
     <div class="cl-chips" id="clChips" role="group" aria-label="按阶段筛选">
-      <button class="cl-chip on" data-stage="all">全部<b>67</b></button>
-      <button class="cl-chip" data-stage="stage-6">第六阶段<b>26</b></button>
+      <button class="cl-chip on" data-stage="all">全部<b>68</b></button>
+      <button class="cl-chip" data-stage="stage-6">第六阶段<b>27</b></button>
       <button class="cl-chip" data-stage="stage-5">第五阶段<b>28</b></button>
       <button class="cl-chip" data-stage="stage-4">第四阶段<b>10</b></button>
       <button class="cl-chip" data-stage="stage-3">第三阶段<b>1</b></button>
@@ -91,14 +91,48 @@
   <div class="cl-stream" id="clStream">
     <div class="cl-stage" data-stage="stage-6">
       <span class="cl-stage-no">六</span>
-      <div><h2>第六阶段 · V5.5 → V6.3.3 原生重构与账号体系</h2><i>2026-11-10 ~ 12-27 · 27 条</i></div>
+      <div><h2>第六阶段 · V5.5 → V6.4.0 原生重构与账号体系</h2><i>2026-11-10 ~ 12-29 · 28 条</i></div>
     </div>
+    <article class="glass-card cl-entry" id="v6-4-0" data-stage="stage-6">
+      <span class="cl-node" aria-hidden="true"></span>
+      <div class="cl-top">
+        <div class="cl-verline">
+          <h3 class="cl-ver">V6.4.0</h3>
+          <span class="cl-badge live">最新稳定版</span><span class="cl-badge">网页 / 桌面</span><span class="cl-badge">安卓端</span><span class="cl-badge">iOS 端</span>
+        </div>
+        <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-12-29</time>
+      </div>
+      <div class="cl-hls">
+        <div class="cl-hl ">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span>行程信息提示单工坊</div>
+          <p>新增原生「行程信息提示单」工坊，支持车次、站点、日期时间、席别、检票口、票价、乘车人、电子票号等录入与实时预览，草稿自动恢复，支持复制文本与 2× 高清导出到相册；出发站车站库扩容至 9603 站并支持 TMIS 码自动回填。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.8" width="10" height="18.4" rx="2.6"/><path d="M10.4 18.4h3.2"/></svg></span>票面与路徽修复</div>
+          <p>票面超长文本改为先量宽再限宽，修复越界 / 重叠；「开车时间」行改为逐段实测宽度定位，解决字体重叠；顶部中国铁路路徽按官方标准 SVG 路径重绘（外圈圆环＋顶部凸台＋「工」字钢轨断面）。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/><path d="M20.2 12.4 9.6 23 4.2 17.6" opacity=".45"/></svg></span>水牌界面重构与四端同步</div>
+          <p>网页端「列车水牌制作」按 App 设计系统重构界面（隐藏嵌套大标题、蓝色主操作、白色圆角卡片与统一表单组件）；网页端 / 桌面端 / 安卓端 / iOS 端同步至 V6.4.0。</p>
+        </div>
+      </div>
+      <details class="cl-more" open>
+        <summary><span class="cl-caret"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 9V4.4H9"/><path d="M14 4.4h5.6V10"/><path d="M19.6 15v4.6H14"/><path d="M10 19.6H4.4V15"/></svg></span>详细条目 (Changes &amp; Fixes) <b>5</b></summary>
+        <ul class="cl-items">
+          <li class="is-primary"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>行程信息提示单工坊（安卓 / 网页）</strong>：原生 Canvas 按 800×1400 版式渲染并 2× 高清导出；支持实时预览、草稿恢复与「清空内容」持久化；预览改为 Canvas 直绘，消除每次输入约 4.5MB 位图分配。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>车站库扩容 + TMIS</strong>：车站库由 3347 站扩充到 9603 站，格式升级为 <code>站名|拼音|电码|TMIS</code>，选择出发站自动回填 5 位 TMIS 码；火车票 / 交通票等车站联想同步受益。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>票面修复</strong>：超长文本限宽（检票口 / 票价按实测宽度定位，坐席 / 订单号 / 姓名 / 证件行 / 电子票号限宽，长站名最低 16px）；「开车时间」行逐段实测宽度定位；顶部路徽改为官方标准 SVG 路径（TB/T 1838-87 重绘版）。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>列车水牌工坊界面重构（网页端）</strong>：隐藏页内嵌套大标题，改用 App 设计系统（蓝色主操作、墨绿标题、白色圆角卡片、统一输入框 / 页签 / 按钮），保留全部模板与导出功能。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>四端发布</strong>：网页端 / 桌面端 <code>release/TraceDot-V6.4.0.html</code> 上线；安卓端 <code>jidiandian-6.4.0.apk</code>（versionCode 640）；iOS 端 <code>jidiandian-6.4.0.ipa</code> 已上传；同步纳入 6.3.3 安卓源码修改（旅行计划编辑、珍藏册精选、Android 7–9 导出、成就统计口径等）。</p></li>
+        </ul>
+      </details>
+    </article>
     <article class="glass-card cl-entry" id="v6-3-3" data-stage="stage-6">
       <span class="cl-node" aria-hidden="true"></span>
       <div class="cl-top">
         <div class="cl-verline">
           <h3 class="cl-ver">V6.3.3</h3>
-          <span class="cl-badge live">最新稳定版</span><span class="cl-badge">网页 / 桌面</span><span class="cl-badge">安卓端</span>
+          <span class="cl-badge">网页 / 桌面</span><span class="cl-badge">安卓端</span>
         </div>
         <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-12-27</time>
       </div>

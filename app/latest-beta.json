@@ -1,14 +1,15 @@
 {
   "apk": {
-    "versionCode": 633,
-    "versionName": "6.3.3",
-    "url": "https://jidiandian.top/app/jidiandian-6.3.3.apk?v=633",
-    "publishedAt": 1798305872582
+    "versionCode": 640,
+    "versionName": "6.4.0",
+    "url": "https://jidiandian.top/app/jidiandian-6.4.0.apk?v=640",
+    "publishedAt": 1798475317070
   },
   "page": "https://jidiandian.top/website/#download",
   "changelog": [
-    "V6.3.3（versionCode 633）：正式与内测渠道同步",
-    "修复工坊字段与票面、旅行计划、珍藏册精选和成就统计缺陷",
-    "Android 7–9 导出接入存储权限与相册登记，更新渲染缓存并修正语音选项"
+    "V6.4.0（versionCode 640）：正式与内测渠道同步",
+    "新增「行程信息提示单」工坊，车站库扩容至 9603 站并支持 TMIS 码",
+    "票面长文本限宽、开车时间行重叠与官方路徽修复，预览改为 Canvas 直绘降低内存占用",
+    "同步 6.3.3 安卓源码修改：旅行计划编辑、珍藏册精选、Android 7–9 导出与成就统计口径"
   ]
 }
