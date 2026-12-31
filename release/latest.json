@@ -1,7 +1,7 @@
 {
   "version": "6.4.1",
   "file": "TraceDot-V6.4.1.html",
-  "url": "https://jidiandian.top/release/TraceDot-V6.4.1.html",
+  "url": "https://gitee.com/ajiepotato/TraceDot/releases/download/v6.4.1/TraceDot-V6.4.1.html",
   "updated": "2026-12-31",
   "note": "桌面端内容更新清单。改这里并推送，已安装的壳会在下次启动时自动拉取新 HTML，无需重新打包。",
   "changelog": [

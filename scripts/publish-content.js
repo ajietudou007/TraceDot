@@ -2,6 +2,12 @@
 /* 内容发布：把新版单文件 HTML 发布到 release/，并更新桌面端热更新清单。
    内容更新不需要重新打包桌面壳，也不需要打 tag。
 
+   发布路径约定（固定，勿改）：
+     · 内容单文件 HTML：同时上传 GitHub 仓库 与 Gitee Release 资产
+     · 网页端 / 桌面端热更新「更新地址」(清单 url)：一律指向 Gitee Release 资产（本脚本自动写入）
+     · 重新打包的桌面安装包（exe / dmg / zip）：只上传 GitHub Release
+     · 安卓 APK / iOS IPA：同时上传 GitHub 与 Gitee Release，清单里的下载 url 指向 Gitee
+
    用法：
      node scripts/publish-content.js <新HTML路径> [--website] [--dry-run] [--force]
 
@@ -180,11 +186,12 @@ if (fs.existsSync(CHANGELOG)) {
   }
 }
 
-console.log('\n下一步：');
-console.log('  1. 把 release/' + fileName + ' 上传到 Gitee Release v' + version + ' 的资产');
-console.log('     （gitee.com/ajiepotato/TraceDot/releases，桌面端与官网都从这里拉）');
-console.log('  2. git add release/ website/');
-console.log('  3. git commit -m "content: V' + version + '"');
+console.log('\n下一步（按发布路径约定）：');
+console.log('  1. 把 release/' + fileName + ' 上传到 Gitee Release v' + version + ' 资产');
+console.log('     （热更新 / 官网更新地址统一指向 Gitee：' + GITEE_RELEASE_BASE + version + '/' + fileName + '）');
+console.log('  2. 内容同时提交到 GitHub 与 Gitee 两个仓库');
+console.log('  3. git add release/ website/ && git commit -m "content: V' + version + '"');
 console.log('  4. git push origin main && git push gitee main');
 console.log('推送后约 1 分钟生效；已安装的桌面端下次启动会自动拉取。');
+console.log('注意：桌面安装包只发 GitHub；APK / IPA 须同时发 GitHub 与 Gitee，且清单 url 指向 Gitee。');
 console.log('本次不需要打 tag，也不需要重新打包桌面壳。');
