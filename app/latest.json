@@ -1,15 +1,15 @@
 {
   "apk": {
-    "versionCode": 640,
-    "versionName": "6.4.0",
-    "url": "https://jidiandian.top/app/jidiandian-6.4.0.apk?v=640",
-    "publishedAt": 1798475317070
+    "versionCode": 641,
+    "versionName": "6.4.1",
+    "url": "https://jidiandian.top/app/jidiandian-6.4.1.apk?v=641",
+    "publishedAt": 1798733336627
   },
   "page": "https://jidiandian.top/website/#download",
   "changelog": [
-    "V6.4.0（versionCode 640）：新增「行程信息提示单」工坊，支持实时预览、草稿恢复与高清导出",
-    "车站库扩容至 9603 站并支持 TMIS 码；票面超长文本限宽，修复开车时间行重叠与顶部路徽样式",
-    "预览改为 Canvas 直绘降低内存占用；同步修复旅行计划编辑、珍藏册精选、Android 7–9 导出等缺陷",
-    "网页端 / 桌面端同步 V6.4.0，iOS 端同步 V6.4.0（IPA 已更新）"
+    "V6.4.1（versionCode 641）：新增云端自动同步，开启后打开软件即拉取云端、新增/编辑票面自动加密上传、删除也自动同步",
+    "修复不同设备之间的同步：记录携带递增的更新时间，跨设备合并能正确识别较新版本",
+    "数据密钥改用 Android Keystore 加密持久化，冷启动即可自动同步",
+    "网页端 / 桌面端同步 V6.4.1，iOS 端同步 V6.4.1（IPA 已更新）"
   ]
 }

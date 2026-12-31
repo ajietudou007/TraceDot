@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>更新日志 · 迹点点 TraceDot V6.4.0</title>
-<meta name="description" content="迹点点 TraceDot 完整版本演进史：从前身「12306 火车票票根编辑器」一路走到 V6.4.0（新增行程信息提示单工坊、车站库扩容与路徽修复、水牌界面重构，四端同步至 6.4.0），六个阶段共 68 组版本记录。">
+<title>更新日志 · 迹点点 TraceDot V6.4.1</title>
+<meta name="description" content="迹点点 TraceDot 完整版本演进史：从前身「12306 火车票票根编辑器」一路走到 V6.4.1（为网页 / 桌面 / 安卓端补齐云端自动同步并修复跨设备同步，iOS 端 6.4.1 同步上线），六个阶段共 69 组版本记录。">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="canonical" href="https://jidiandian.top/website/changelog.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="迹点点 TraceDot">
-<meta property="og:title" content="更新日志 · 迹点点 TraceDot V6.4.0">
-<meta property="og:description" content="迹点点 TraceDot 完整版本演进史：六个阶段共 68 组版本记录。">
+<meta property="og:title" content="更新日志 · 迹点点 TraceDot V6.4.1">
+<meta property="og:description" content="迹点点 TraceDot 完整版本演进史：六个阶段共 69 组版本记录。">
 <meta property="og:url" content="https://jidiandian.top/website/changelog.html">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="stylesheet" href="assets/jdd.css?v=20261216b">
@@ -57,15 +57,15 @@
         <span class="pulse"></span>
         <span>更新日志</span>
         <span class="sep"></span>
-        <span class="light">当前版本 V6.4.0</span>
+        <span class="light">当前版本 V6.4.1</span>
       </span>
       <h1>每一次出发与沉淀，<br>都留在这条<em>时间轴</em>上。</h1>
-      <p class="cl-hero-lead">从「12306 火车票票根编辑器」到四个工坊、十种票面与加密备份，这里记录每个版本的取舍与修复。最新版本 V6.4.0 新增「行程信息提示单」工坊，车站库扩容至 9603 站并支持 TMIS 码，修复票面长文本重叠与官方路徽，重构列车水牌工坊界面；网页端、桌面端、安卓端与 iOS 端同步升级到 6.4.0。</p>
+      <p class="cl-hero-lead">从「12306 火车票票根编辑器」到四个工坊、十种票面与加密备份，这里记录每个版本的取舍与修复。最新版本 V6.4.1 为网页端、桌面端与安卓端补齐「云端自动同步」——打开即拉取云端、增删票面自动上传、跨设备合并修复，并以 Android Keystore 持久化数据密钥；iOS 端 V6.4.1 同步上线，四端版本统一到 6.4.1。</p>
     </div>
     <div class="cl-stats" aria-label="版本统计">
-      <div class="cl-stat"><b>68</b><i>收录迭代版本</i></div>
+      <div class="cl-stat"><b>69</b><i>收录迭代版本</i></div>
       <div class="cl-stat"><b>6</b><i>大演进阶段</i></div>
-      <div class="cl-stat"><b>V6.4.0</b><i>当前稳定版本</i></div>
+      <div class="cl-stat"><b>V6.4.1</b><i>当前稳定版本</i></div>
       <div class="cl-stat"><b>MIT</b><i>全部源码公开</i></div>
     </div>
   </div>
@@ -74,8 +74,8 @@
 <div class="cl-wrap">
   <div class="cl-bar">
     <div class="cl-chips" id="clChips" role="group" aria-label="按阶段筛选">
-      <button class="cl-chip on" data-stage="all">全部<b>68</b></button>
-      <button class="cl-chip" data-stage="stage-6">第六阶段<b>27</b></button>
+      <button class="cl-chip on" data-stage="all">全部<b>69</b></button>
+      <button class="cl-chip" data-stage="stage-6">第六阶段<b>28</b></button>
       <button class="cl-chip" data-stage="stage-5">第五阶段<b>28</b></button>
       <button class="cl-chip" data-stage="stage-4">第四阶段<b>10</b></button>
       <button class="cl-chip" data-stage="stage-3">第三阶段<b>1</b></button>
@@ -91,14 +91,47 @@
   <div class="cl-stream" id="clStream">
     <div class="cl-stage" data-stage="stage-6">
       <span class="cl-stage-no">六</span>
-      <div><h2>第六阶段 · V5.5 → V6.4.0 原生重构与账号体系</h2><i>2026-11-10 ~ 12-29 · 28 条</i></div>
+      <div><h2>第六阶段 · V5.5 → V6.4.1 原生重构与账号体系</h2><i>2026-11-10 ~ 12-31 · 29 条</i></div>
     </div>
+    <article class="glass-card cl-entry" id="v6-4-1" data-stage="stage-6">
+      <span class="cl-node" aria-hidden="true"></span>
+      <div class="cl-top">
+        <div class="cl-verline">
+          <h3 class="cl-ver">V6.4.1</h3>
+          <span class="cl-badge live">最新稳定版</span><span class="cl-badge">网页 / 桌面</span><span class="cl-badge">安卓端</span><span class="cl-badge">iOS 端</span>
+        </div>
+        <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-12-31</time>
+      </div>
+      <div class="cl-hls">
+        <div class="cl-hl ">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span>云端自动同步</div>
+          <p>「数据与备份」新增「自动同步」开关（默认开启）。开启后打开软件即拉取云端并合并到本机；新建 / 编辑票面后约 1.5 秒自动加密上传；删除票根自动上传删除墓碑，其他设备下次同步不再带回已删数据。关闭时仅手动备份 / 恢复。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/><path d="M20.2 12.4 9.6 23 4.2 17.6" opacity=".45"/></svg></span>跨设备同步修复</div>
+          <p>修复不同设备之间同步不同步：根因是记录更新时间（updatedAt）写入时几乎不前进，跨端合并「时间相同保留本地」会丢掉改动。改为在写入入口 upsert() 落递增 updatedAt，另一端能正确识别较新版本，编辑改动可跨设备传播。</p>
+        </div>
+        <div class="cl-hl alt">
+          <div class="cl-hl-t"><span class="cl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.8" width="10" height="18.4" rx="2.6"/><path d="M10.4 18.4h3.2"/></svg></span>安卓密钥持久化与四端发布</div>
+          <p>安卓数据密钥改用 Android Keystore（AES/GCM，密钥不可导出）加密持久化，冷启动即可自动同步、密钥不落明文。网页端 / 桌面端 / 安卓端 / iOS 端统一发布 V6.4.1。</p>
+        </div>
+      </div>
+      <details class="cl-more" open>
+        <summary><span class="cl-caret"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.4 9V4.4H9"/><path d="M14 4.4h5.6V10"/><path d="M19.6 15v4.6H14"/><path d="M10 19.6H4.4V15"/></svg></span>详细条目 (Changes &amp; Fixes) <b>4</b></summary>
+        <ul class="cl-items">
+          <li class="is-primary"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>云端自动同步开关（网页 / 桌面 / 安卓）</strong>：默认开启；开启后启动即拉取云端并合并、增删票面自动加密上传（删除写墓碑）、关闭仅手动备份 / 恢复。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>跨设备同步修复</strong>：用户写入入口 upsert() 注入递增 updatedAt（max(now, updatedAt+1)），解决编辑后时间不前进导致跨端合并丢改动。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>安卓数据密钥持久化</strong>：新增 DekVault，用 Android Keystore 包裹 DEK 落盘；冷启动 initPersist 还原，登出清除。</p></li>
+          <li class="is-alt"><span class="cl-li-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6.4 9.6 17 4.2 11.6"/></svg></span><p><strong>四端发布</strong>：网页端 / 桌面端 <code>release/TraceDot-V6.4.1.html</code> 上线；安卓端 <code>jidiandian-6.4.1.apk</code>（versionCode 641）；iOS 端 <code>jidiandian-6.4.1.ipa</code> 已上传；<code>/app/</code> 在线应用同步 V6.4.1。</p></li>
+        </ul>
+      </details>
+    </article>
     <article class="glass-card cl-entry" id="v6-4-0" data-stage="stage-6">
       <span class="cl-node" aria-hidden="true"></span>
       <div class="cl-top">
         <div class="cl-verline">
           <h3 class="cl-ver">V6.4.0</h3>
-          <span class="cl-badge live">最新稳定版</span><span class="cl-badge">网页 / 桌面</span><span class="cl-badge">安卓端</span><span class="cl-badge">iOS 端</span>
+          <span class="cl-badge">正式版</span><span class="cl-badge">网页 / 桌面</span><span class="cl-badge">安卓端</span><span class="cl-badge">iOS 端</span>
         </div>
         <time class="cl-date"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 10h16.8"/><path d="M8.4 3.2v4M15.6 3.2v4"/></svg>2026-12-29</time>
       </div>

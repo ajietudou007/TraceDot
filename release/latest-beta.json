@@ -1,13 +1,13 @@
 {
-  "version": "6.4.0",
-  "file": "TraceDot-V6.4.0.html",
-  "url": "https://jidiandian.top/release/TraceDot-V6.4.0.html",
-  "updated": "2026-12-29",
-  "note": "桌面端内测内容清单。本轮内测通道与正式通道指向同一份 V6.4.0 内容。",
+  "version": "6.4.1",
+  "file": "TraceDot-V6.4.1.html",
+  "url": "https://jidiandian.top/release/TraceDot-V6.4.1.html",
+  "updated": "2026-12-31",
+  "note": "桌面端内测内容清单。本轮内测通道与正式通道指向同一份 V6.4.1 内容。",
   "changelog": [
-    "V6.4.0：内测与正式通道同步",
-    "新增「行程信息提示单」工坊，车站库扩容至 9603 站并支持 TMIS 码",
-    "票面超长文本限宽、开车时间行重叠与官方路徽修复，列车水牌工坊界面重构",
-    "网页端 / 桌面端 / 安卓端 / iOS 端同步 V6.4.0"
+    "V6.4.1：内测与正式通道同步",
+    "新增云端自动同步（启动即拉取、增删自动上传、跨设备合并修复）",
+    "安卓数据密钥改用 Android Keystore 加密持久化，冷启动即可自动同步",
+    "网页端 / 桌面端 / 安卓端 / iOS 端同步 V6.4.1"
   ]
 }
